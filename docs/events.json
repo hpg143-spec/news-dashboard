@@ -1,4 +1,537 @@
 {
- "updated": "2026-12-04T14:12:20.726030Z",
- "events": []
+ "updated": "2026-12-04T22:19:06.301523Z",
+ "events": [
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796299200,
+   "articles": [
+    {
+     "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168922",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Global",
+   "summary": "The UN weather agency issued a warning that the strongest El Niño on record is driving global temperatures to unprecedented highs. The agency cautioned that the most severe effects for communities worldwide may still lie ahead.",
+   "why": "Record El Niño intensity has systemic global ramifications for extreme weather events, food production, and public infrastructure.",
+   "impact": 7.8,
+   "under_radar": true,
+   "gap": 0.68
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1796361872,
+   "articles": [
+    {
+     "title": "Carney abandons 2030 climate target as his major projects bill advances",
+     "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+     "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Bill C-39, designed to expedite approvals for major infrastructure projects, has cleared a critical House of Commons vote. Alongside the bill's advance, Carney stated Canada's previous 2030 climate targets are being abandoned because they do not meet current challenges.",
+   "why": "Rolling back national 2030 emissions targets while accelerating infrastructure approvals significantly alters Canada's climate commitments and regulatory landscape.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1796400032,
+   "articles": [
+    {
+     "title": "How deadly riots in Indonesia's Papua region unfolded",
+     "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Indonesia: Over 60 killed in Papua region riots",
+     "link": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+     "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+     "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Riots linked to the Papua independence movement in Indonesia resulted in at least 62 to 64 deaths. Police reported that more than 50 of the deceased were civilians.",
+   "why": "A dramatic escalation of violence and mass civilian casualties in a longstanding regional separatist conflict.",
+   "impact": 7.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "NPR World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1796393690,
+   "articles": [
+    {
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+     "source": "NPR World"
+    },
+    {
+     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+     "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Edmundo González returned to Venezuela after more than two years in exile in Spain to escape arrest. He is widely recognized as the winner of the country's last presidential election.",
+   "why": "The return of an internationally recognized opposition victor poses a direct challenge to the Venezuelan government and raises political tensions.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796325057,
+   "articles": [
+    {
+     "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+     "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Syrian officials reported a naval chief was killed during a Saudi exercise in a strike claimed by Yemen's Houthis. The Houthis stated they targeted two Saudi bases.",
+   "why": "A direct strike killing senior military leadership during exercises threatens to escalate regional conflict involving Yemen, Saudi Arabia, and Syria.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1796388660,
+   "articles": [
+    {
+     "title": "Is Germany gearing up for a space war?",
+     "link": "https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Germany is planning to allocate nearly €7 billion toward space weapons in response to capabilities developed by Russia, China, and the US.",
+   "why": "Marks a major shift in German defense strategy toward the militarization of space, signaling an expanding European defense posture.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796385600,
+   "articles": [
+    {
+     "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "Suspected cholera and acute watery diarrhoea cases have increased by over 60 percent within three weeks in Somalia. The surge is driven by deepening El Niño flooding across the country.",
+   "why": "Severe flooding compounding waterborne disease outbreaks risks widespread mortality and strain on already fragile health systems in the Horn of Africa.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796414719,
+   "articles": [
+    {
+     "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+     "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Tehran hosted an ECO summit bringing together senior officials from 10 nations to seek collective cooperation. The meeting occurs amidst active conflict, heavy sanctions, inflation, and a US naval blockade.",
+   "why": "Highlights regional diplomatic realignment and economic coordination among 10 nations amid high-intensity geopolitical confrontation.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796299200,
+   "articles": [
+    {
+     "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168924",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Global",
+   "summary": "A UN Security Council open debate addressed widespread attacks on commercial shipping across the Strait of Hormuz, the Red Sea, and the Black Sea. Disruptions have stranded seafarers and destabilized global maritime supply chains carrying food and energy.",
+   "why": "Attacks across vital maritime corridors directly disrupt global supply chains and threaten commercial trade critical to energy and food security.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796385600,
+   "articles": [
+    {
+     "title": "Gaza: Suspected meningitis cases quadruple",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Local",
+   "summary": "The World Health Organization reported more than 570 suspected cases of meningitis in Gaza since mid-October. Plunging temperatures and ongoing war conditions are compounding the humanitarian crisis.",
+   "why": "A rapid quadrupling of suspected meningitis cases threatens a vulnerable, displaced population lacking adequate medical infrastructure.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796299200,
+   "articles": [
+    {
+     "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Winter storms and severe floodwaters in Gaza have caused the drowning of a five-year-old child. In the West Bank, the UN highlighted civilian targeting following reports of a grandfather being fatally shot by Israeli soldiers.",
+   "why": "Civilian casualties from harsh environmental conditions and active conflict underscore the critical deterioration of safety in the Palestinian territories.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796299200,
+   "articles": [
+    {
+     "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A drone strike struck a humanitarian guesthouse in Nyala, prompting the top UN official in Sudan to call for the protection of aid personnel. The incident highlights escalating dangers facing relief workers amid the Sudanese conflict.",
+   "why": "Direct attacks on aid facilities jeopardize ongoing relief operations and risk the withdrawal of humanitarian workers from high-need conflict zones.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1796381700,
+   "articles": [
+    {
+     "title": "Japanese court backs overseas same-sex marriage for first time",
+     "link": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "A Japanese court ruled for the first time that a same-sex marriage conducted abroad in France is legally recognized in Japan. Further legal appeals remain possible.",
+   "why": "A precedent-setting judicial decision advancing legal recognition for same-sex couples in Japan.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1796416169,
+   "articles": [
+    {
+     "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+     "link": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+     "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Supreme Court declined to halt the execution of Nidal Hasan by firing squad. His defense lawyers had contended that he still held the right to seek a review of his case.",
+   "why": "This clears the way for a rare military execution by firing squad following the denial of final Supreme Court appeals.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796385600,
+   "articles": [
+    {
+     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Local",
+   "summary": "Flooding caused by rainwater has inundated displacement camps west of Gaza City, prompting UN appeals to remove aid barriers. Displaced families and newborns are residing directly within flooded tents.",
+   "why": "Severe flooding in displacement camps rapidly escalates exposure, hypothermia, and disease risks among displaced populations.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796418052,
+   "articles": [
+    {
+     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Supreme Court declined to halt the execution of Nidal Hasan, who killed 13 unarmed soldiers in 2009. His execution is now scheduled for Saturday following previous delays.",
+   "why": "Clears the final legal hurdle for a rare military execution stemming from one of the deadliest mass shootings on a US military base.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796299200,
+   "articles": [
+    {
+     "title": "New plan centres persons with disabilities at heart of aid response",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168921",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Global",
+   "summary": "The UN aid coordination agency OCHA launched an initiative to place persons with disabilities at the center of humanitarian responses. The program comes at a time when humanitarian funding reductions are threatening support for vulnerable groups.",
+   "why": "The institutional shift seeks to establish systematic safeguards for disabled persons amid shrinking global humanitarian budgets.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 3,
+   "ts": 1796420144,
+   "articles": [
+    {
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+     "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
+     "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Former US national security adviser John Bolton was sentenced to six months in prison for mishandling classified material. The charges stemmed from sharing diary entries covering high-level briefings with his family.",
+   "why": "The imprisonment of a former top national security adviser sets a significant legal precedent for handling classified records.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.22
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796361030,
+   "articles": [
+    {
+     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+     "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "An Australian court ruled that supermarket chain Woolworths misled consumers using fake discounts. The decision arrives amid heightened regulatory scrutiny over duopoly price gouging and anti-competitive practices.",
+   "why": "Establishes legal liability for deceptive pricing practices against a dominant grocery retailer, impacting consumer rights enforcement.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796343565,
+   "articles": [
+    {
+     "title": "New York City to ban fast e-bikes after fatal crashes",
+     "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Local",
+   "summary": "New York City voted to ban the fastest commercial e-bikes following fatal crashes. The decision comes after 19 people died in the city this year in accidents involving electric bicycles.",
+   "why": "Imposes significant municipal restrictions on urban micro-mobility and delivery logistics in the nation's largest city.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  }
+ ]
 }
