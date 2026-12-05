@@ -1,130 +1,53 @@
 {
- "updated": "2026-12-04T22:19:06.301523Z",
+ "updated": "2026-12-05T04:51:27.779771Z",
  "events": [
   {
-   "pre": 7,
-   "tier": "primary",
+   "pre": 5,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1796299200,
+   "ts": 1796336489,
    "articles": [
     {
-     "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168922",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Global",
-   "summary": "The UN weather agency issued a warning that the strongest El Niño on record is driving global temperatures to unprecedented highs. The agency cautioned that the most severe effects for communities worldwide may still lie ahead.",
-   "why": "Record El Niño intensity has systemic global ramifications for extreme weather events, food production, and public infrastructure.",
-   "impact": 7.8,
-   "under_radar": true,
-   "gap": 0.68
-  },
-  {
-   "pre": 8,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1796361872,
-   "articles": [
-    {
-     "title": "Carney abandons 2030 climate target as his major projects bill advances",
-     "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+     "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
-    },
-    {
-     "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-     "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Bill C-39, designed to expedite approvals for major infrastructure projects, has cleared a critical House of Commons vote. Alongside the bill's advance, Carney stated Canada's previous 2030 climate targets are being abandoned because they do not meet current challenges.",
-   "why": "Rolling back national 2030 emissions targets while accelerating infrastructure approvals significantly alters Canada's climate commitments and regulatory landscape.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW",
-    "The Guardian World"
-   ],
-   "n_sources": 3,
-   "ts": 1796400032,
-   "articles": [
-    {
-     "title": "How deadly riots in Indonesia's Papua region unfolded",
-     "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Indonesia: Over 60 killed in Papua region riots",
-     "link": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-     "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-     "source": "The Guardian World"
-    },
-    {
-     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-     "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
-     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "National",
-   "summary": "Riots linked to the Papua independence movement in Indonesia resulted in at least 62 to 64 deaths. Police reported that more than 50 of the deceased were civilians.",
-   "why": "A dramatic escalation of violence and mass civilian casualties in a longstanding regional separatist conflict.",
-   "impact": 7.2,
-   "under_radar": false,
-   "gap": 0.42
+   "scale": "Regional",
+   "summary": "A massive barrage of Russian drones and missiles overwhelmed air defenses in Kyiv, striking a shopping centre and inflicting casualties. The widespread strikes caused significant destruction and disruption across the capital.",
+   "why": "Marks a severe escalation in urban infrastructure bombardment that challenges air defense capacities and strains civilian safety.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.64
   },
   {
-   "pre": 8,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "NPR World",
     "The Guardian World"
    ],
-   "n_sources": 2,
-   "ts": 1796393690,
+   "n_sources": 1,
+   "ts": 1796438249,
    "articles": [
     {
-     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-     "source": "NPR World"
-    },
-    {
-     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-     "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "title": "Trump strongly defends war with Iran even after midterms drubbing",
+     "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Edmundo González returned to Venezuela after more than two years in exile in Spain to escape arrest. He is widely recognized as the winner of the country's last presidential election.",
-   "why": "The return of an internationally recognized opposition victor poses a direct challenge to the Venezuelan government and raises political tensions.",
-   "impact": 7.0,
+   "scale": "Global",
+   "summary": "Donald Trump vigorously defended the war with Iran during remarks at the Reagan National Defense Forum despite significant midterm election losses driven by voter frustration. He reaffirmed his commitment to the conflict amid widespread public backlash.",
+   "why": "Signals a continued commitment to large-scale military conflict with Iran despite significant domestic political opposition.",
+   "impact": 7.2,
    "under_radar": true,
-   "gap": 0.5
+   "gap": 0.62
   },
   {
    "pre": 7,
@@ -144,11 +67,107 @@
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "Syrian officials reported a naval chief was killed during a Saudi exercise in a strike claimed by Yemen's Houthis. The Houthis stated they targeted two Saudi bases.",
-   "why": "A direct strike killing senior military leadership during exercises threatens to escalate regional conflict involving Yemen, Saudi Arabia, and Syria.",
-   "impact": 7.0,
+   "summary": "Syrian officials reported a naval chief was killed in a strike during a Saudi exercise. Yemen's Houthis claimed responsibility, stating they targeted two Saudi military bases.",
+   "why": "The strike escalates regional military tensions and threatens cross-border security alignments in the Middle East.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.6
+   "gap": 0.58
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796390760,
+   "articles": [
+    {
+     "title": "Wall Street to launch all-night share trading",
+     "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "Five US stock exchanges, including the Nasdaq, will introduce 24-hour trading starting this Sunday. This launch will mark the onset of round-the-clock trading for Wall Street.",
+   "why": "Fundamentally transforms liquidity, risk management, and market accessibility in global financial infrastructure.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796293797,
+   "articles": [
+    {
+     "title": "Thousands missing since Nepal flood disaster declared dead",
+     "link": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Nepali authorities have officially declared dead thousands of people missing since the catastrophic August floods. This announcement raises the overall disaster death toll to over 5,000.",
+   "why": "Marks an immense loss of life in one of Nepal's deadliest flood disasters, with lasting humanitarian and economic consequences.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796396382,
+   "articles": [
+    {
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "US employment unexpectedly dropped by 6,000 jobs in November ahead of an upcoming Federal Reserve interest rate decision. This contradicted economist projections of a 90,000-job increase.",
+   "why": "An unexpected contraction in US payrolls directly affects monetary policy decisions and signals potential labor market weakness.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796323983,
+   "articles": [
+    {
+     "title": "China seeks to regulate relationships between humans and robots",
+     "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "National",
+   "summary": "China has proposed regulations aimed at governing interpersonal relationships between humans and robots. The draft rules seek to deter individuals from developing romantic feelings for robots and to curb excessive emotional companionship.",
+   "why": "Represents one of the world's first major regulatory frameworks addressing the psychological and societal impacts of affective artificial intelligence.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
   },
   {
    "pre": 7,
@@ -169,34 +188,45 @@
    "category": "Security",
    "scale": "Regional",
    "summary": "Germany is planning to allocate nearly €7 billion toward space weapons in response to capabilities developed by Russia, China, and the US.",
-   "why": "Marks a major shift in German defense strategy toward the militarization of space, signaling an expanding European defense posture.",
-   "impact": 6.8,
+   "why": "A multi-billion-euro investment marks a major shift in European defense posture into space warfare capabilities.",
+   "impact": 6.4,
    "under_radar": true,
-   "gap": 0.58
+   "gap": 0.54
   },
   {
-   "pre": 7,
-   "tier": "primary",
+   "pre": 6,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "BBC World",
+    "The Guardian World"
    ],
-   "n_sources": 1,
-   "ts": 1796385600,
+   "n_sources": 2,
+   "ts": 1796400032,
    "articles": [
     {
-     "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-     "source": "UN News"
+     "title": "How deadly riots in Indonesia's Papua region unfolded",
+     "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
+     "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+     "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Health",
+   "category": "Security",
    "scale": "Regional",
-   "summary": "Suspected cholera and acute watery diarrhoea cases have increased by over 60 percent within three weeks in Somalia. The surge is driven by deepening El Niño flooding across the country.",
-   "why": "Severe flooding compounding waterborne disease outbreaks risks widespread mortality and strain on already fragile health systems in the Horn of Africa.",
-   "impact": 6.6,
+   "summary": "Deadly violence linked to the Papua independence movement in Indonesia has claimed dozens of lives. Police report that at least 62 individuals were killed, including over 50 civilians.",
+   "why": "Reflects a severe and deadly escalation in the ongoing conflict over Papuan independence in Indonesia.",
+   "impact": 6.4,
    "under_radar": true,
-   "gap": 0.56
+   "gap": 0.44
   },
   {
    "pre": 7,
@@ -205,244 +235,130 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1796414719,
+   "ts": 1796428800,
    "articles": [
     {
-     "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-     "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+     "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Tehran hosted an ECO summit bringing together senior officials from 10 nations to seek collective cooperation. The meeting occurs amidst active conflict, heavy sanctions, inflation, and a US naval blockade.",
-   "why": "Highlights regional diplomatic realignment and economic coordination among 10 nations amid high-intensity geopolitical confrontation.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796299200,
-   "articles": [
-    {
-     "title": "Security Council LIVE: Protecting seafarers caught in the crossfire",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168924",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Global",
-   "summary": "A UN Security Council open debate addressed widespread attacks on commercial shipping across the Strait of Hormuz, the Red Sea, and the Black Sea. Disruptions have stranded seafarers and destabilized global maritime supply chains carrying food and energy.",
-   "why": "Attacks across vital maritime corridors directly disrupt global supply chains and threaten commercial trade critical to energy and food security.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796385600,
-   "articles": [
-    {
-     "title": "Gaza: Suspected meningitis cases quadruple",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Local",
-   "summary": "The World Health Organization reported more than 570 suspected cases of meningitis in Gaza since mid-October. Plunging temperatures and ongoing war conditions are compounding the humanitarian crisis.",
-   "why": "A rapid quadrupling of suspected meningitis cases threatens a vulnerable, displaced population lacking adequate medical infrastructure.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796299200,
-   "articles": [
-    {
-     "title": "Gaza floods claim child’s life as UN raises alarm over killing of Palestinian grandfather in West Bank",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168928",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "Winter storms and severe floodwaters in Gaza have caused the drowning of a five-year-old child. In the West Bank, the UN highlighted civilian targeting following reports of a grandfather being fatally shot by Israeli soldiers.",
-   "why": "Civilian casualties from harsh environmental conditions and active conflict underscore the critical deterioration of safety in the Palestinian territories.",
+   "summary": "A US Air Force F-16 crashed near the Strait of Hormuz, with the pilot successfully rescued. The cause of the incident remains under active investigation.",
+   "why": "Military aircraft losses in the contested Strait of Hormuz heighten regional security and geopolitical risks.",
    "impact": 6.0,
    "under_radar": true,
    "gap": 0.5
   },
   {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796299200,
-   "articles": [
-    {
-     "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A drone strike struck a humanitarian guesthouse in Nyala, prompting the top UN official in Sudan to call for the protection of aid personnel. The incident highlights escalating dangers facing relief workers amid the Sudanese conflict.",
-   "why": "Direct attacks on aid facilities jeopardize ongoing relief operations and risk the withdrawal of humanitarian workers from high-need conflict zones.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
+   "pre": 6,
    "tier": "wire",
    "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1796381700,
-   "articles": [
-    {
-     "title": "Japanese court backs overseas same-sex marriage for first time",
-     "link": "https://www.dw.com/en/japanese-court-backs-overseas-same-sex-marriage-for-first-time/a-80138279?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "A Japanese court ruled for the first time that a same-sex marriage conducted abroad in France is legally recognized in Japan. Further legal appeals remain possible.",
-   "why": "A precedent-setting judicial decision advancing legal recognition for same-sex couples in Japan.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 8,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "DW"
+    "BBC World",
+    "The Guardian World"
    ],
    "n_sources": 2,
-   "ts": 1796416169,
+   "ts": 1796408392,
    "articles": [
     {
-     "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
-     "link": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Five killed in explosion at Russian nuclear centre, officials say",
+     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     },
     {
-     "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
-     "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
+     "title": "Five killed in fire at Russian nuclear research centre",
+     "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Security",
    "scale": "National",
-   "summary": "The US Supreme Court declined to halt the execution of Nidal Hasan by firing squad. His defense lawyers had contended that he still held the right to seek a review of his case.",
-   "why": "This clears the way for a rare military execution by firing squad following the denial of final Supreme Court appeals.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.36
+   "summary": "An incident involving an explosion and fire at a Russian nuclear weapons development and research facility killed five people. Emergency officials stated that there is no active threat following the event.",
+   "why": "Fatal accidents inside nuclear weapons facilities carry major security implications and potential contamination risks.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.4
   },
   {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796385600,
-   "articles": [
-    {
-     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Local",
-   "summary": "Flooding caused by rainwater has inundated displacement camps west of Gaza City, prompting UN appeals to remove aid barriers. Displaced families and newborns are residing directly within flooded tents.",
-   "why": "Severe flooding in displacement camps rapidly escalates exposure, hypothermia, and disease risks among displaced populations.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 7,
+   "pre": 5,
    "tier": "wire",
    "sources": [
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1796418052,
+   "ts": 1796391422,
    "articles": [
     {
-     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "title": "Remains of another 21 infants found at former mother-and-baby home",
+     "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The US Supreme Court declined to halt the execution of Nidal Hasan, who killed 13 unarmed soldiers in 2009. His execution is now scheduled for Saturday following previous delays.",
-   "why": "Clears the final legal hurdle for a rare military execution stemming from one of the deadliest mass shootings on a US military base.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
+   "summary": "Investigators discovered the remains of an additional 21 infants at a former mother-and-baby home. This brings the total number of recovered children's bodies to 130 since recovery efforts began in July 2025.",
+   "why": "Unearths systemic institutional abuse, impacting historical accountability and human rights documentation.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 7,
-   "tier": "primary",
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "NPR World"
    ],
    "n_sources": 1,
-   "ts": 1796299200,
+   "ts": 1796384442,
    "articles": [
     {
-     "title": "New plan centres persons with disabilities at heart of aid response",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-     "source": "UN News"
+     "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+     "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+     "source": "NPR World"
     }
    ],
    "skip": false,
-   "category": "Health",
-   "scale": "Global",
-   "summary": "The UN aid coordination agency OCHA launched an initiative to place persons with disabilities at the center of humanitarian responses. The program comes at a time when humanitarian funding reductions are threatening support for vulnerable groups.",
-   "why": "The institutional shift seeks to establish systematic safeguards for disabled persons amid shrinking global humanitarian budgets.",
-   "impact": 5.2,
+   "category": "Tech & Science",
+   "scale": "National",
+   "summary": "US Senators plan to issue subpoenas to Nvidia's board following congressional testimony by CEO Jensen Huang. Separately, regional tensions escalated following reports that Syrian officers were killed in ongoing conflict.",
+   "why": "Congressional subpoenas against the leading AI chipmaker signal escalating government oversight of critical tech infrastructure.",
+   "impact": 5.8,
    "under_radar": false,
-   "gap": 0.42
+   "gap": 0.48
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1796444903,
+   "articles": [
+    {
+     "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
+     "link": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "At least two Australians among miners taken hostage in Pakistan – reports",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Separatists have taken hostages at a Canadian-run mining facility in Pakistan. Captives include at least two Australians alongside two individuals reported to be South African.",
+   "why": "Involves international foreign nationals captured by insurgents, threatening foreign investment and security in Pakistan's resource sector.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.38
   },
   {
    "pre": 7,
@@ -453,7 +369,7 @@
     "DW"
    ],
    "n_sources": 3,
-   "ts": 1796420144,
+   "ts": 1796442488,
    "articles": [
     {
      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
@@ -466,11 +382,6 @@
      "source": "Al Jazeera"
     },
     {
-     "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
-     "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
      "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
      "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
@@ -479,35 +390,35 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Former US national security adviser John Bolton was sentenced to six months in prison for mishandling classified material. The charges stemmed from sharing diary entries covering high-level briefings with his family.",
-   "why": "The imprisonment of a former top national security adviser sets a significant legal precedent for handling classified records.",
-   "impact": 5.2,
+   "summary": "Former US national security adviser John Bolton was sentenced to six months in prison for mishandling classified material. The charges stemmed from sharing diary entries detailing high-level briefings with his family.",
+   "why": "The imprisonment of a former national security adviser establishes a major legal precedent for handling classified records.",
+   "impact": 5.6,
    "under_radar": false,
-   "gap": 0.22
+   "gap": 0.26
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1796361030,
+   "ts": 1796413076,
    "articles": [
     {
-     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-     "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Burnham delays water industry bill after demanding route to public ownership",
+     "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Economy",
    "scale": "National",
-   "summary": "An Australian court ruled that supermarket chain Woolworths misled consumers using fake discounts. The decision arrives amid heightened regulatory scrutiny over duopoly price gouging and anti-competitive practices.",
-   "why": "Establishes legal liability for deceptive pricing practices against a dominant grocery retailer, impacting consumer rights enforcement.",
-   "impact": 5.0,
+   "summary": "Ministers have delayed legislation reshaping water industry regulation across England and Wales following demands from Andy Burnham for a rewrite facilitating public ownership of failing firms. The proposed measure aims to make it easier for authorities to take control of troubled companies.",
+   "why": "Delays and reshapes fundamental regulatory reform for the utility sector across England and Wales toward potential re-nationalization.",
+   "impact": 5.6,
    "under_radar": false,
-   "gap": 0.4
+   "gap": 0.46
   },
   {
    "pre": 7,
@@ -527,11 +438,395 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "Local",
-   "summary": "New York City voted to ban the fastest commercial e-bikes following fatal crashes. The decision comes after 19 people died in the city this year in accidents involving electric bicycles.",
-   "why": "Imposes significant municipal restrictions on urban micro-mobility and delivery logistics in the nation's largest city.",
+   "summary": "New York City voted to ban the fastest commercial e-bikes from its streets. The legislative move follows 19 fatal crashes involving electric bicycles in the city so far this year.",
+   "why": "The ban alters urban transit, safety enforcement, and commercial delivery operations in the nation's largest city.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796416169,
+   "articles": [
+    {
+     "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+     "link": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Supreme Court denied an appeal by Nidal Hasan, clearing the way for his execution by firing squad. Hasan's legal defense had argued he maintained the right to further case review.",
+   "why": "The ruling finalizes capital punishment proceedings in a high-profile military justice case.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1796378400,
+   "articles": [
+    {
+     "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Iraqi nationals seeking better livelihoods abroad have been recruited through big paychecks or deception to fight on the front lines for Russia in Ukraine. Many have died participating in the conflict.",
+   "why": "Highlights the expanding international pipeline of foreign fighters being funneled into Russia's war in Ukraine.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796349116,
+   "articles": [
+    {
+     "title": "Number of billionaires hits record high, banking giant says",
+     "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "The global billionaire population reached an all-time high, according to Swiss bank UBS. The cumulative wealth of these individuals now totals nearly $20 trillion.",
+   "why": "Marks a significant benchmark in global wealth concentration with long-term macroeconomic implications.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796361030,
+   "articles": [
+    {
+     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+     "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "An Australian court ruled that supermarket operator Woolworths misled consumers through fake discounts. The ruling comes as the country's supermarket duopoly faces scrutiny over anti-competitive practices and alleged price gouging.",
+   "why": "The court ruling addresses retail consumer protection and could lead to tighter regulatory oversight of major grocery chains.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796418882,
+   "articles": [
+    {
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "Nvidia shares plummeted alongside broader US market declines amid mounting tech and artificial intelligence concerns. Multiple issues within the sector prompted the widespread investor retreat.",
+   "why": "Market pullbacks in AI bellwethers can significantly affect broader capital markets and technology investments.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796378368,
+   "articles": [
+    {
+     "title": "Young Africans increasingly keen to study and work in China, report shows",
+     "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "A new report reveals an increasing desire among young Africans to pursue education and employment opportunities in China. Economic and educational factors remain the primary catalysts for migration across several African nations.",
+   "why": "Highlights shifting global migration patterns and China's growing soft-power influence across the African continent.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796314395,
+   "articles": [
+    {
+     "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
+     "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Two Nigerian journalists investigating alleged government corruption were remanded in custody under a controversial cyberstalking law ahead of general elections. Their detention has triggered widespread outrage.",
+   "why": "Demonstrates the weaponization of cyberstalking legislation to suppress independent journalism and anti-corruption scrutiny ahead of national elections.",
    "impact": 4.8,
    "under_radar": false,
    "gap": 0.38
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1796445328,
+   "articles": [
+    {
+     "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+     "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "A US F-16 fighter jet crashed off the coast of Oman near the Strait of Hormuz. President Trump confirmed that the pilot was safely rescued.",
+   "why": "The loss of a US combat aircraft in the strategically volatile Strait of Hormuz carries critical military and regional security implications.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.28
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1796436888,
+   "articles": [
+    {
+     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+     "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "US F-16 fighter jet goes down near Strait of Hormuz",
+     "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "An investigation is underway to establish whether an F-16 jet that went down near the Strait of Hormuz was lost to enemy fire or a mechanical failure. Donald Trump stated the pilot was recovered in good shape.",
+   "why": "Determining whether an American fighter was downed by hostile fire is crucial for evaluating immediate military escalation risks.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.28
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796438055,
+   "articles": [
+    {
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "National",
+   "summary": "The US president defended Nvidia CEO Jensen Huang following congressional scrutiny. He labeled microchips \"the most powerful weapon in the world\" and stated that Huang must be protected.",
+   "why": "Executive backing of the leading semiconductor firm signals continued strategic prioritization of domestic chip dominance.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796409287,
+   "articles": [
+    {
+     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+     "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The UK and France condemned Moscow's claims regarding a leaked leader phone call as 'a new low'. Both governments also pushed back against Russia's summoning of their ambassadors.",
+   "why": "Reflects intensifying diplomatic friction and disinformation conflicts between Western European powers and Russia.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1796410154,
+   "articles": [
+    {
+     "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+     "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The UK and France rejected a purported transcript of a call between Andy Burnham and Emmanuel Macron as crude Russian disinformation concerning a Kaliningrad plot. Despite the dismissals, the Kremlin reacted angrily to the document.",
+   "why": "Highlights an escalating information warfare campaign and diplomatic friction between Russia, the UK, and France.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.24
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "NPR World"
+   ],
+   "n_sources": 2,
+   "ts": 1796406322,
+   "articles": [
+    {
+     "title": "Cuba: Plane drops 'independence' leaflets over Havana",
+     "link": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Planes dropped pamphlets titled 'The Declaration of Independence of the Cuban People' over Havana advocating for free elections, press freedom, and religious freedom. A military jet flew over the capital shortly afterward.",
+   "why": "Demonstrates an airborne political challenge to the Cuban regime that prompted an immediate domestic military deployment.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.24
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796419950,
+   "articles": [
+    {
+     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+     "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The head of the BBC issued a warning of 'real jeopardy' facing British media as a decision on the TV licence fee approaches. The statement follows public pushback against proposals to expand the licence fee to streaming platforms.",
+   "why": "Determines the future funding model for the UK's primary public service broadcaster and wider media regulation.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796403159,
+   "articles": [
+    {
+     "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+     "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Morocco and Algeria are engaged in a dispute over mosaic art after UNESCO recognized zellige tiles as part of Algerian heritage. The designation proceeded despite fierce opposition from Morocco.",
+   "why": "Reflects cultural and diplomatic tensions that complicate bilateral relations in North Africa.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
   }
  ]
 }
