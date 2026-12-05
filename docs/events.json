@@ -1,199 +1,31 @@
 {
- "updated": "2026-12-05T04:51:27.779771Z",
+ "updated": "2026-12-05T14:51:29.048095Z",
  "events": [
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796336489,
-   "articles": [
-    {
-     "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-     "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "A massive barrage of Russian drones and missiles overwhelmed air defenses in Kyiv, striking a shopping centre and inflicting casualties. The widespread strikes caused significant destruction and disruption across the capital.",
-   "why": "Marks a severe escalation in urban infrastructure bombardment that challenges air defense capacities and strains civilian safety.",
-   "impact": 7.4,
-   "under_radar": true,
-   "gap": 0.64
-  },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "The Guardian World"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1796438249,
+   "ts": 1796474760,
    "articles": [
     {
-     "title": "Trump strongly defends war with Iran even after midterms drubbing",
-     "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
-     "source": "The Guardian World"
+     "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+     "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Donald Trump vigorously defended the war with Iran during remarks at the Reagan National Defense Forum despite significant midterm election losses driven by voter frustration. He reaffirmed his commitment to the conflict amid widespread public backlash.",
-   "why": "Signals a continued commitment to large-scale military conflict with Iran despite significant domestic political opposition.",
+   "scale": "Regional",
+   "summary": "The EU's top diplomat stated that recent Russian attacks against civilian targets in Ukraine may constitute war crimes. Concurrently, UK intelligence estimates that 1.6 million Russian troops have been killed or injured since the invasion began.",
+   "why": "These casualty milestones and high-level war crime assertions have profound ramifications for international law, military capacities, and future diplomatic relations.",
    "impact": 7.2,
    "under_radar": true,
    "gap": 0.62
   },
   {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796325057,
-   "articles": [
-    {
-     "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-     "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Syrian officials reported a naval chief was killed in a strike during a Saudi exercise. Yemen's Houthis claimed responsibility, stating they targeted two Saudi military bases.",
-   "why": "The strike escalates regional military tensions and threatens cross-border security alignments in the Middle East.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796390760,
-   "articles": [
-    {
-     "title": "Wall Street to launch all-night share trading",
-     "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "Five US stock exchanges, including the Nasdaq, will introduce 24-hour trading starting this Sunday. This launch will mark the onset of round-the-clock trading for Wall Street.",
-   "why": "Fundamentally transforms liquidity, risk management, and market accessibility in global financial infrastructure.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1796293797,
-   "articles": [
-    {
-     "title": "Thousands missing since Nepal flood disaster declared dead",
-     "link": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "National",
-   "summary": "Nepali authorities have officially declared dead thousands of people missing since the catastrophic August floods. This announcement raises the overall disaster death toll to over 5,000.",
-   "why": "Marks an immense loss of life in one of Nepal's deadliest flood disasters, with lasting humanitarian and economic consequences.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796396382,
-   "articles": [
-    {
-     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-     "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "US employment unexpectedly dropped by 6,000 jobs in November ahead of an upcoming Federal Reserve interest rate decision. This contradicted economist projections of a 90,000-job increase.",
-   "why": "An unexpected contraction in US payrolls directly affects monetary policy decisions and signals potential labor market weakness.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796323983,
-   "articles": [
-    {
-     "title": "China seeks to regulate relationships between humans and robots",
-     "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "National",
-   "summary": "China has proposed regulations aimed at governing interpersonal relationships between humans and robots. The draft rules seek to deter individuals from developing romantic feelings for robots and to curb excessive emotional companionship.",
-   "why": "Represents one of the world's first major regulatory frameworks addressing the psychological and societal impacts of affective artificial intelligence.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1796388660,
-   "articles": [
-    {
-     "title": "Is Germany gearing up for a space war?",
-     "link": "https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Germany is planning to allocate nearly €7 billion toward space weapons in response to capabilities developed by Russia, China, and the US.",
-   "why": "A multi-billion-euro investment marks a major shift in European defense posture into space warfare capabilities.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
    "pre": 6,
    "tier": "wire",
    "sources": [
@@ -201,272 +33,27 @@
     "The Guardian World"
    ],
    "n_sources": 2,
-   "ts": 1796400032,
+   "ts": 1796473719,
    "articles": [
     {
-     "title": "How deadly riots in Indonesia's Papua region unfolded",
-     "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     },
     {
-     "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-     "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-     "source": "The Guardian World"
-    },
-    {
-     "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
-     "link": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
+     "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "Deadly violence linked to the Papua independence movement in Indonesia has claimed dozens of lives. Police report that at least 62 individuals were killed, including over 50 civilians.",
-   "why": "Reflects a severe and deadly escalation in the ongoing conflict over Papuan independence in Indonesia.",
-   "impact": 6.4,
+   "summary": "A US F-16 fighter jet pilot was rescued after the aircraft was downed in the vicinity of the Strait of Hormuz. Donald Trump indicated the pilot is in good condition, though the precise cause of the crash remains unknown.",
+   "why": "A US military aircraft loss in the strategically critical Strait of Hormuz carries significant risks of immediate military escalation.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1796428800,
-   "articles": [
-    {
-     "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "A US Air Force F-16 crashed near the Strait of Hormuz, with the pilot successfully rescued. The cause of the incident remains under active investigation.",
-   "why": "Military aircraft losses in the contested Strait of Hormuz heighten regional security and geopolitical risks.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1796408392,
-   "articles": [
-    {
-     "title": "Five killed in explosion at Russian nuclear centre, officials say",
-     "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Five killed in fire at Russian nuclear research centre",
-     "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "An incident involving an explosion and fire at a Russian nuclear weapons development and research facility killed five people. Emergency officials stated that there is no active threat following the event.",
-   "why": "Fatal accidents inside nuclear weapons facilities carry major security implications and potential contamination risks.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796391422,
-   "articles": [
-    {
-     "title": "Remains of another 21 infants found at former mother-and-baby home",
-     "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Investigators discovered the remains of an additional 21 infants at a former mother-and-baby home. This brings the total number of recovered children's bodies to 130 since recovery efforts began in July 2025.",
-   "why": "Unearths systemic institutional abuse, impacting historical accountability and human rights documentation.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "NPR World"
-   ],
-   "n_sources": 1,
-   "ts": 1796384442,
-   "articles": [
-    {
-     "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
-     "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "National",
-   "summary": "US Senators plan to issue subpoenas to Nvidia's board following congressional testimony by CEO Jensen Huang. Separately, regional tensions escalated following reports that Syrian officers were killed in ongoing conflict.",
-   "why": "Congressional subpoenas against the leading AI chipmaker signal escalating government oversight of critical tech infrastructure.",
-   "impact": 5.8,
-   "under_radar": false,
    "gap": 0.48
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "DW",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1796444903,
-   "articles": [
-    {
-     "title": "Pakistan: Separatists seize hostages at Canadian-run mine",
-     "link": "https://www.dw.com/en/pakistan-separatists-seize-hostages-at-canadian-run-mine/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "At least two Australians among miners taken hostage in Pakistan – reports",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Separatists have taken hostages at a Canadian-run mining facility in Pakistan. Captives include at least two Australians alongside two individuals reported to be South African.",
-   "why": "Involves international foreign nationals captured by insurgents, threatening foreign investment and security in Pakistan's resource sector.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "BBC World",
-    "DW"
-   ],
-   "n_sources": 3,
-   "ts": 1796442488,
-   "articles": [
-    {
-     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-     "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Ex-Trump adviser John Bolton receives 6-month prison sentence",
-     "link": "https://www.dw.com/en/ex-trump-adviser-john-bolton-receives-6-month-prison-sentence/a-80146641?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Former US national security adviser John Bolton was sentenced to six months in prison for mishandling classified material. The charges stemmed from sharing diary entries detailing high-level briefings with his family.",
-   "why": "The imprisonment of a former national security adviser establishes a major legal precedent for handling classified records.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.26
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1796413076,
-   "articles": [
-    {
-     "title": "Burnham delays water industry bill after demanding route to public ownership",
-     "link": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "Ministers have delayed legislation reshaping water industry regulation across England and Wales following demands from Andy Burnham for a rewrite facilitating public ownership of failing firms. The proposed measure aims to make it easier for authorities to take control of troubled companies.",
-   "why": "Delays and reshapes fundamental regulatory reform for the utility sector across England and Wales toward potential re-nationalization.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796343565,
-   "articles": [
-    {
-     "title": "New York City to ban fast e-bikes after fatal crashes",
-     "link": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Local",
-   "summary": "New York City voted to ban the fastest commercial e-bikes from its streets. The legislative move follows 19 fatal crashes involving electric bicycles in the city so far this year.",
-   "why": "The ban alters urban transit, safety enforcement, and commercial delivery operations in the nation's largest city.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1796416169,
-   "articles": [
-    {
-     "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
-     "link": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "The US Supreme Court denied an appeal by Nidal Hasan, clearing the way for his execution by firing squad. Hasan's legal defense had argued he maintained the right to further case review.",
-   "why": "The ruling finalizes capital punishment proceedings in a high-profile military justice case.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
   },
   {
    "pre": 7,
@@ -484,109 +71,85 @@
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
+   "category": "Security",
    "scale": "Regional",
-   "summary": "Iraqi nationals seeking better livelihoods abroad have been recruited through big paychecks or deception to fight on the front lines for Russia in Ukraine. Many have died participating in the conflict.",
-   "why": "Highlights the expanding international pipeline of foreign fighters being funneled into Russia's war in Ukraine.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796349116,
-   "articles": [
-    {
-     "title": "Number of billionaires hits record high, banking giant says",
-     "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "The global billionaire population reached an all-time high, according to Swiss bank UBS. The cumulative wealth of these individuals now totals nearly $20 trillion.",
-   "why": "Marks a significant benchmark in global wealth concentration with long-term macroeconomic implications.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
+   "summary": "Iraqi citizens traveling abroad for work have been lured by high pay or deceived by recruiters into fighting for Russia on the Ukrainian front lines. Many of these foreign recruits have subsequently been killed in combat.",
+   "why": "It highlights how the Ukraine war is drawing in vulnerable foreign recruits through predatory channels, broadening the human toll across borders.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1796361030,
+   "ts": 1796468424,
    "articles": [
     {
-     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-     "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+     "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Economy",
    "scale": "National",
-   "summary": "An Australian court ruled that supermarket operator Woolworths misled consumers through fake discounts. The ruling comes as the country's supermarket duopoly faces scrutiny over anti-competitive practices and alleged price gouging.",
-   "why": "The court ruling addresses retail consumer protection and could lead to tighter regulatory oversight of major grocery chains.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
+   "summary": "Chinese electric vehicle manufacturers are preparing to enter the British car market, which could trigger a domestic price war. UK Geely leadership noted that Britain remains an attractive market due to its wealth and lack of steep tariffs on Chinese vehicles.",
+   "why": "The influx of lower-priced Chinese electric vehicles could dramatically reshape the UK automotive retail market and lower costs for consumers while challenging local competition.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "NPR World"
    ],
    "n_sources": 1,
-   "ts": 1796418882,
+   "ts": 1796467388,
    "articles": [
     {
-     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-     "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+     "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+     "source": "NPR World"
     }
    ],
    "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "Nvidia shares plummeted alongside broader US market declines amid mounting tech and artificial intelligence concerns. Multiple issues within the sector prompted the widespread investor retreat.",
-   "why": "Market pullbacks in AI bellwethers can significantly affect broader capital markets and technology investments.",
-   "impact": 5.0,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Gunmen assaulted a mining camp in Balochistan, Pakistan, killing four civilians and one security personnel member. Approximately two dozen people, including foreign nationals, remain held hostage following the attack.",
+   "why": "The deadly assault and ongoing hostage crisis heighten regional insecurity and threaten foreign investment and industrial operations in the province.",
+   "impact": 5.8,
    "under_radar": false,
-   "gap": 0.4
+   "gap": 0.48
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1796378368,
+   "ts": 1796414040,
    "articles": [
     {
-     "title": "Young Africans increasingly keen to study and work in China, report shows",
-     "link": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "US Supreme Court refuses to halt Nidal Hasan's firing squad execution",
+     "link": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "A new report reveals an increasing desire among young Africans to pursue education and employment opportunities in China. Economic and educational factors remain the primary catalysts for migration across several African nations.",
-   "why": "Highlights shifting global migration patterns and China's growing soft-power influence across the African continent.",
-   "impact": 5.0,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Supreme Court rejected an appeal to halt the firing squad execution of Nidal Hasan, convicted of killing 13 people at Fort Hood. A federal appeals court had earlier overturned an order pausing the execution.",
+   "why": "It clears the path for the rare execution of a former military officer by firing squad under US military justice.",
+   "impact": 5.6,
    "under_radar": false,
-   "gap": 0.4
+   "gap": 0.46
   },
   {
    "pre": 7,
@@ -606,224 +169,128 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Two Nigerian journalists investigating alleged government corruption were remanded in custody under a controversial cyberstalking law ahead of general elections. Their detention has triggered widespread outrage.",
-   "why": "Demonstrates the weaponization of cyberstalking legislation to suppress independent journalism and anti-corruption scrutiny ahead of national elections.",
-   "impact": 4.8,
+   "summary": "Two Nigerian journalists investigating government corruption were remanded in custody under a controversial cyberstalking law ahead of general elections. The detentions have triggered widespread public outrage.",
+   "why": "Using cyberstalking laws to detain investigative reporters undermines press freedom and transparency preceding critical national elections.",
+   "impact": 5.6,
    "under_radar": false,
-   "gap": 0.38
+   "gap": 0.46
   },
   {
-   "pre": 6,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1796445328,
-   "articles": [
-    {
-     "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-     "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "A US F-16 fighter jet crashed off the coast of Oman near the Strait of Hormuz. President Trump confirmed that the pilot was safely rescued.",
-   "why": "The loss of a US combat aircraft in the strategically volatile Strait of Hormuz carries critical military and regional security implications.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.28
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1796436888,
-   "articles": [
-    {
-     "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-     "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-     "link": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "An investigation is underway to establish whether an F-16 jet that went down near the Strait of Hormuz was lost to enemy fire or a mechanical failure. Donald Trump stated the pilot was recovered in good shape.",
-   "why": "Determining whether an American fighter was downed by hostile fire is crucial for evaluating immediate military escalation risks.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.28
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796438055,
-   "articles": [
-    {
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "National",
-   "summary": "The US president defended Nvidia CEO Jensen Huang following congressional scrutiny. He labeled microchips \"the most powerful weapon in the world\" and stated that Huang must be protected.",
-   "why": "Executive backing of the leading semiconductor firm signals continued strategic prioritization of domestic chip dominance.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796409287,
-   "articles": [
-    {
-     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-     "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The UK and France condemned Moscow's claims regarding a leaked leader phone call as 'a new low'. Both governments also pushed back against Russia's summoning of their ambassadors.",
-   "why": "Reflects intensifying diplomatic friction and disinformation conflicts between Western European powers and Russia.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1796410154,
-   "articles": [
-    {
-     "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-     "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-     "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The UK and France rejected a purported transcript of a call between Andy Burnham and Emmanuel Macron as crude Russian disinformation concerning a Kaliningrad plot. Despite the dismissals, the Kremlin reacted angrily to the document.",
-   "why": "Highlights an escalating information warfare campaign and diplomatic friction between Russia, the UK, and France.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.24
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "DW",
     "NPR World"
    ],
-   "n_sources": 2,
-   "ts": 1796406322,
-   "articles": [
-    {
-     "title": "Cuba: Plane drops 'independence' leaflets over Havana",
-     "link": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-     "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Planes dropped pamphlets titled 'The Declaration of Independence of the Cuban People' over Havana advocating for free elections, press freedom, and religious freedom. A military jet flew over the capital shortly afterward.",
-   "why": "Demonstrates an airborne political challenge to the Cuban regime that prompted an immediate domestic military deployment.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.24
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
    "n_sources": 1,
-   "ts": 1796419950,
+   "ts": 1796384442,
    "articles": [
     {
-     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+     "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+     "source": "NPR World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The head of the BBC issued a warning of 'real jeopardy' facing British media as a decision on the TV licence fee approaches. The statement follows public pushback against proposals to expand the licence fee to streaming platforms.",
-   "why": "Determines the future funding model for the UK's primary public service broadcaster and wider media regulation.",
-   "impact": 4.4,
+   "summary": "US senators have resolved to escalate investigations and seek subpoenas for Nvidia's board following CEO Jensen Huang's testimony. Simultaneously, tensions in the Gulf risk expanding following the killing of Syrian officers.",
+   "why": "Congressional subpoenas targeting leading artificial intelligence hardware executives could trigger major regulatory and market repercussions for the global tech sector.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.44
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1796403159,
+   "ts": 1796481840,
    "articles": [
     {
-     "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-     "link": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Armenia's draft equality law leaves queer citizens skeptical",
+     "link": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Armenia's draft equality law includes sexual orientation for the first time, an initiative PM Pashinyan states is meant to curb EU asylum claims. Queer citizens express skepticism, warning that protections will mean little without actual enforcement.",
+   "why": "It marks a notable legislative development for civil rights in Armenia, though its impact hinges entirely on practical enforcement.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796461079,
+   "articles": [
+    {
+     "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+     "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "War has forced schools in besieged Taiz to close, disrupting the education of more than 500,000 children. Students are now forced to learn from home amid the conflict.",
+   "why": "Prolonged disruption of basic education for over half a million children severely harms long-term regional development and social stability.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1796468160,
+   "articles": [
+    {
+     "title": "Barrow seeking third term in Gambia's presidential election",
+     "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Morocco and Algeria are engaged in a dispute over mosaic art after UNESCO recognized zellige tiles as part of Algerian heritage. The designation proceeded despite fierce opposition from Morocco.",
-   "why": "Reflects cultural and diplomatic tensions that complicate bilateral relations in North Africa.",
+   "scale": "National",
+   "summary": "Incumbent Adama Barrow is seeking a third term in Gambia's presidential election, with polls indicating he is on course for victory. His campaign faces rising voter concerns regarding inflation and persistent electrical grid instability.",
+   "why": "The national election determines governance, economic stability, and basic infrastructure reliability for the entire Gambian population.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1796459460,
+   "articles": [
+    {
+     "title": "Germany news: Wadephul urges Pakistan, China to help end Ukraine war",
+     "link": "https://www.dw.com/en/germany-news-wadephul-urges-pakistan-china-to-help-end-ukraine-war/live-80147897?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "German Foreign Minister Wadephul called on Pakistan and China to assist in ending Russia's war in Ukraine ahead of an official visit to Asia. Additionally, Canadian Premier Mark Carney was designated the winner of the 2027 Charlemagne Prize.",
+   "why": "Diplomatic appeals to influential regional powers like China and Pakistan reflect ongoing international efforts to resolve the war in Ukraine.",
    "impact": 4.0,
    "under_radar": false,
    "gap": 0.3
