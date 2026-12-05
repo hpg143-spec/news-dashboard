@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-05T14:51:29.048095Z",
+ "updated": "2026-12-05T22:07:30.181276Z",
  "events": [
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1796504636,
+   "articles": [
+    {
+     "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "US Army executes Fort Hood gunman Nidal Hasan by firing squad",
+     "link": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "US military executes Fort Hood shooter by firing squad",
+     "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "US executes Fort Hood shooter by military firing squad",
+     "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US military executed Fort Hood shooter Nidal Hasan by firing squad at Fort Hood. The military carried out the capital punishment after his conviction for the mass shooting.",
+   "why": "A rare military execution, particularly conducted by firing squad, establishes an extraordinary legal and historical precedent in the US armed forces.",
+   "impact": 7.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
   {
    "pre": 7,
    "tier": "wire",
@@ -18,41 +59,341 @@
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The EU's top diplomat stated that recent Russian attacks against civilian targets in Ukraine may constitute war crimes. Concurrently, UK intelligence estimates that 1.6 million Russian troops have been killed or injured since the invasion began.",
-   "why": "These casualty milestones and high-level war crime assertions have profound ramifications for international law, military capacities, and future diplomatic relations.",
+   "scale": "Global",
+   "summary": "The European Union's top diplomat stated that recent Russian strikes on Ukrainian civilian infrastructure could constitute war crimes. Concurrently, UK intelligence reported that Russia has suffered 1.6 million troops killed or injured since the invasion began.",
+   "why": "Formal international assessments of war crimes and extreme casualty rates reflect the devastating scale and legal ramifications of the conflict.",
    "impact": 7.2,
    "under_radar": true,
    "gap": 0.62
   },
   {
-   "pre": 6,
+   "pre": 8,
    "tier": "wire",
    "sources": [
-    "BBC World",
+    "NPR World",
     "The Guardian World"
    ],
    "n_sources": 2,
-   "ts": 1796473719,
+   "ts": 1796393690,
    "articles": [
     {
-     "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+     "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+     "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+     "source": "NPR World"
+    },
+    {
+     "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+     "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Edmundo González, widely recognized as the winner of Venezuela's last presidential election, has returned from exile in Spain. He had left Venezuela more than two years prior to evade arrest amid a government crackdown.",
+   "why": "The return of Venezuela's recognized opposition election winner could dramatically alter internal political dynamics and reignite challenges to the Maduro regime.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796385600,
+   "articles": [
+    {
+     "title": "Gaza: Suspected meningitis cases quadruple",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168934",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "More than 570 suspected cases of meningitis have been reported in Gaza since mid-October, according to the World Health Organization. The WHO warned that falling temperatures are worsening an already dire humanitarian crisis.",
+   "why": "A rapid quadrupling of suspected meningitis cases threatens mass casualties among displaced populations living without adequate medical infrastructure.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796502674,
+   "articles": [
+    {
+     "title": "Hezbollah supporters block roads in protest over disarmament",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Supporters of Hezbollah blocked roads during demonstrations protesting against disarmament efforts.",
+   "why": "Resistance to disarmament by armed groups threatens fragile ceasefires and state security in Lebanon.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796501201,
+   "articles": [
+    {
+     "title": "Is Iran’s influence weakening in Iraq?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A campaign to establish state control over oil and weaponry in Iraq has escalated tensions with Tehran. The shift raises questions regarding the extent of Iran's ongoing influence in the country.",
+   "why": "Shifts in sovereign control over Iraqi energy and security assets directly alter Middle Eastern geopolitical balances.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796385600,
+   "articles": [
+    {
+     "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "Cases of acute watery diarrhoea and suspected cholera surged by over 60 percent in three weeks across Somalia, according to the WHO. The outbreak has been exacerbated by severe El Niño flooding.",
+   "why": "The compound crisis of El Niño flooding and soaring cholera transmission threatens to overwhelm local healthcare capacity across vulnerable Somali communities.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796499777,
+   "articles": [
+    {
+     "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+     "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Eisenkot is expected to report the formation of a government to Israel's president ahead of a December 6 deadline. The stability and fate of the potential administration depend on Ultra-Orthodox and Arab political parties.",
+   "why": "The composition and survival of the Israeli government dictate national security policies and regional war posture.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 9,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1796508127,
+   "articles": [
+    {
+     "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     },
     {
-     "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-     "link": "https://www.theguardian.com/us-news/2026/dec/04/us-f-16-fighter-jet-crash-strait-of-hormuz",
+     "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+     "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "One Australian hostage killed by militants in Pakistan mine attack",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "Regional",
-   "summary": "A US F-16 fighter jet pilot was rescued after the aircraft was downed in the vicinity of the Strait of Hormuz. Donald Trump indicated the pilot is in good condition, though the precise cause of the crash remains unknown.",
-   "why": "A US military aircraft loss in the strategically critical Strait of Hormuz carries significant risks of immediate military escalation.",
-   "impact": 6.8,
+   "scale": "National",
+   "summary": "Militants attacked the Reko Diq mining project in Balochistan, Pakistan, killing eight people, including three foreign nationals and an Australian hostage. Dozens more were taken hostage during the assault.",
+   "why": "A lethal militant attack on a major international mining project threatens critical foreign investment and escalates regional security tensions in Balochistan.",
+   "impact": 6.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796434941,
+   "articles": [
+    {
+     "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+     "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "The Democratic Alliance was excluded from power by the African National Congress in Gauteng, despite securing the most votes in the economic hub. Some South Africans have expressed frustration over the ANC's continued control.",
+   "why": "Coalition maneuvers in South Africa's economic center determine regional governance and economic policy stability.",
+   "impact": 6.2,
    "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796429493,
+   "articles": [
+    {
+     "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+     "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "Delhi's severe air toxicity has altered daily life for residents, forcing families to restrict children's time outdoors. The pollution significantly impacts even those capable of affording protective measures.",
+   "why": "Severe air pollution in a major metropolis presents an acute public health crisis affecting tens of millions of people.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796460880,
+   "articles": [
+    {
+     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+     "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The Fort Hood attacker was executed by firing squad. This marked the first military execution by firing squad in the United States since 1945.",
+   "why": "It represents a rare milestone in military capital punishment procedures, being the first such execution in decades.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796385600,
+   "articles": [
+    {
+     "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "The UN food agency is appealing for nearly $3 billion to help 80 million people produce their own food. The agency cited testimonials from Yemen showing that targeted agricultural aid enables families to increase crop output and income.",
+   "why": "Securing billions in agricultural funding affects food security and self-reliance for tens of millions facing hunger globally.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796385600,
+   "articles": [
+    {
+     "title": "Born amid the floods of Gaza: UN calls for removal of aid barriers",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168930",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "Displaced Palestinians in Gaza City face worsening conditions as rainwater floods makeshift camps housing newborns and children. The United Nations has called for the immediate removal of barriers to humanitarian aid.",
+   "why": "Severe weather conditions compound displacement and sanitation failures, significantly heightening disease and infant mortality risks.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796482471,
+   "articles": [
+    {
+     "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+     "link": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Brazil's Supreme Court is considering legislation that could reduce prison terms for individuals convicted in the January 2023 government attacks. This potential reduction could also affect former President Jair Bolsonaro's sentence.",
+   "why": "Modifying sentences for participants in democratic insurrections carries major constitutional and political repercussions in Brazil.",
+   "impact": 5.8,
+   "under_radar": false,
    "gap": 0.48
   },
   {
@@ -73,56 +414,32 @@
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "Iraqi citizens traveling abroad for work have been lured by high pay or deceived by recruiters into fighting for Russia on the Ukrainian front lines. Many of these foreign recruits have subsequently been killed in combat.",
-   "why": "It highlights how the Ukraine war is drawing in vulnerable foreign recruits through predatory channels, broadening the human toll across borders.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
+   "summary": "Iraqi nationals recruited through promises of high pay or deception have suffered casualties fighting on front lines for Russia in Ukraine.",
+   "why": "The recruitment of foreign mercenaries from economically vulnerable nations reveals expanding networks supporting the Russian military effort.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
   },
   {
-   "pre": 7,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "The Guardian World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1796468424,
+   "ts": 1796499328,
    "articles": [
     {
-     "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-     "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-     "source": "The Guardian World"
+     "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+     "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Economy",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "Chinese electric vehicle manufacturers are preparing to enter the British car market, which could trigger a domestic price war. UK Geely leadership noted that Britain remains an attractive market due to its wealth and lack of steep tariffs on Chinese vehicles.",
-   "why": "The influx of lower-priced Chinese electric vehicles could dramatically reshape the UK automotive retail market and lower costs for consumers while challenging local competition.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "NPR World"
-   ],
-   "n_sources": 1,
-   "ts": 1796467388,
-   "articles": [
-    {
-     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-     "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Gunmen assaulted a mining camp in Balochistan, Pakistan, killing four civilians and one security personnel member. Approximately two dozen people, including foreign nationals, remain held hostage following the attack.",
-   "why": "The deadly assault and ongoing hostage crisis heighten regional insecurity and threaten foreign investment and industrial operations in the province.",
+   "summary": "Luigi Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, stated that public admiration toward him is unwarranted and misplaced. He formally requested a 25-year prison sentence.",
+   "why": "Legal proceedings in a high-profile assassination case carry significant implications for corporate security and criminal justice.",
    "impact": 5.8,
    "under_radar": false,
    "gap": 0.48
@@ -145,8 +462,8 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The US Supreme Court rejected an appeal to halt the firing squad execution of Nidal Hasan, convicted of killing 13 people at Fort Hood. A federal appeals court had earlier overturned an order pausing the execution.",
-   "why": "It clears the path for the rare execution of a former military officer by firing squad under US military justice.",
+   "summary": "The US Supreme Court declined to halt the firing squad execution of Nidal Hasan, who was convicted of killing 13 people at Fort Hood in 2009. The decision follows an appeals court ruling that cleared the way for the execution.",
+   "why": "A US Supreme Court refusal to intervene clears a definitive path toward a rare military execution by firing squad.",
    "impact": 5.6,
    "under_radar": false,
    "gap": 0.46
@@ -155,25 +472,85 @@
    "pre": 7,
    "tier": "wire",
    "sources": [
+    "BBC World",
+    "DW",
     "The Guardian World"
    ],
-   "n_sources": 1,
-   "ts": 1796314395,
+   "n_sources": 3,
+   "ts": 1796475694,
    "articles": [
     {
-     "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-     "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+     "title": "Highway tunnel fire in China kills 26, state media reports",
+     "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "China: Dozens killed as truck catches fire inside tunnel",
+     "link": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+     "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Security",
    "scale": "National",
-   "summary": "Two Nigerian journalists investigating government corruption were remanded in custody under a controversial cyberstalking law ahead of general elections. The detentions have triggered widespread public outrage.",
-   "why": "Using cyberstalking laws to detain investigative reporters undermines press freedom and transparency preceding critical national elections.",
-   "impact": 5.6,
+   "summary": "A truck fire inside an expressway tunnel in southern China killed 26 people, according to state media. The incident resulted in significant loss of life within the enclosed highway corridor.",
+   "why": "A catastrophic tunnel fire highlights severe subterranean transit safety risks and demands heightened regulatory scrutiny.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.46
+   "gap": 0.24
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796498259,
+   "articles": [
+    {
+     "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Baloch separatists launched an attack on the Reko Diq gold and copper mine in Pakistan, killing nine people.",
+   "why": "Deadly insurgent attacks on major resource projects threaten regional stability and critical mining investments.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1796467388,
+   "articles": [
+    {
+     "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+     "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Gunmen raided a mining camp in Balochistan, Pakistan, killing four civilians and one security officer. Approximately two dozen people, including foreign nationals, remain held hostage following the attack.",
+   "why": "The kidnapping of dozens of workers, including foreign nationals, creates an acute security and diplomatic hostage crisis.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
   },
   {
    "pre": 7,
@@ -191,13 +568,85 @@
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Economy",
    "scale": "National",
-   "summary": "US senators have resolved to escalate investigations and seek subpoenas for Nvidia's board following CEO Jensen Huang's testimony. Simultaneously, tensions in the Gulf risk expanding following the killing of Syrian officers.",
-   "why": "Congressional subpoenas targeting leading artificial intelligence hardware executives could trigger major regulatory and market repercussions for the global tech sector.",
+   "summary": "US senators are seeking to subpoena Nvidia's board following testimony from CEO Jensen Huang as they expand investigations into the company's knowledge.",
+   "why": "Congressional subpoenas against the leading AI chipmaker could signal increased regulatory scrutiny and governance risks for the tech sector.",
    "impact": 5.4,
    "under_radar": false,
    "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796468424,
+   "articles": [
+    {
+     "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+     "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Regional",
+   "summary": "According to Geely leadership, Chinese electric vehicle manufacturers entering the UK market could trigger domestic price reductions. Exporters view Britain as an attractive market due to its high wealth and lack of steep tariffs.",
+   "why": "An influx of competitive Chinese electric vehicles into the UK could substantially disrupt domestic automotive pricing and market share.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796502862,
+   "articles": [
+    {
+     "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Demonstrators carried coffins during a march in London to protest against upcoming UK immigration reforms. The contested reforms are scheduled to take effect in January.",
+   "why": "Protests against pending national immigration policy reflect broad civic opposition to imminent legal shifts.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796501796,
+   "articles": [
+    {
+     "title": "Greece tax site temporarily taken offline over cyber-attack",
+     "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "National",
+   "summary": "Greek authorities took the national tax website temporarily offline following a cyber-attack against government systems. Officials are actively investigating the origin and scope of the intrusion.",
+   "why": "Cyber intrusions targeting core government infrastructure expose systemic digital vulnerabilities and temporarily halt critical civic services.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
   },
   {
    "pre": 7,
@@ -217,11 +666,59 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Armenia's draft equality law includes sexual orientation for the first time, an initiative PM Pashinyan states is meant to curb EU asylum claims. Queer citizens express skepticism, warning that protections will mean little without actual enforcement.",
-   "why": "It marks a notable legislative development for civil rights in Armenia, though its impact hinges entirely on practical enforcement.",
-   "impact": 5.2,
+   "summary": "Armenia's draft equality law includes protections based on sexual orientation for the first time. However, queer citizens express skepticism that the law will bring real change without proper enforcement mechanisms.",
+   "why": "Introducing statutory anti-discrimination protections for sexual orientation is a landmark legal milestone, despite significant domestic enforcement doubts.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.42
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796497235,
+   "articles": [
+    {
+     "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "State",
+   "summary": "A report indicates that Victoria's treaty with First Nations people could contribute $2.3 billion to the state economy by boosting jobs, improving health, and decreasing incarceration rates. The economic benefit is estimated to be more than double its operational costs.",
+   "why": "Formal treaty agreements with Indigenous populations hold significant structural, legal, and fiscal consequences for state-level governance.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796414592,
+   "articles": [
+    {
+     "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+     "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The president has offered total backing for Nvidia's chief executive Jensen Huang. This stance diverges from many within his party and carries notable political risks.",
+   "why": "U.S. executive backing for leading semiconductor firms influences national industrial and technological strategy.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
   },
   {
    "pre": 7,
@@ -230,19 +727,19 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1796461079,
+   "ts": 1796484001,
    "articles": [
     {
-     "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
-     "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+     "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+     "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "War has forced schools in besieged Taiz to close, disrupting the education of more than 500,000 children. Students are now forced to learn from home amid the conflict.",
-   "why": "Prolonged disruption of basic education for over half a million children severely harms long-term regional development and social stability.",
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Iran's Foreign Minister Araghchi stated that US war goals have failed and urged a negotiated solution. He also asserted that Tehran maintains the right to defend itself by striking US targets across the region.",
+   "why": "Rhetorical escalations and threats against US military targets reflect persistent risks of broader regional conflict.",
    "impact": 4.6,
    "under_radar": false,
    "gap": 0.36
@@ -263,13 +760,61 @@
     }
    ],
    "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Gambian President Adama Barrow is seeking a third term, with polls indicating he is poised for victory. The campaign comes amid voter discontent regarding inflation and persistent electricity supply issues.",
+   "why": "The outcome will determine governance and policy continuity in Gambia amidst severe domestic economic challenges.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796500603,
+   "articles": [
+    {
+     "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+     "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
    "category": "Geopolitics",
    "scale": "National",
-   "summary": "Incumbent Adama Barrow is seeking a third term in Gambia's presidential election, with polls indicating he is on course for victory. His campaign faces rising voter concerns regarding inflation and persistent electrical grid instability.",
-   "why": "The national election determines governance, economic stability, and basic infrastructure reliability for the entire Gambian population.",
-   "impact": 4.6,
+   "summary": "Members of the Student List movement informed the Palestinian ambassador that they will push Serbia's incoming government to halt arms exports to Israel. The group also stated it will advocate for classifying Israel's actions in Gaza as genocide.",
+   "why": "Advocacy by political factions to end defense exports can influence state foreign policy and bilateral defense ties.",
+   "impact": 4.4,
    "under_radar": false,
-   "gap": 0.36
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796499250,
+   "articles": [
+    {
+     "title": "Doha Forum 2026: Can global trust be rebuilt?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Nearly 7,000 delegates from 126 nations gathered at the Doha Forum 2026. The summit convenes amid ongoing Middle East conflicts to address whether global trust can be restored.",
+   "why": "Multilateral summits provide a venue for diplomatic dialogue amidst active international conflicts.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
   },
   {
    "pre": 7,
@@ -289,8 +834,8 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Global",
-   "summary": "German Foreign Minister Wadephul called on Pakistan and China to assist in ending Russia's war in Ukraine ahead of an official visit to Asia. Additionally, Canadian Premier Mark Carney was designated the winner of the 2027 Charlemagne Prize.",
-   "why": "Diplomatic appeals to influential regional powers like China and Pakistan reflect ongoing international efforts to resolve the war in Ukraine.",
+   "summary": "Ahead of a trip to Asia, Foreign Minister Wadephul called on China and Pakistan to help negotiate an end to the war in Ukraine.",
+   "why": "Diplomatic pressure on major non-Western powers is a critical factor in diplomatic attempts to resolve the Russo-Ukrainian war.",
    "impact": 4.0,
    "under_radar": false,
    "gap": 0.3
