@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T07:12:41.691779Z",
+ "updated": "2026-12-11T02:07:23.856726Z",
  "events": [
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796952771,
+   "articles": [
+    {
+     "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Gadi Eisenkot was sworn in as Israeli prime minister after ousting Benjamin Netanyahu in a Knesset vote. World leaders from the US, France, the UK, the EU, and Ukraine welcomed the transition.",
+   "why": "A change of leadership in Israel significantly alters Middle Eastern security dynamics, governance, and international diplomacy.",
+   "impact": 8.0,
+   "under_radar": true,
+   "gap": 0.7
+  },
   {
    "pre": 7,
    "tier": "primary",
@@ -14,81 +38,156 @@
      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
      "link": "https://news.un.org/feed/view/en/story/2026/12/1168966",
      "source": "UN News"
-    },
-    {
-     "title": "Ebola patients treated under gunfire as violence threatens DR Congo response",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168959",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "The UN Security Council convened to address the Democratic Republic of the Congo's worst Ebola outbreak, which has caused over 6,000 deaths and nearly 13,000 cases since May. Ongoing violence has forced health workers to treat patients under gunfire.",
-   "why": "A massive epidemic of a high-fatality pathogen actively disrupted by warfare risks catastrophic loss of life and wider spread.",
-   "impact": 7.6,
-   "under_radar": true,
-   "gap": 0.66
-  },
-  {
-   "pre": 10,
-   "tier": "primary",
-   "sources": [
-    "Al Jazeera",
-    "UN News"
-   ],
-   "n_sources": 2,
-   "ts": 1796875628,
-   "articles": [
-    {
-     "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
-     "source": "UN News"
-    },
-    {
-     "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-     "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-     "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Health",
    "scale": "Regional",
-   "summary": "The head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo during a UN Security Council meeting. The proposed truce aims to allow health teams to contain a deadly Ebola epidemic.",
-   "why": "Uncontrolled spread of Ebola in a conflict zone threatens widespread regional transmission and severe mortality.",
-   "impact": 7.0,
+   "summary": "The UN Security Council convened to address the situation in the Democratic Republic of the Congo amid the country's worst-ever Ebola outbreak. The epidemic has generated nearly 13,000 cases and over 6,000 deaths since May as fighting continues to disrupt response efforts.",
+   "why": "A catastrophic viral outbreak with thousands of fatalities threatens cross-border public health security when coupled with armed conflict.",
+   "impact": 7.8,
    "under_radar": true,
-   "gap": 0.5
+   "gap": 0.68
   },
   {
-   "pre": 8,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "DW",
-    "The Guardian World"
+    "Al Jazeera",
+    "BBC World",
+    "DW"
    ],
-   "n_sources": 2,
-   "ts": 1796875440,
+   "n_sources": 3,
+   "ts": 1796947942,
    "articles": [
     {
-     "title": "Colombia president says he was targeted by drone strike",
-     "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
+     "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     },
     {
-     "title": "Colombia president says his helicopter targeted in drone attack",
-     "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-     "source": "The Guardian World"
+     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+     "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+     "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+     "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister following a confidence vote. Eisenkot pledged to alter the course of the nation.",
+   "why": "A leadership transition in Israel drastically reshapes governance, regional security policy, and Middle Eastern geopolitical stability.",
+   "impact": 7.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796947200,
+   "articles": [
+    {
+     "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Colombian President Abelardo De La Espriella's helicopter was targeted in a drone attack in Pasto, leaving one person dead and another injured. The president labeled the incident a terrorist attack, drawing international concern.",
-   "why": "An assassination attempt on a sitting head of state introduces severe political instability and national security risks.",
-   "impact": 7.0,
+   "summary": "Tehran has shut down certain schools and universities to manage worsening energy shortages amid an ongoing nine-month war with the United States.",
+   "why": "Wartime critical infrastructure strain and institutional closures severely impact civil life and signal compounding national instability.",
+   "impact": 7.8,
    "under_radar": true,
-   "gap": 0.5
+   "gap": 0.68
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1796943310,
+   "articles": [
+    {
+     "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+     "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+     "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Yashar party leader Gadi Eisenkot was officially sworn in as Israel's 15th prime minister following a parliamentary victory.",
+   "why": "The inauguration of a new Israeli head of government brings fundamental shifts to national governance and ongoing regional conflicts.",
+   "impact": 7.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796953848,
+   "articles": [
+    {
+     "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "US House passes fourth war powers resolution in effort to end Iran war",
+     "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Global",
+   "summary": "The US House of Representatives passed a War Powers Act resolution with a 213-208 vote directing the president to withdraw forces from the Iran conflict. The measure was introduced by Republican Congressman Thomas Massie.",
+   "why": "Congressional action to halt presidential war powers directly challenges active military engagements and affects global security.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.66
   },
   {
    "pre": 7,
@@ -100,79 +199,67 @@
    "ts": 1796817600,
    "articles": [
     {
-     "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+     "title": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168970",
      "source": "UN News"
     }
    ],
    "skip": false,
-   "category": "Security",
+   "category": "Health",
    "scale": "Regional",
-   "summary": "Russian aerial glide bombs struck an underground school in Komyshuvakha, Ukraine, where civilians had gathered to collect humanitarian aid. The strike collapsed the structure and buried those sheltering inside.",
-   "why": "Targeting humanitarian gathering points highlights severe escalations in civilian casualties and potential war crimes.",
-   "impact": 7.0,
+   "summary": "The head of the World Health Organization called for a six-month humanitarian truce in the Democratic Republic of Congo during a UN Security Council meeting. The proposed cessation of fighting is intended to let health workers contain an ongoing Ebola epidemic.",
+   "why": "Conflict obstructing containment of a deadly pathogen creates grave risks of uncontrollable regional and international spread.",
+   "impact": 7.4,
    "under_radar": true,
-   "gap": 0.6
+   "gap": 0.64
   },
   {
    "pre": 7,
-   "tier": "primary",
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1796731200,
+   "ts": 1796895600,
    "articles": [
     {
-     "title": "Nearly 4 million Syrians return home two years after political transition",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168961",
-     "source": "UN News"
+     "title": "EU reaches key agreement on digital euro",
+     "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Regional",
+   "summary": "The European Union has reached a pivotal agreement to develop a digital euro intended to supplement physical cash. The initiative aims to diminish European reliance on American payment networks like Visa and Mastercard.",
+   "why": "Establishing a sovereign central bank digital currency alters financial sovereignty, consumer payments, and transnational banking systems across Europe.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.64
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796910290,
+   "articles": [
+    {
+     "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+     "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Nearly 4 million Syrian refugees and internally displaced persons have returned home in the two years following the country's political transition. The UNHCR has appealed for continued international support as humanitarian funding falls short.",
-   "why": "The mass repatriation of millions alters Syria's demographic recovery and places severe pressure on rebuilding underfunded infrastructure.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 9,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "NPR World",
-    "The Guardian World"
-   ],
-   "n_sources": 3,
-   "ts": 1796842814,
-   "articles": [
-    {
-     "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-     "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-     "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-     "source": "NPR World"
-    },
-    {
-     "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-     "link": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
    "scale": "Regional",
-   "summary": "Yemen's Iran-backed Houthi rebels struck the Kingdom Tower skyscraper in Riyadh following prior warnings. The projectile attack injured at least 13 people.",
-   "why": "A direct strike on a landmark in the Saudi capital marks a major escalation in regional hostilities with significant security and economic ramifications.",
-   "impact": 6.6,
-   "under_radar": false,
-   "gap": 0.36
+   "summary": "Russian President Vladimir Putin declared during his annual phone-in that the conquest of eastern Ukraine is inevitable. He affirmed his commitment to continue military operations until victory.",
+   "why": "Official reaffirmation of protracted territorial conquest signals ongoing warfare, devastation, and international security instability.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
   },
   {
    "pre": 7,
@@ -192,11 +279,41 @@
    "skip": false,
    "category": "Health",
    "scale": "Global",
-   "summary": "The World Health Organization reported that global malaria interventions have prevented 2.5 billion cases and saved 15 million lives since 2000. However, the agency cautioned that overall progress is currently slowing.",
-   "why": "Stalling progress against malaria threatens to reverse historic global health gains and put millions of lives at renewed risk.",
-   "impact": 6.6,
+   "summary": "According to the World Health Organization, global efforts against malaria have prevented roughly 2.5 billion cases and saved 15 million lives since 2000. However, progress in these efforts is currently slowing.",
+   "why": "Malaria intervention benchmarks directly measure global mortality and public health efficacy across billions of vulnerable people.",
+   "impact": 7.0,
    "under_radar": true,
-   "gap": 0.56
+   "gap": 0.6
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1796897425,
+   "articles": [
+    {
+     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+     "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+     "link": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "Nvidia reduced CEO Jensen Huang's salary to $1 and warned of potential fines amid an alleged China spy scandal. Huang's conduct has prompted multiple investigations into company operations.",
+   "why": "Regulatory investigations and leadership disruption at the dominant global AI chipmaker have massive repercussions for tech supply chains and markets.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 7,
@@ -205,22 +322,22 @@
     "UN News"
    ],
    "n_sources": 1,
-   "ts": 1796731200,
+   "ts": 1796904000,
    "articles": [
     {
-     "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+     "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
      "source": "UN News"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "A UN agency appealed for aid amid surging gender-based violence across global crisis zones. In Sudan, displaced women and girls face widespread rape, abuse, and exploitation both during flight and within overcrowded camps.",
-   "why": "Systemic and widespread violence against displaced populations represents severe human rights violations requiring urgent protection.",
-   "impact": 6.6,
+   "category": "Health",
+   "scale": "National",
+   "summary": "UN agencies warned that a record 8.7 million people in South Sudan are projected to experience high levels of acute food insecurity during the upcoming lean season. The crisis follows extensive crop destruction caused by dry spells and armed conflict.",
+   "why": "A looming famine affecting millions highlights an acute humanitarian catastrophe driven by overlapping conflict and climate shocks.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.56
+   "gap": 0.58
   },
   {
    "pre": 7,
@@ -229,46 +346,310 @@
     "UN News"
    ],
    "n_sources": 1,
-   "ts": 1796731200,
+   "ts": 1796817600,
    "articles": [
     {
-     "title": "Drone strikes force children underground as Ukraine enters ‘deadliest winter’",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168957",
+     "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168969",
      "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "UNICEF reported that children in Ukraine are entering their deadliest winter since 2022 due to intensified drone attacks. Strikes on critical energy infrastructure have caused widespread power outages affecting millions across the country.",
-   "why": "Widespread destruction of energy infrastructure during sub-zero winter temperatures creates severe, life-threatening conditions for millions of civilians.",
+   "summary": "A new report found civilian harm in Ukraine has reached its highest level since early 2022. Recent incidents include a strike by Russian aerial glide bombs on an underground school in Komyshuvakha, which buried civilians gathering to receive humanitarian aid.",
+   "why": "Rising civilian casualties and strikes on humanitarian distribution points indicate worsening protection conditions and increased weapon lethality.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1796933548,
+   "articles": [
+    {
+     "title": "Women in Yemen face growing hardship as war rages on",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/women-in-yemen-face-growing-hardship-as-war-rages-on?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "Escalating combat in Yemen continues to fuel a severe humanitarian crisis affecting millions of citizens. Women are confronting disproportionate hardships as the fighting intensifies.",
+   "why": "Systemic humanitarian emergencies in war zones threaten millions with displacement, famine, and loss of life.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1796882859,
+   "articles": [
+    {
+     "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+     "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Colombia president says his helicopter targeted in drone attack",
+     "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A woman was killed when a drone crashed into a house in an incident Colombian President Abelardo de la Espriella described as a terrorist attack. The president stated that his helicopter was targeted in the strike.",
+   "why": "A targeted drone assassination attempt against a head of state represents an escalation in weaponized drone usage and political instability.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796904027,
+   "articles": [
+    {
+     "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+     "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The UK's Africa minister stated that a report indicates hunger has become a deliberate weapon of war used against civilians in Sudan. She labeled the tactic an affront to shared humanity.",
+   "why": "Deliberate starvation of civilians constitutes a severe war crime affecting millions in an active conflict zone.",
    "impact": 6.6,
    "under_radar": true,
    "gap": 0.56
   },
   {
-   "pre": 7,
-   "tier": "primary",
+   "pre": 6,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "BBC World",
+    "The Guardian World"
    ],
-   "n_sources": 1,
-   "ts": 1796731200,
+   "n_sources": 2,
+   "ts": 1796933554,
    "articles": [
     {
-     "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-     "source": "UN News"
+     "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+     "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Other",
+   "category": "Security",
    "scale": "National",
-   "summary": "The UN warned of catastrophic consequences for Somali civilians as humanitarian funding cuts place children's lives at severe risk. As a result of the shortfalls, Somalia has returned to the top ten humanitarian appeals list for 2027.",
-   "why": "Severe funding shortfalls in Somalia directly threaten child survival and heighten the danger of acute famine.",
+   "summary": "Canada has initiated the creation of its first dedicated foreign intelligence service. Canada previously remained the only G7 nation lacking such an agency, depending on foreign allies for overseas intelligence.",
+   "why": "The creation of a standalone foreign intelligence service marks a fundamental restructuring of Canada's national security and geopolitical posture.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796946969,
+   "articles": [
+    {
+     "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
+     "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Australia's Attorney General's Department was hit by a cyber-attack alongside ongoing disruptions at retailer Woolworths. The federal treasurer stated that multiple cyber-attacks are hitting Australian institutions simultaneously from varying origins.",
+   "why": "Simultaneous cyber strikes across federal government departments and critical private infrastructure present a severe national security threat.",
    "impact": 6.4,
    "under_radar": true,
    "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796945137,
+   "articles": [
+    {
+     "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+     "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Australian Treasurer Jim Chalmers announced $13 billion in budget savings in the midyear budget review to combat inflation. The cuts delay funding for infrastructure, the NDIS, and home battery programs.",
+   "why": "Large-scale cuts to core public infrastructure and welfare programs directly impact social services and macroeconomic conditions nationwide.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796790689,
+   "articles": [
+    {
+     "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+     "link": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "New Zealand's High Court ruled the national emissions reduction plan unlawful, citing it as insufficient and overly vague. The court criticized the government for vague promises on climate action.",
+   "why": "The judicial ruling legally forces the state to revise its statutory climate policy and strengthens legal accountability for emissions targets.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "Heavy rain continues to batter Gaza, causing deaths, injuries, and displacement among residents living in unsafe conditions with damaged infrastructure. The UN Office for the Coordination of Humanitarian Affairs issued a warning regarding the severe conditions.",
+   "why": "Adverse weather exacerbates a catastrophic humanitarian crisis in an area with collapsed infrastructure and dense displacement.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1796941177,
+   "articles": [
+    {
+     "title": "Why is the UK blocking visitor visas for Eritreans?",
+     "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "UK bans visas for Eritrean nationals over refused migrant returns",
+     "link": "https://www.dw.com/en/uk-bans-visas-for-eritrean-nationals-over-refused-migrant-returns/a-80190653?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The UK Home Office has instituted a ban blocking visitor visas for all Eritrean nationals. The policy was enacted following disputes regarding the return of refused migrants.",
+   "why": "Blanket travel bans against an entire nationality represent major diplomatic fallout and disrupt cross-border human mobility.",
+   "impact": 6.0,
+   "under_radar": false,
+   "gap": 0.3
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Opium poppy cultivation in Myanmar reached 58,100 hectares following a nine percent increase, with northern Shan State recording a 48 percent surge. Farmers cite the necessity to buy food as the primary reason for cultivating opium amid deepening poverty and displacement.",
+   "why": "Economic collapse and displacement are driving a major expansion of the illicit global narcotics trade.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Global",
+   "summary": "UNICEF has launched an appeal for $7.63 billion to fund lifesaving humanitarian operations. The funding aims to assist 73 million children across the globe next year.",
+   "why": "The massive appeal highlights the vast financial scale necessary to address compounding global child welfare crises.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
   },
   {
    "pre": 7,
@@ -286,13 +667,61 @@
     }
    ],
    "skip": false,
-   "category": "Other",
+   "category": "Health",
    "scale": "National",
-   "summary": "The UN and partners launched a $2 billion appeal for 2027 to provide humanitarian assistance to 11.1 million people in Myanmar. The aid is intended to deliver life-saving support and protection amidst ongoing crises.",
-   "why": "Mobilizing multi-billion dollar aid is critical for preventing widespread starvation and collapse for over eleven million vulnerable people.",
-   "impact": 5.4,
+   "summary": "The UN and its partners launched a $2 billion appeal to provide critical assistance and protection in Myanmar. The initiative aims to reach 11.1 million vulnerable individuals in 2027.",
+   "why": "The appeal reflects an urgent, large-scale international effort to prevent widespread starvation and collapse in Myanmar.",
+   "impact": 5.8,
    "under_radar": false,
-   "gap": 0.44
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796854864,
+   "articles": [
+    {
+     "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+     "link": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Hundreds of people are fleeing the Carrefour community outside Port-au-Prince as local and foreign forces intensify operations against gangs. Human rights activists warn that civilians face heavy shooting and drone attacks.",
+   "why": "Escalating military operations in gang-controlled urban areas cause direct civilian displacement and severe collateral danger.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796954196,
+   "articles": [
+    {
+     "title": "Revealed: Woolworths cyber-attack far greater than reported, with CCTV and hot chicken checks hit",
+     "link": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "National",
+   "summary": "Internal documents revealed that a cyber-attack on supermarket chain Woolworths was larger than initially reported, compromising CCTV and food safety checks in addition to online shopping. The breach disrupted major in-store operations.",
+   "why": "A cyber-attack penetrating deep operational systems of a major national grocery chain exposes acute supply chain and infrastructure vulnerabilities.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
   },
   {
    "pre": 7,
@@ -301,22 +730,118 @@
     "UN News"
    ],
    "n_sources": 1,
-   "ts": 1796731200,
+   "ts": 1796904000,
    "articles": [
     {
-     "title": "Security Council LIVE: Tackling drug trafficking in Africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168958",
+     "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "The head of UNOPS stated the UN can implement a mechanism to transport grain, fertilizer, and critical commodities across the Black Sea. However, the initiative remains contingent upon political will from the involved parties.",
+   "why": "Black Sea transport mechanisms are vital to maintaining stability in global food supply and fertilizer markets.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796900426,
+   "articles": [
+    {
+     "title": "Chileans turn on far-right president who took power after election landslide",
+     "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Chilean President José Antonio Kast's poll ratings have plunged eight months after his election victory. The drop follows public anger over rising fuel prices and public spending cuts.",
+   "why": "Sharp political decline highlights domestic backlash against austerity measures and alters regional political dynamics.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "Security Council LIVE: Afghanistan in the spotlight",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "The UN Security Council convened to address Afghanistan, focusing on deadly violence, rising opium production, and acute hunger. Briefings also examined intensifying calls for the Taliban to lift discriminatory restrictions on women and girls.",
+   "why": "The meeting addresses multi-sectoral state collapse, human rights restrictions, and illicit narcotics proliferation under Taliban rule.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1796828640,
+   "articles": [
+    {
+     "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+     "link": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The Turkish Cypriot left won Sunday's election ahead of UN talks in New York. The talks seek to resume negotiations aimed at resolving the Cyprus division.",
+   "why": "The election shifts political alignment toward federal reunification talks, potentially breaking long-standing diplomatic deadlocks.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796817600,
+   "articles": [
+    {
+     "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168967",
      "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "The UN Security Council convened to discuss the destabilizing impacts of diversifying drug markets and trafficking routes across Africa. Members evaluated ongoing challenges and strategies to counter organized crime networks.",
-   "why": "Expanding drug trafficking networks across Africa pose serious threats to state stability, governance, and regional security.",
-   "impact": 5.0,
+   "scale": "Global",
+   "summary": "The UN's top human rights official warned that human rights defenders are confronting growing threats, citing cases from Sudan and Mexico. The statement highlighted worsening global conflicts and the ongoing erosion of fundamental freedoms.",
+   "why": "It outlines a broad international trend of shrinking civic space and targeted retaliation against rights defenders.",
+   "impact": 4.0,
    "under_radar": false,
-   "gap": 0.4
+   "gap": 0.3
   }
  ]
 }
