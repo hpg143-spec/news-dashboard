@@ -1,60 +1,44 @@
 {
- "updated": "2026-12-11T18:48:49.683712Z",
+ "updated": "2026-12-12T10:51:36.528243Z",
  "events": [
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "DW"
+    "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1796996220,
+   "ts": 1796956837,
    "articles": [
     {
-     "title": "Myanmar genocide ruling exposes limits of international law",
-     "link": "https://www.dw.com/en/myanmar-genocide-ruling-exposes-limits-of-international-law/a-80200070?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
+     "title": "World leaders welcome Eisenkot’s election – as it happened",
+     "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "Global",
-   "summary": "The UN's highest court ruled Myanmar responsible for genocide against the Rohingya. Enforcement of the decision will depend on international cooperation.",
-   "why": "A formal finding of genocide by the International Court of Justice sets an essential legal precedent, though its impact relies heavily on multilateral enforcement.",
-   "impact": 7.8,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Gadi Eisenkot has been sworn in as Israel's prime minister, ousting Benjamin Netanyahu. World leaders have welcomed his election as he assumes office at the Knesset.",
+   "why": "A change of leadership in Israel fundamentally reshapes Middle Eastern geopolitics, military strategy, and domestic governance.",
+   "impact": 8.0,
    "under_radar": true,
-   "gap": 0.68
+   "gap": 0.7
   },
   {
-   "pre": 7,
+   "pre": 6,
    "tier": "wire",
    "sources": [
-    "Al Jazeera",
     "BBC World",
     "The Guardian World"
    ],
-   "n_sources": 3,
-   "ts": 1797008096,
+   "n_sources": 2,
+   "ts": 1796971488,
    "articles": [
     {
      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
-    },
-    {
-     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-     "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss",
-     "source": "Al Jazeera"
     },
     {
      "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
@@ -64,36 +48,66 @@
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as Israel's prime minister. He pledged to change the country's course.",
-   "why": "A leadership transition in Israel carries major ramifications for regional security, the ongoing conflict in Gaza, and Middle Eastern geopolitical alignments.",
-   "impact": 7.4,
-   "under_radar": false,
-   "gap": 0.44
+   "scale": "National",
+   "summary": "Former military chief Gadi Eisenkot has taken over as Israel's prime minister, replacing Benjamin Netanyahu. Eisenkot has vowed to alter the country's direction following his accession.",
+   "why": "The replacement of Israel's long-standing prime minister brings a strategic pivot to national defense, domestic policy, and regional conflicts.",
+   "impact": 8.0,
+   "under_radar": true,
+   "gap": 0.6
   },
   {
    "pre": 7,
-   "tier": "wire",
+   "tier": "primary",
    "sources": [
-    "DW"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1796895600,
+   "ts": 1796990400,
    "articles": [
     {
-     "title": "EU reaches key agreement on digital euro",
-     "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "An Ebola outbreak in the eastern Democratic Republic of the Congo has surpassed 13,000 confirmed cases. Containment efforts are being actively hindered by fighting and artillery fire near a displacement camp.",
+   "why": "Active armed conflict paralyzing the response to an unprecedented outbreak creates severe risk of catastrophic regional disease spread.",
+   "impact": 7.8,
+   "under_radar": true,
+   "gap": 0.68
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797048340,
+   "articles": [
+    {
+     "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
-   "category": "Economy",
-   "scale": "Regional",
-   "summary": "The European Union reached an agreement regarding a digital euro designed to complement cash. The initiative seeks to decrease dependence on US payment processors like Visa and MasterCard.",
-   "why": "Establishing a central bank digital currency alters monetary infrastructure and seeks strategic financial autonomy from foreign payment networks.",
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Russia and Ukraine have backed proposals for two holiday ceasefires mediated by US President Donald Trump. Ukrainian President Zelenskyy and Russian leadership signaled agreement to the temporary halt in fighting.",
+   "why": "Temporary ceasefires in the Russia-Ukraine war could halt immediate casualties, facilitate diplomacy, and shape future peace frameworks.",
    "impact": 7.4,
    "under_radar": true,
-   "gap": 0.64
+   "gap": 0.54
   },
   {
    "pre": 5,
@@ -102,22 +116,172 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1796987753,
+   "ts": 1797055334,
    "articles": [
     {
-     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Tech & Science",
+   "category": "Geopolitics",
    "scale": "Global",
-   "summary": "Jensen Huang's congressional testimony angered US lawmakers following revelations that Nvidia's AI chips were smuggled into China. The admissions have intensified scrutiny and national security concerns surrounding high-end semiconductor export controls.",
-   "why": "It directly affects global tech supply chains, geopolitical tensions, and export control enforcement for advanced AI hardware.",
+   "summary": "Vladimir Putin and Volodymyr Zelensky held separate calls with Donald Trump to discuss ceasefire proposals and a planned prisoner exchange. Both nations signaled support for Christmas and New Year ceasefires.",
+   "why": "Active diplomatic engagement regarding prisoner swaps and seasonal truces marks potential progress toward de-escalation in the war.",
    "impact": 7.2,
    "under_radar": true,
    "gap": 0.62
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796989239,
+   "articles": [
+    {
+     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Gadi Eisenkot has taken office as Israel's new prime minister following the ouster of Benjamin Netanyahu, who vowed to fight on. US President Trump congratulated Eisenkot and invited him to visit the White House.",
+   "why": "A leadership transition in Israel fundamentally alters Middle Eastern geopolitical dynamics and US-Israel foreign policy.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796949724,
+   "articles": [
+    {
+     "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+     "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A bilateral water-sharing treaty between India and Bangladesh is set to expire this week without a renewal agreement. Bangladesh has accused Indian authorities of stalling negotiations to extend the pact.",
+   "why": "The expiration of transboundary water agreements threatens regional resource security, agriculture, and diplomatic cooperation for hundreds of millions of people.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1796933554,
+   "articles": [
+    {
+     "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+     "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Canada has launched its first-ever foreign spy service, ending its status as the sole G7 nation without an agency dedicated to foreign espionage like the CIA or MI6. Previously, the country relied primarily on intelligence shared by allies.",
+   "why": "Establishing an independent foreign intelligence agency represents a major shift in Canadian national security and global intelligence operations.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797022561,
+   "articles": [
+    {
+     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+     "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Global",
+   "summary": "A security researcher revealed flaws in immigration systems across six countries, granting access to millions of passports and visas. Prominent individuals, including Prince Harry, Meghan, and former prime ministers, were among those whose details were exposed.",
+   "why": "Systemic vulnerabilities affecting millions of international travel documents pose severe national security and identity theft risks.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A record 8.7 million people in South Sudan are projected to experience acute food insecurity during the upcoming lean season, with famine threatening five counties. UN agencies attributed the crisis to conflict and severe dry spells that devastated harvests.",
+   "why": "Widespread impending famine threatens millions of lives and risks deepening regional humanitarian destabilization.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797007428,
+   "articles": [
+    {
+     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+     "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A targeted car bomb attack in Kyiv killed four individuals, including Ukrainian military leaders.",
+   "why": "Successful high-profile assassinations of military command figures inside the capital expose critical security vulnerabilities and disrupt defense leadership.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
   },
   {
    "pre": 7,
@@ -137,8 +301,62 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "EU budget negotiations have been postponed again, failing to meet the year-end target. The delay creates uncertainty surrounding European spending priorities and future aid to Ukraine.",
-   "why": "Budget impasses in the EU can stall vital military and financial assistance to Ukraine while disrupting broad continental development programs.",
+   "summary": "European Union leaders have postponed negotiations on the bloc's upcoming budget past the end of the year. The postponement leaves the EU's spending framework and continued assistance to Ukraine uncertain.",
+   "why": "Stalled budget talks threaten the continuity of critical financial and military support pipelines for Ukraine's wartime defense.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1797045254,
+   "articles": [
+    {
+     "title": "Maryland declares State of Emergency over cyberattacks",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Maryland Governor Wes Moore declared a state of emergency following cyberattacks that disrupted government websites across the United States. The attacks caused shutdowns to various public digital services.",
+   "why": "A state of emergency triggered by multi-state cyberattacks indicates severe vulnerabilities in critical government infrastructure.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797015378,
+   "articles": [
+    {
+     "title": "Eritreans flee to the mountains as military call-up intensifies",
+     "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Eritreans are escaping into the mountains as the government escalates an aggressive military conscription campaign. The expanded call-up is actively targeting school dropouts and seniors in their 70s.",
+   "why": "Forced conscription targeting extreme demographics drives severe human rights crises and regional displacement.",
    "impact": 6.6,
    "under_radar": true,
    "gap": 0.56
@@ -153,16 +371,16 @@
    "ts": 1797007920,
    "articles": [
     {
-     "title": "French PM survives no-confidence votes to pass 2027 budget by decree",
-     "link": "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "France: PM survives no-confidence votes to pass 2027 budget by decree",
+     "link": "https://www.dw.com/en/france-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
-   "category": "Economy",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "French Prime Minister Sebastien Lecornu survived two no-confidence votes to enact the 2027 budget by decree. He still faces additional challenges concerning the budget.",
-   "why": "Enacting a national budget by decree under parliamentary opposition carries significant political risk and directly dictates public finances and taxation.",
+   "summary": "French Prime Minister Sebastien Lecornu survived two votes of no confidence while passing the 2027 national budget by decree under constitutional powers. The passage was secured after offering pension concessions to the far-right National Rally.",
+   "why": "Enacting national fiscal policy via executive decree amid concessions to the far right reflects ongoing political instability in a major European economy.",
    "impact": 6.4,
    "under_radar": true,
    "gap": 0.54
@@ -171,22 +389,141 @@
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797013914,
+   "ts": 1796904027,
    "articles": [
     {
-     "title": "US House passes a 5-year farm bill with rare buy-in from both parties",
-     "link": "https://www.aljazeera.com/economy/2026/12/11/us-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties?traffic_source=rss",
+     "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+     "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "UK Africa minister Kirsty McNeill stated that hunger has become a deliberate weapon of war inflicted on civilians in Sudan. She described the weaponisation of starvation as an affront to shared humanity following a review of conflict reports.",
+   "why": "Official international recognition of deliberate starvation tactics highlights severe humanitarian crises and potential war crimes in Sudan.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796981873,
+   "articles": [
+    {
+     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+     "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "Tropical Cyclone Bertrand set a meteorological record by intensifying very close to the equator in the Indian Ocean. It has become the northernmost major tropical cyclone ever recorded in the southern Indian Ocean.",
+   "why": "Unprecedented cyclone behavior near the equator signals shifts in extreme weather patterns and ocean conditions.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "Heavy rain continues to batter Gaza, causing deaths, injuries, and further displacement among residents living in unsafe conditions. The UN reports that the adverse weather exacerbates suffering amidst severely damaged infrastructure.",
+   "why": "Severe weather compounded with destroyed infrastructure sharply elevates the risk of exposure, disease, and death among displaced populations.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "NPR World",
+    "The Guardian World"
+   ],
+   "n_sources": 4,
+   "ts": 1797071367,
+   "articles": [
+    {
+     "title": "Serbia live: Blasts tear through Serbia explosives factory, killing several",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
      "source": "Al Jazeera"
+    },
+    {
+     "title": "Several dead, hundreds injured, in Serbian explosives factory blast",
+     "link": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
+     "link": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+     "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "source": "NPR World"
+    },
+    {
+     "title": "Huge blast at Serbian explosives factory injures at least 700 people",
+     "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Explosions tore through an explosives factory in a Serbian town of approximately 6,000 residents, leaving several dead. Hundreds of people were injured, and officials fear the death toll could rise.",
+   "why": "The industrial disaster caused severe casualties and widespread trauma in a concentrated residential community.",
+   "impact": 6.2,
+   "under_radar": false,
+   "gap": 0.22
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+     "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Economy",
    "scale": "National",
-   "summary": "The US House approved a bipartisan five-year farm bill. It must now pass the Senate before it adjourns at the end of next week to become law.",
-   "why": "The five-year farm bill dictates federal agriculture subsidies, food assistance programs, and national rural economic policy.",
+   "summary": "Opium poppy cultivation in Myanmar increased by nine percent to 58,100 hectares in 2026, driven by a 48 percent surge in northern Shan State. Farmers identified the need to purchase food as the primary reason for growing the crop.",
+   "why": "Rising illicit poppy cultivation reflects severe food insecurity and poverty while funneling resources into regional illicit economies.",
    "impact": 6.2,
    "under_radar": true,
    "gap": 0.52
@@ -198,238 +535,177 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1796965037,
+   "ts": 1797032234,
    "articles": [
     {
-     "title": "Africa's $10bn startup boom in question as firms close shop",
-     "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+     "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+     "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Economy",
+   "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Multiple heavily funded startups across Africa have shut down since 2022, cutting thousands of jobs. The widespread closures have raised doubts about the long-term viability of the continent's $10 billion tech startup sector.",
-   "why": "A contraction in venture funding and major business closures threatens economic diversification and employment across Africa.",
+   "summary": "Indian Prime Minister Narendra Modi began his first official visit to Canada in over a decade to mend ruptured ties. Modi and Canada's Carney prioritized trade relations ahead of difficult bilateral disputes.",
+   "why": "Rapprochement between India and Canada signals a major reset in trade and diplomatic ties following severe tensions.",
    "impact": 6.2,
    "under_radar": true,
    "gap": 0.52
   },
   {
    "pre": 7,
-   "tier": "wire",
+   "tier": "primary",
    "sources": [
-    "Al Jazeera"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1797010129,
+   "ts": 1796904000,
    "articles": [
     {
-     "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
-     "link": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+     "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Global",
+   "summary": "UNICEF has launched an appeal for $7.63 billion to provide lifesaving assistance in 2027. The funding aims to reach 73 million children across the globe.",
+   "why": "The multi-billion-dollar appeal underscores critical, widespread humanitarian shortfalls impacting tens of millions of vulnerable children.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796989698,
+   "articles": [
+    {
+     "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+     "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The UK Home Office instituted a complete ban on visitors from Eritrea after the nation refused to repatriate rejected asylum seekers. Eritrea strongly condemned the UK's move to suspend visas for all of its nationals.",
+   "why": "The unprecedented blanket visa ban sets a stark diplomatic precedent of leveraging cross-border travel access against sovereign deportation disputes.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796990400,
+   "articles": [
+    {
+     "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Escalating armed violence in Port-au-Prince and Carrefour is forcing thousands to flee their homes. The UN warns that others remain trapped without access to essential services.",
+   "why": "The surge in gang violence further destabilizes Haiti's capital and cuts off critical humanitarian access for thousands of civilians.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1796982323,
+   "articles": [
+    {
+     "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+     "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Global",
+   "summary": "Cybersecurity analyst Eaton Zveare publicly discussed his findings regarding major security vulnerabilities in multiple national immigration systems.",
+   "why": "Public disclosure of border and immigration cybersecurity flaws highlights global administrative vulnerabilities.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1797061641,
+   "articles": [
+    {
+     "title": "Senate passes funding bill to avert US government shutdown",
+     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
+     "link": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "A US appeals court blocked the Pentagon from punishing Senator Mark Kelly. The ruling affirms free-speech protections for retired military personnel criticizing government policy.",
-   "why": "The decision establishes a key constitutional precedent limiting military control over the political speech of retired service members.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
+   "summary": "The US Senate voted to pass spending legislation already approved by the House, sending the bill to President Trump. The measure averts a federal government shutdown.",
+   "why": "Passing the spending bill maintains federal operations, public services, and economic stability across the United States.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.34
   },
   {
    "pre": 7,
-   "tier": "wire",
+   "tier": "primary",
    "sources": [
-    "Al Jazeera"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1797009613,
+   "ts": 1796990400,
    "articles": [
     {
-     "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-     "link": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Human Rights Watch called for an inquiry into alleged war crimes after Ethiopian army shelling in Alamata and Maichew killed and wounded at least 62 civilians.",
-   "why": "Documented civilian casualties from military strikes inform international accountability mechanisms and human rights scrutiny in conflict zones.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796968986,
-   "articles": [
-    {
-     "title": "Cubans' mental health at breaking point as US blockade bites",
-     "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Security Council LIVE: Syria’s fragile progress",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+     "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "National",
-   "summary": "The US administration's 'maximum pressure' sanctions on Cuba have exacerbated a severe energy crisis. The compounding economic hardships are placing extreme strain on the mental health of Cuban citizens.",
-   "why": "Economic sanctions directly impact the infrastructure, livelihoods, and health of millions of residents.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1796997420,
-   "articles": [
-    {
-     "title": "How strong is Hamas in Gaza after years of war?",
-     "link": "https://www.dw.com/en/how-strong-is-hamas-in-gaza-after-years-of-war/a-80191879?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "More than three years after October 7, Hamas retains weapons and controls parts of Gaza despite significant leadership and casualty losses.",
-   "why": "The persistence of armed groups directly affects post-conflict stabilization, territorial control, and humanitarian recovery efforts.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1796995740,
-   "articles": [
-    {
-     "title": "What does China want to achieve at Trump's G20 summit?",
-     "link": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "China intends to use the upcoming G20 summit in Miami to present its perspective on the global economic order.",
-   "why": "High-level economic positioning between major global powers shapes international trade policies and multilateral frameworks.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797008057,
-   "articles": [
-    {
-     "title": "What to know about the new US ban on popular hemp products",
-     "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "A new nationwide ban on hemp products is removing gummies, drinks, and vapes from shelves in the United States.",
-   "why": "The regulation impacts nationwide consumer supply chains, retailers, and the multi-billion-dollar hemp manufacturing sector.",
+   "summary": "The UN Security Council received updates on Syria's fragile security landscape and ongoing humanitarian needs. Discussions addressed challenges persisting two years after the fall of the Assad regime.",
+   "why": "Multilateral oversight monitors the precarious stability and humanitarian response in post-war Syria.",
    "impact": 5.4,
    "under_radar": false,
    "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797013897,
-   "articles": [
-    {
-     "title": "Are the UK’s border policies making small boat crossings deadlier?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/are-the-uks-border-policies-making-small-boat-crossings-deadlier?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "An 11-year-old girl died on December 4 while attempting to cross the English Channel in a small boat.",
-   "why": "Fatalities during maritime crossings highlight the human toll of migration crises and intensify scrutiny of cross-border enforcement policies.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797013402,
-   "articles": [
-    {
-     "title": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
-     "link": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "International",
-   "summary": "Israel’s ambassador to the United States, Yechiel Leiter, has reportedly submitted his resignation following a transition in government. The move follows the appointment of Prime Minister Eisenkot.",
-   "why": "Changes in high-level diplomatic posts signal shifts in critical international alliances and foreign policy.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796938673,
-   "articles": [
-    {
-     "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-     "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Russian President Vladimir Putin maintained a relaxed demeanor during his four-hour annual phone-in despite military losses in Ukraine. The broadcast included military posturing and offered minimal discussion of potential peace talks.",
-   "why": "The official stance of Russia's leadership signals continued protracted conflict in Ukraine.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
   },
   {
    "pre": 7,
@@ -449,8 +725,223 @@
    "skip": false,
    "category": "Environment",
    "scale": "Regional",
-   "summary": "The Maldives declared a state of national disaster ahead of Cyclone Kaani. The cyclone struck after causing floods in Sri Lanka.",
-   "why": "Severe tropical cyclones endanger coastal populations, disrupt critical infrastructure, and inflict widespread economic and environmental damage across island nations.",
+   "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani. The cyclone previously struck Sri Lanka, where it triggered extensive flooding.",
+   "why": "Severe cyclones pose catastrophic threats to low-lying island infrastructure and require emergency national mobilizations.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797046885,
+   "articles": [
+    {
+     "title": "Milwaukee mosque attack: What we know about the victims, suspect",
+     "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "A 19-year-old suspect allegedly killed a 21-year-old volunteer in an attack at the Islamic Dawah Center in Milwaukee.",
+   "why": "Deadly violence at religious sites stokes acute safety fears and prompts demands for heightened protection for faith communities.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797044375,
+   "articles": [
+    {
+     "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+     "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "US Senate passes short-term measure to avoid government shutdown",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Senate passed a short-term spending bill to avert a federal government shutdown. Separately, a federal appeals court blocked the administration from punishing Senator Mark Kelly over his remarks to service members.",
+   "why": "Averted shutdowns maintain the continuity of critical federal operations, public funding, and economic stability.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797046009,
+   "articles": [
+    {
+     "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+     "link": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Peter Obi is campaigning for Nigeria's presidency amid significant economic strain in the country. His 'Obidient' movement faces internal fractures as it attempts to translate digital momentum into political power.",
+   "why": "The trajectory of major opposition movements directly influences the political stability and governance of Africa's most populous nation.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 9,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1797043702,
+   "articles": [
+    {
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+     "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+     "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "A 19-year-old gunman wearing body armor with a swastika killed one person and injured another outside a Milwaukee mosque before being fatally shot. Authorities characterized the incident as a targeted attack on the Muslim community.",
+   "why": "It represents a lethal act of extremist violence targeting a religious minority with immediate community safety implications.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.2
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796990400,
+   "articles": [
+    {
+     "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "The World Health Organization delivered over 1,100 emergency surgery kits to Ukrainian medical facilities on Friday. The aid aims to support hospitals treating trauma patients during mass-casualty events amid intensified Russian attacks.",
+   "why": "Direct emergency medical supply deliveries bolster frontline trauma care capacity during acute surges in civilian casualties.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797058790,
+   "articles": [
+    {
+     "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+     "link": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Palestinian national basketball player Musa Khaled Musa was killed during an Israeli attack on central Gaza's Maghazi refugee camp.",
+   "why": "The strike illustrates the continued toll of military operations on prominent civil and cultural figures within the conflict zone.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797061062,
+   "articles": [
+    {
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+     "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "A data breach impacted approximately 575,000 airline passengers across Ryanair and Jet2. Ryanair confirmed about 500,000 customers were affected, while Jet2 reported limited personal data exposure for 75,000 customers.",
+   "why": "Large-scale airline breaches expose hundreds of thousands of travelers to privacy violations and cybersecurity threats.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.3
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1796900426,
+   "articles": [
+    {
+     "title": "Chileans turn on far-right president who took power after election landslide",
+     "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Chilean President José Antonio Kast's approval ratings have dropped eight months after his landslide victory. The decline follows public anger over rising fuel prices and spending cuts.",
+   "why": "Political volatility and dropping support for Chile's leadership can shift domestic economic policies and regional political alignments.",
    "impact": 4.8,
    "under_radar": false,
    "gap": 0.38
@@ -462,46 +953,148 @@
     "DW"
    ],
    "n_sources": 1,
-   "ts": 1796881560,
+   "ts": 1797046200,
    "articles": [
     {
-     "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
-     "link": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "Man held over suspected Cologne Christmas market attack plot",
+     "link": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Russia's invasion of Ukraine has heightened the isolation of Kaliningrad. Online discussions among local residents reflect increasing anxiety and economic hardship.",
-   "why": "The isolation of an exclave bordered by NATO member states increases regional geopolitical friction and compounds local economic stress.",
-   "impact": 4.8,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Police in Germany arrested an Iraqi national with suspected Islamic State ties regarding an alleged attack plot against a Cologne Christmas market. Officials warned that the threat to Christmas markets throughout Germany remains high.",
+   "why": "Uncovered terror plots prompt heightened nationwide security protocols and public safety restrictions during high-density public gatherings.",
+   "impact": 4.6,
    "under_radar": false,
-   "gap": 0.38
+   "gap": 0.36
   },
   {
-   "pre": 5,
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "NPR World"
+   ],
+   "n_sources": 2,
+   "ts": 1797013612,
+   "articles": [
+    {
+     "title": "Guggenheim Abu Dhabi opens after two decades in the making",
+     "link": "https://www.dw.com/en/guggenheim-abu-dhabi-opens-after-two-decades-in-the-making/a-80178826?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+     "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Other",
+   "scale": "Regional",
+   "summary": "The Frank Gehry-designed Guggenheim Abu Dhabi museum opened twenty years after it was initially announced. The opening is part of the United Arab Emirates' effort to modernize its international cultural image.",
+   "why": "The opening marks a substantial cultural and diplomatic investment intended to redefine the UAE's global position and soft power.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.26
+  },
+  {
+   "pre": 7,
    "tier": "wire",
    "sources": [
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1796982323,
+   "ts": 1797017530,
    "articles": [
     {
-     "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-     "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+     "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+     "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Tech & Science",
-   "scale": "National",
-   "summary": "Cybersecurity researcher Eaton Zveare spoke to the BBC about vulnerabilities he uncovered in immigration systems. He outlined his motivations for identifying and exposing these digital security flaws.",
-   "why": "Vulnerabilities in state border infrastructure can compromise sensitive personal data and national security systems.",
-   "impact": 4.8,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Eritrea has threatened the United Kingdom with reciprocal measures in response to a newly imposed visa ban. The Eritrean government claimed the UK Home Secretary misrepresented its position regarding the return of migrants.",
+   "why": "Retaliatory diplomatic actions over migration policies risk severing consular relations and travel agreements between the two countries.",
+   "impact": 4.4,
    "under_radar": false,
-   "gap": 0.38
+   "gap": 0.34
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The head of UNOPS stated that the UN is prepared to implement a transit mechanism for Black Sea commodities like grain and fertilizer. However, the official emphasized that operationalizing the route depends on political will from the parties.",
+   "why": "Restoring Black Sea trade routes is vital for stabilizing global food supply chains, but depends strictly on geopolitical consensus.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796990400,
+   "articles": [
+    {
+     "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The UN Security Council held a briefing on efforts to confront violence caused by the Lord’s Resistance Army and other armed groups in Central Africa.",
+   "why": "Routine diplomatic reviews track long-standing regional security threats without announcing immediate operational changes.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1796904000,
+   "articles": [
+    {
+     "title": "Security Council LIVE: Afghanistan in the spotlight",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "The UN Security Council convened to review the situation in Afghanistan, discussing opium production, hunger, violence, and Taliban restrictions against women and girls.",
+   "why": "The briefing provides ongoing multilateral scrutiny of Afghanistan's deteriorating human rights and humanitarian conditions.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
   }
  ]
 }
