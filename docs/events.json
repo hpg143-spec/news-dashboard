@@ -1,30 +1,6 @@
 {
- "updated": "2026-12-13T03:28:52.654306Z",
+ "updated": "2026-12-13T20:32:14.743692Z",
  "events": [
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797120000,
-   "articles": [
-    {
-     "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "An Iranian commander stated that Tehran has rebuilt its air defences following recent strikes. Concurrently, the United States stated that its blockade has cut off Iranian oil exports to China.",
-   "why": "Interference with major international oil supply chains alongside escalating regional military readiness elevates global economic and geopolitical instability.",
-   "impact": 7.4,
-   "under_radar": true,
-   "gap": 0.64
-  },
   {
    "pre": 5,
    "tier": "wire",
@@ -32,124 +8,22 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797055334,
+   "ts": 1797135201,
    "articles": [
     {
-     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+     "link": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
+   "category": "Law & Policy",
    "scale": "Global",
-   "summary": "Ukraine and Russia have indicated support for Trump-backed Christmas and New Year ceasefires. Vladimir Putin and Volodymyr Zelensky held separate calls with Donald Trump to discuss proposed ceasefires and prisoner exchanges.",
-   "why": "Potential ceasefire agreements could pause large-scale hostilities and shift the diplomatic trajectory of the war in Ukraine.",
-   "impact": 7.4,
-   "under_radar": true,
-   "gap": 0.64
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796990400,
-   "articles": [
-    {
-     "title": "DR Congo: Ebola cases top 13,000 as fighting hampers response",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168991",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Regional",
-   "summary": "An Ebola outbreak in the eastern Democratic Republic of the Congo has exceeded 13,000 confirmed cases. Containment efforts are severely hampered by nearby fighting and artillery fire near a displacement camp.",
-   "why": "The confluence of active armed conflict and an unprecedentedly massive Ebola outbreak threatens regional health security.",
+   "summary": "Under a US third-country deportation program, a Cuban migrant was deported to the Central African Republic. The policy sends migrants to nations with which they have no prior ties.",
+   "why": "Deporting foreign nationals to unrelated third-party countries establishes an unprecedented precedent in international migration enforcement and human rights law.",
    "impact": 7.2,
    "under_radar": true,
    "gap": 0.62
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797007428,
-   "articles": [
-    {
-     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-     "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Four people were killed in an apparent targeted car bomb attack in Kyiv. The incident reportedly killed Ukrainian military chiefs.",
-   "why": "Targeted assassinations of senior military leadership in a capital city during wartime disrupt command structures and heighten security risks.",
-   "impact": 7.0,
-   "under_radar": true,
-   "gap": 0.6
-  },
-  {
-   "pre": 8,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1797111321,
-   "articles": [
-    {
-     "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
-     "link": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia. The exchange occurred during a phone call addressing the ongoing war.",
-   "why": "Direct US presidential pressure on Ukraine impacts bilateral diplomatic relations and international efforts to end the conflict.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.48
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1796981873,
-   "articles": [
-    {
-     "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-     "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Regional",
-   "summary": "Tropical Cyclone Bertrand broke meteorological records by intensifying close to the equator despite the Coriolis effect. It is the northernmost major tropical cyclone ever recorded in the southern Indian Ocean.",
-   "why": "The formation of intense tropical systems in unprecedented latitudes provides empirical evidence of shifting oceanic and climatic dynamics.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
   },
   {
    "pre": 5,
@@ -167,480 +41,37 @@
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
+   "category": "Security",
    "scale": "Regional",
-   "summary": "Doctors in Gaza delivered and saved a baby from a mother killed in an Israeli air strike. The ongoing attacks have diminished cautious optimism surrounding the arrival of Israel's new prime minister.",
-   "why": "Continued strikes and civilian deaths in Gaza undermine diplomatic prospects and exacerbate the severe humanitarian crisis.",
+   "summary": "Gaza doctors saved a baby delivered from a mother killed in an Israeli air strike. The attacks have disrupted cautious optimism surrounding the arrival of Israel's new prime minister, Gadi Eisenkot.",
+   "why": "Highlights ongoing civilian casualties and the fragility of regional political transitions during the conflict.",
    "impact": 6.8,
    "under_radar": true,
    "gap": 0.58
   },
   {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1797008160,
-   "articles": [
-    {
-     "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
-     "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Negotiations over the European Union's upcoming multi-year budget have been delayed past year-end targets. The delay introduces uncertainty regarding the bloc's overall spending priorities and ongoing financial support for Ukraine.",
-   "why": "Postponed EU budget agreements threaten the continuity of critical geopolitical and economic aid programs.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 8,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW",
-    "NPR World",
-    "The Guardian World"
-   ],
-   "n_sources": 4,
-   "ts": 1797127778,
-   "articles": [
-    {
-     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-     "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Blast at Serbian explosives factory  kills 11, injures over 1,700",
-     "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-     "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-     "source": "NPR World"
-    },
-    {
-     "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-     "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-     "source": "The Guardian World"
-    },
-    {
-     "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A major blast at a Serbian explosives factory killed 11 people and injured over 1,700. The national Seismological Survey recorded more than 10 detonations over a 15-minute period.",
-   "why": "The mass-casualty industrial disaster has overwhelmed local medical systems and caused severe localized destruction.",
-   "impact": 6.4,
-   "under_radar": false,
-   "gap": 0.24
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797124696,
-   "articles": [
-    {
-     "title": "Kick bans violent extremism, so how was a mosque attack livestreamed?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/kick-bans-violent-extremism-so-how-was-a-mosque-attack-livestreamed?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A gunman livestreamed a deadly attack on a Milwaukee mosque. The broadcast occurred despite the platform Kick maintaining a ban on violent extremism.",
-   "why": "Lethal extremist violence combined with platform moderation failures exposes ongoing vulnerabilities in preventing live terror broadcasts.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797015378,
-   "articles": [
-    {
-     "title": "Eritreans flee to the mountains as military call-up intensifies",
-     "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Eritrean authorities have intensified compulsory military conscription, targeting school dropouts and individuals in their 70s. In response, citizens are reportedly fleeing into the mountains.",
-   "why": "An expansion of conscription across extreme demographics causes widespread civil disruption, displacement, and severe human rights concerns.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
    "pre": 5,
    "tier": "wire",
    "sources": [
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797110677,
+   "ts": 1797176131,
    "articles": [
     {
-     "title": "‘Our victory and their defeat,’ Catalan separatist leader upon return",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "Former Catalan President Carles Puigdemont returned to Spain and was met by hundreds of supporters. He described his return as a victory for the separatist movement.",
-   "why": "The return of an exiled separatist leader significantly impacts regional constitutional dynamics, legal enforcement, and Spanish political stability.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797112128,
-   "articles": [
-    {
-     "title": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
-     "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Delegates from approximately 35 nations are convening in Florida for the G20 summit hosted by Donald Trump. Primary agenda items include ongoing wars involving Iran and Ukraine, international trade, tariffs, and AI governance.",
-   "why": "Multilateral consensus or discord at the G20 directly steers worldwide economic coordination, trade policies, and diplomatic efforts.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797118536,
-   "articles": [
-    {
-     "title": "Trump condemns Milwaukee mosque shooting",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+     "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+     "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "National",
-   "summary": "US President Donald Trump publicly condemned a fatal shooting at a mosque in Milwaukee. He characterized the violent attack as a terrible thing.",
-   "why": "A fatal attack on a religious site drawing head-of-state condemnation signals elevated national security concerns regarding sectarian violence.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796990400,
-   "articles": [
-    {
-     "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Escalating armed violence in Port-au-Prince and Carrefour is displacing thousands of people from their homes. The UN warns that other residents remain trapped without access to essential services.",
-   "why": "The surge in gang conflict further destabilizes Haiti's capital and restricts basic humanitarian access to trapped civilians.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797098361,
-   "articles": [
-    {
-     "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-     "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A major explosion at an explosives factory in Serbia killed 11 people and injured approximately 1,800 others. The casualty figures were confirmed by Serbia's prime minister.",
-   "why": "Mass casualty industrial disasters disrupt infrastructure and impose immediate, heavy burdens on national emergency healthcare systems.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797032234,
-   "articles": [
-    {
-     "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-     "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Indian Prime Minister Narendra Modi initiated his first official visit to Canada in over a decade. Bilateral trade priorities were placed ahead of existing diplomatic disputes between the two nations.",
-   "why": "Diplomatic rapprochement between major economies directly influences bilateral trade flows and geopolitical stability.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 9,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW",
-    "The Guardian World"
-   ],
-   "n_sources": 3,
-   "ts": 1797102184,
-   "articles": [
-    {
-     "title": "Belgium's prime minister resigns after failed budget negotiations",
-     "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
-     "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Belgian prime minister resigns after failure to agree cost-cutting budget",
-     "link": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Belgian Prime Minister Bart De Wever has resigned after months of failed negotiations over the national budget. The impasse centered on proposed cost-cutting fiscal measures.",
-   "why": "The collapse of the Belgian government creates political instability and halts national fiscal and budgetary planning.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.28
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796990400,
-   "articles": [
-    {
-     "title": "Security Council LIVE: Syria’s fragile progress",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "The UN Security Council reviewed the ongoing security and humanitarian situation in Syria two years after the fall of the Assad regime. Officials highlighted a fragile security landscape and continuing humanitarian needs across the country.",
-   "why": "It tracks ongoing international governance and stabilization challenges following the collapse of Syria's central government.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797008606,
-   "articles": [
-    {
-     "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-     "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Regional",
-   "summary": "The Maldives declared a state of national disaster ahead of Cyclone Kaani. The cyclone previously struck Sri Lanka, triggering severe flooding.",
-   "why": "The declaration prepares national resources for imminent severe weather damage across low-lying island communities.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW",
-    "NPR World",
-    "The Guardian World"
-   ],
-   "n_sources": 3,
-   "ts": 1797087156,
-   "articles": [
-    {
-     "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-     "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-     "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-     "source": "NPR World"
-    },
-    {
-     "title": "Catalan separatist leader returns to Spain after nine years in exile",
-     "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Former Catalan leader Carles Puigdemont returned to Spain after nearly a decade in self-imposed exile. Upon his arrival, he sought to revitalize Catalonia's independence movement.",
-   "why": "His return reopens legal and constitutional friction between regional separatists and the central Spanish government.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.28
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1797074095,
-   "articles": [
-    {
-     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Ryanair data breach exposes personal details of 500,000 passengers",
-     "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "Regional",
-   "summary": "A data breach impacted personal information belonging to approximately 500,000 Ryanair passengers and 75,000 Jet2 customers. Jet2 stated that limited personal data was compromised.",
-   "why": "Large-scale unauthorized access to commercial passenger databases exposes hundreds of thousands of consumers to privacy and identity security risks.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1797116158,
-   "articles": [
-    {
-     "title": "Tens of thousands rally against far-right AfD across Germany",
-     "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Germany news: Anti-AfD protests take place nationwide",
-     "link": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Tens of thousands of people rallied across Germany against the far-right AfD party. The nationwide protests followed the election of a far-right politician as state premier for the first time since the Nazi era.",
-   "why": "The rise of a far-right state premier marks a historic political shift in Germany, triggering widespread civic backlash and potential policy volatility.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1796989698,
-   "articles": [
-    {
-     "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "The UK Home Office suspended all visas for Eritrean nationals after Eritrea refused to accept rejected asylum seekers. The Eritrean government officially condemned the nationwide visa suspension.",
-   "why": "Blanket diplomatic sanctions over deportation non-compliance mark a severe escalation in bilateral immigration enforcement.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "summary": "Israel's new Prime Minister Eisenkot has automated military strikes in Gaza as physical berms restrict access to 65 percent of the territory. The operations continue to compress designated areas in the Strip.",
+   "why": "Systemic geographic cordoning of Gaza and changes in military operational doctrine have profound humanitarian and territorial ramifications.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
   },
   {
    "pre": 5,
@@ -660,35 +91,125 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "An explosion ripped through an explosives factory in Serbia. Local officials report a number of fatalities and hundreds of injuries.",
-   "why": "A catastrophic industrial explosion causing casualties and hundreds of injuries significantly impacts public safety and industrial operations.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "summary": "A major explosion at an explosives factory in Serbia left a number of people dead and hundreds injured. Local officials characterized the incident as a catastrophe.",
+   "why": "A deadly industrial explosion causing significant casualties and acute infrastructure damage.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797104203,
+   "ts": 1797171217,
    "articles": [
     {
-     "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-     "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+     "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+     "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Israel's Prime Minister Eisenkot plans to launch an independent inquiry into the failures surrounding the October 7 attacks. This fulfilled a campaign commitment that had been opposed by former Prime Minister Netanyahu.",
+   "why": "A formal state inquiry into institutional intelligence and military breakdowns can redefine national defense strategy and domestic political accountability.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1797192886,
+   "articles": [
+    {
+     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
+    },
+    {
+     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+     "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "An overnight explosion occurred at a facility in Barič near Belgrade, Serbia. Three days of national mourning have been declared following the blast.",
-   "why": "The fatal blast prompted a multi-day period of national mourning, reflecting severe local casualties and widespread structural destruction.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "summary": "An explosion at an explosives factory in Barič, Serbia, has killed up to 14 people and injured more than 1,700. Thousands remain displaced as the cause of the blast remains undetermined.",
+   "why": "A massive industrial blast with thousands of casualties and evacuees poses a severe domestic crisis and triggers extensive infrastructure and safety ramifications.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797132990,
+   "articles": [
+    {
+     "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+     "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "India, Canada end trade talks to cut tariffs, Carney says",
+     "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "International",
+   "summary": "Canada and India have successfully concluded negotiations on a bilateral trade agreement. The deal will cut or eliminate most tariffs between the two countries.",
+   "why": "Concluding a major bilateral trade agreement lowers trade barriers between two large economies, influencing significant cross-border commerce and supply chains.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "NPR World"
+   ],
+   "n_sources": 2,
+   "ts": 1797084315,
+   "articles": [
+    {
+     "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+     "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+     "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Former Catalan leader Carles Puigdemont has returned to Spain following nearly a decade in self-imposed exile. Upon arrival, he stated intentions to revive Catalonia's independence movement.",
+   "why": "The return of Catalonia's former separatist leader poses immediate legal and political challenges to the Spanish government and risks reigniting constitutional unrest.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
   },
   {
    "pre": 5,
@@ -697,19 +218,199 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797111518,
+   "ts": 1797190730,
    "articles": [
     {
-     "title": "Belgrade rallies to help victims of deadly factory explosions",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/belgrade-rallies-to-help-victims-of-deadly-factory-explosions?traffic_source=rss",
+     "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+     "link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Health",
-   "scale": "Local",
-   "summary": "Belgrade residents organized emergency relief supplies and blood donation drives following a series of deadly factory explosions.",
-   "why": "Fatal industrial accidents trigger acute medical emergencies and require immediate community disaster response measures.",
+   "category": "Economy",
+   "scale": "National",
+   "summary": "At least 13 people died following explosions at the Prva Iskra explosives plant near Belgrade. The incident has drawn attention to the scale and drivers of Serbia's arms production industry.",
+   "why": "Draws scrutiny to industrial safety and the economic footprint of Serbia's defense manufacturing sector.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1797182980,
+   "articles": [
+    {
+     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+     "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Republicans win final two seats in US Congress",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Republicans won the final two House seats of the midterms following runoff elections in Louisiana. The runoffs were held after no candidate secured a majority during the November elections.",
+   "why": "Finalizing the seats in the US Congress establishes the legislative balance of power and determines the margins for passing national policy.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797193585,
+   "articles": [
+    {
+     "title": "What we know about the deadly Serbia factory blast",
+     "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Authorities investigating the deadly factory blast in Serbia have not ruled out sabotage. The multiple explosions left 14 dead and hundreds of people injured.",
+   "why": "Potential sabotage involving critical explosives manufacturing raises severe national security and geopolitical concerns.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797032234,
+   "articles": [
+    {
+     "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+     "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Indian Prime Minister Narendra Modi is visiting Canada for the first official visit in over a decade to mend ruptured ties. Leaders are focusing on trade ties ahead of contentious bilateral issues.",
+   "why": "Signifies a major diplomatic reset between two significant global economies after serious tensions.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797191440,
+   "articles": [
+    {
+     "title": "Are altered allegiances affecting the Ukraine war?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Diplomatic relationships among the United States, Russia, and Ukraine are undergoing realignments. These shifting dynamics may alter the trajectory of the ongoing war in Ukraine.",
+   "why": "Shifts in major-power alliances directly dictate the terms, intensity, and potential resolution of major global conflicts.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797178062,
+   "articles": [
+    {
+     "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+     "link": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "An Israeli strike on a tent killed three Palestinians, including a young girl, in Gaza. The fatal attacks persist despite an existing year-old ceasefire agreement.",
+   "why": "Fatal military strikes continuing under a nominal ceasefire pose direct threats to civilian life and regional stability.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797180426,
+   "articles": [
+    {
+     "title": "France’s Greens vote to back Melenchon for president",
+     "link": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "France's hard left hails Greens' backing of Melenchon for president",
+     "link": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "France's Green party leader Marine Tondelier has withdrawn from the presidential race to endorse Jean-Luc Mélenchon. The move is intended to unite the left to defeat the far right.",
+   "why": "A formal coalition between the Greens and the hard left fundamentally alters the electoral math in a major European presidential contest.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797177603,
+   "articles": [
+    {
+     "title": "Six Colombian soldiers killed in attack near Venezuelan border",
+     "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Six Colombian soldiers were killed during an attack by armed groups near the Venezuelan border. Colombian President Abelardo de la Espriella pledged to track down and prosecute the perpetrators.",
+   "why": "Lethal insurgent attacks along unstable border regions disrupt domestic security and complicate bilateral cross-border relations.",
    "impact": 5.6,
    "under_radar": false,
    "gap": 0.46
@@ -732,8 +433,104 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Global",
-   "summary": "Donald Trump and Xi Jinping are scheduled to hold their fourth meeting this year following the G20 summit in Miami. Russian President Vladimir Putin is anticipated to participate in G20 discussions virtually.",
-   "why": "Direct diplomatic engagements between heads of major superpowers shape bilateral trade policies and broader multilateral relations.",
+   "summary": "Donald Trump and Xi Jinping are scheduled to hold their fourth meeting of the year following the G20 summit in Miami, with US officials tempering expectations for the dinner. Russian President Vladimir Putin plans to attend the summit sessions virtually.",
+   "why": "Bilateral talks between the world's two largest economies guide global trade, strategic competition, and geopolitical alignments.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797158288,
+   "articles": [
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A blast in Serbia has killed 13 people and injured nearly 1,800 others. Smoke continues to rise from the site as evacuated residents remain barred from their homes.",
+   "why": "The blast represents a major domestic disaster involving thousands of civilian casualties and significant displacement.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797104203,
+   "articles": [
+    {
+     "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+     "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Serbia declared three days of national mourning following an overnight explosion in Barič near Belgrade. Survivors reported waking to screams and severe blasts that shook homes.",
+   "why": "Reflects the national scope and tragic human toll of the Serbian munitions factory disaster.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797180958,
+   "articles": [
+    {
+     "title": "India and Canada strike landmark trade deal after years of tensions",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "India and Canada have agreed to a landmark trade deal after enduring years of diplomatic tensions. The agreement targets doubling bilateral trade between the two nations by 2030.",
+   "why": "A major bilateral trade pact between two large economies signals substantial diplomatic re-engagement and economic realignments.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797102184,
+   "articles": [
+    {
+     "title": "Belgium's prime minister resigns after failed budget negotiations",
+     "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Belgian Prime Minister Bart De Wever has resigned from office. His departure follows months of unsuccessful negotiations concerning the national budget.",
+   "why": "The collapse of a national leadership over fiscal policy threatens governmental stability and halts economic reforms in a core European Union member state.",
    "impact": 5.4,
    "under_radar": false,
    "gap": 0.44
@@ -742,97 +539,73 @@
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797100531,
+   "ts": 1797144480,
    "articles": [
     {
-     "title": "Senate passes funding bill to avert US government shutdown",
-     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
+     "link": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Economy",
-   "scale": "National",
-   "summary": "The US Senate passed a funding bill to avert a federal government shutdown. President Trump confirmed the bill would keep operations funded without disruption.",
-   "why": "It prevents the disruption of federal operations, public services, and government payrolls across the United States.",
-   "impact": 5.2,
+   "scale": "Regional",
+   "summary": "Kryvyi Rih's primary industrial facilities are halting operations as Russian military strikes persist. The industrial center faces significant economic distress and disruptions to residents' livelihoods.",
+   "why": "The degradation of major heavy industry cripples Ukraine's domestic economy and long-term reconstruction capacity.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.42
+   "gap": 0.44
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "NPR World"
    ],
    "n_sources": 1,
-   "ts": 1797116395,
+   "ts": 1797152845,
    "articles": [
     {
-     "title": "500 applications and no luck: A top student's battle to find a job in China",
-     "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "Graduates in China are facing difficulties securing employment amidst a slowing economy. Traditional expectations that higher education guarantees upward mobility are weakening.",
-   "why": "Widespread youth unemployment in China threatens domestic economic productivity and long-term socio-economic stability.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797083791,
-   "articles": [
-    {
-     "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-     "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "New law bans Japanese princess from becoming empress, prompting protests",
+     "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+     "source": "NPR World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "Former Catalan president Carles Puigdemont has renewed calls for independence after returning to Spain from exile. He had previously fled to Belgium in 2017 to avoid arrest following an independence referendum.",
-   "why": "The return of a prominent separatist leader directly challenges Spanish legal authorities and reignites regional constitutional tensions.",
-   "impact": 5.2,
+   "scale": "National",
+   "summary": "A newly enacted law in Japan prevents Princess Aiko from ascending the Chrysanthemum Throne as empress, sparking public protests. Supporters had advocated for the sole child of the Emperor and Empress to become the monarch.",
+   "why": "The formal codification of imperial succession rules impacts gender equity debates and legal traditions in a major constitutional monarchy.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.42
+   "gap": 0.44
   },
   {
-   "pre": 7,
-   "tier": "primary",
+   "pre": 5,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1796990400,
+   "ts": 1797171126,
    "articles": [
     {
-     "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-     "source": "UN News"
+     "title": "Why Japan’s male-only royal succession rules are sparking protests",
+     "link": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Health",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "The World Health Organization has begun delivering over 1,100 emergency surgery kits to Ukrainian medical facilities. The aid responds to a spike in Russian attacks on civilians and prepares hospitals for mass-casualty events.",
-   "why": "The provision of trauma supplies supports critical emergency medical capacity during intensified attacks on civilian centers.",
-   "impact": 5.0,
+   "summary": "Protests have erupted in Japan over a new law preserving male-only succession to the imperial throne. The legislation formally excludes the emperor's only child from ascending.",
+   "why": "New statutory law dictating royal succession defines institutional governance and triggers national debate on gender equality.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.4
+   "gap": 0.44
   },
   {
    "pre": 7,
@@ -852,107 +625,11 @@
    "skip": false,
    "category": "Security",
    "scale": "Local",
-   "summary": "A 19-year-old suspect wearing body armor with a swastika killed one person in a targeted attack at a Milwaukee mosque. The shooter was subsequently shot and killed by an armed individual.",
-   "why": "A deadly hate crime targeting a religious center highlights ongoing threats of extremist violence against faith communities.",
-   "impact": 5.0,
+   "summary": "One person was killed in an attack targeting a Muslim community at a Milwaukee mosque. The 19-year-old suspect, who was wearing body armor bearing a swastika, was fatally shot by an armed individual.",
+   "why": "Violent ideologically motivated hate crimes at houses of worship exacerbate community trauma and highlight domestic extremist threats.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797103266,
-   "articles": [
-    {
-     "title": "Trump signs spending bill, averting last-minute government shutdown",
-     "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Donald Trump signed a spending bill to avert a last-minute government shutdown. The stopgap measure extends federal government funding for three months.",
-   "why": "The legislation prevents an immediate suspension of federal operations and services but defers long-term budgetary decisions.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1796982323,
-   "articles": [
-    {
-     "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
-     "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "National",
-   "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC about vulnerabilities he uncovered in immigration systems. He explained his motivations for publicly disclosing the security flaws.",
-   "why": "Security flaws in national immigration databases risk exposing sensitive personal data and compromising state border security infrastructure.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797111681,
-   "articles": [
-    {
-     "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
-     "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "Muslim leaders in Milwaukee stated that anti-Muslim rhetoric contributed to a deadly local mosque shooting. They urged elected officials to take concrete actions to safeguard religious communities.",
-   "why": "Targeted violence against houses of worship prompts local civic mobilization and demands for institutional protective policy.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1796990400,
-   "articles": [
-    {
-     "title": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1168985",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "The UN Security Council met to evaluate efforts against the Lord's Resistance Army and other armed groups in Central Africa. Officials noted that these groups continue spreading violence and lawlessness across the region.",
-   "why": "It addresses regional security cooperation to counter enduring insurgent violence affecting civilian populations in Central Africa.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.36
+   "gap": 0.42
   },
   {
    "pre": 7,
@@ -961,22 +638,22 @@
     "DW"
    ],
    "n_sources": 1,
-   "ts": 1797046200,
+   "ts": 1797146700,
    "articles": [
     {
-     "title": "Man held over suspected Cologne Christmas market attack plot",
-     "link": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "Friedrich Merz has low expectations for Trump's G20-Summit in Miami",
+     "link": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "An Iraqi man believed to have ties to the Islamic State terror group was arrested over a suspected plot targeting a Cologne Christmas market. German authorities warned that the threat level against markets nationwide remains high.",
-   "why": "The disruption of terror plots at high-density public venues informs counterterrorism alerts and public safety protocols across Europe.",
-   "impact": 4.6,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "German Chancellor Friedrich Merz expressed concern over the agenda and guest list for the G20 summit organized by Donald Trump in Miami. Friction was further heightened by Trump expressing support for Germany's far-right AfD party.",
+   "why": "Direct foreign endorsement of opposition parties alongside diplomatic discord strains transatlantic alliances ahead of major multilateral summits.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.36
+   "gap": 0.42
   },
   {
    "pre": 7,
@@ -985,19 +662,163 @@
     "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797095399,
+   "ts": 1797189475,
    "articles": [
     {
-     "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
-     "link": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors",
+     "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
+     "link": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
+   "scale": "Local",
+   "summary": "Olivia Kim Quinn, a 50-year-old paraeducator in San Francisco, was fatally shot by an off-duty US Customs and Border Protection officer. The shooting reportedly occurred during a road-rage incident.",
+   "why": "Fatal violence by off-duty federal law enforcement personnel carries severe legal implications and raises questions about federal officer conduct and accountability.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797163871,
+   "articles": [
+    {
+     "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+     "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The Kremlin confirmed that Vladimir Putin will participate in the G20 summit in Florida via video link. Donald Trump defended the exclusion of Ukraine's president by noting Russia is a G20 member while Ukraine is not.",
+   "why": "The inclusion of Putin and exclusion of Ukraine at a US-hosted G20 summit marks a significant diplomatic shift in international forum politics.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797191127,
+   "articles": [
+    {
+     "title": "Egypt releases two of six detained Matsadaash journalists",
+     "link": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "A federal court rejected a request by Boston Marathon bomber Dzhokhar Tsarnaev to retroactively dismiss two jurors over alleged bias. The challenge had sought to potentially overturn his death sentence.",
-   "why": "The ruling upholds high-profile federal capital convictions and closes a specific avenue for post-conviction appeals.",
+   "summary": "Egypt released two of six detained journalists from Matsadaash, with the remaining defendants facing potential life sentences. The trial for all six journalists has been postponed to December 27.",
+   "why": "Highlights the state of press freedom and severe judicial crackdowns in Egypt.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797180074,
+   "articles": [
+    {
+     "title": "Iran’s FM makes historic Libya visit in push for African ties",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Iranian Foreign Minister Abbas Araghchi made a visit to Libya and Niger to build ties in Africa. The diplomatic outreach comes as Tehran searches for alternative markets facing a US naval blockade.",
+   "why": "Iran's engagement in North and West Africa reflects efforts to circumvent Western isolation and secure new economic corridors.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797176515,
+   "articles": [
+    {
+     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+     "link": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "China has reduced consumption and diversified suppliers away from Iranian oil, though it is anticipated to resume imports. Meanwhile, Iranian authorities remain defiant against US efforts targeting these exports.",
+   "why": "Shifts in Chinese crude purchases from Iran carry direct ramifications for global energy markets and sanctions enforcement.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797179962,
+   "articles": [
+    {
+     "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+     "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Israeli Foreign Minister Lapid labeled violent West Bank settlers as 'terrorists'. He also rejected assertions of Israeli apartheid and genocide while ruling out the establishment of a Palestinian state.",
+   "why": "High-level rhetoric defining settler violence as terrorism impacts domestic political alignment and international diplomatic posture.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797116395,
+   "articles": [
+    {
+     "title": "500 applications and no luck: A top student's battle to find a job in China",
+     "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Chinese university graduates are facing severe difficulties securing employment amid a slowing domestic economy. The economic downturn is weakening the expected returns on higher education degrees.",
+   "why": "Widespread youth underemployment in the world's second-largest economy poses long-term risks to economic growth and social stability.",
    "impact": 4.6,
    "under_radar": false,
    "gap": 0.36
@@ -1006,107 +827,145 @@
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797130270,
+   "ts": 1797120147,
    "articles": [
     {
-     "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
-     "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Thousands of Israelis held protests in Tel Aviv against the government of Gadi Eisenkot. Rival demonstrations were organized as political tensions continued.",
-   "why": "Mass demonstrations against state leadership indicate deep institutional divisions and potential domestic governance instability.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797119661,
-   "articles": [
-    {
-     "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+     "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Former Israeli National Security Minister Itamar Ben-Gvir was struck by a water cannon during anti-government protests in Tel Aviv. The incident occurred amid demonstrations opposing Gadi Eisenkot's administration.",
-   "why": "Direct physical crowd-control interventions affecting high-profile political figures highlight escalating domestic friction and civil unrest.",
-   "impact": 4.4,
+   "summary": "Volunteers provided food and mattresses to thousands of residents evacuated from the area around Barič following an explosion. Authorities warned displaced residents to avoid returning due to risk of further blasts.",
+   "why": "A dangerous industrial disaster has displaced thousands and poses ongoing secondary explosion hazards.",
+   "impact": 4.6,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.36
   },
   {
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797128158,
-   "articles": [
-    {
-     "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-     "link": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Local Civic",
-   "scale": "National",
-   "summary": "Thousands of demonstrators assembled across the United States in honor of slain Chinese immigrant Jacky Liang Jiecai. Participants demanded justice for the attackers and policy reforms to protect immigrant families.",
-   "why": "Coordinated nationwide civil protests can generate institutional pressure for criminal justice accountability and immigrant protection laws.",
-   "impact": 4.2,
-   "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797017530,
+   "ts": 1797083791,
    "articles": [
     {
-     "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-     "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+     "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+     "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "National",
-   "summary": "Eritrea has threatened the United Kingdom with reciprocal measures following a British visa ban. The Eritrean government stated that the UK Home Secretary misrepresented its position on migrant returns.",
-   "why": "The diplomatic dispute risks a breakdown in bilateral consular and migration agreements between the two countries.",
-   "impact": 4.0,
+   "summary": "Former Catalan president Carles Puigdemont has renewed calls for independence after returning to Spain from exile in Belgium. He had originally fled to avoid arrest following an independence referendum held in 2017.",
+   "why": "The return of Catalonia's former separatist leader reignites a major constitutional and political dispute in Spain.",
+   "impact": 4.4,
    "under_radar": false,
-   "gap": 0.3
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797181108,
+   "articles": [
+    {
+     "title": "Somalia relaunches national airline after 35-year absence from the skies",
+     "link": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Somalia has relaunched its national airline following a 35-year absence. The country aims to bolster its economy and reconnect with its diaspora through the move.",
+   "why": "Restoring a national carrier after decades of absence marks a significant step in national infrastructure recovery and trade connectivity.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797172870,
+   "articles": [
+    {
+     "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Israel's foreign minister stated that civilian suffering in Gaza does not aid Israeli security while pursuing peaceful coexistence. However, he maintained a stance rejecting the creation of an independent Palestinian state.",
+   "why": "Official declarations from foreign ministry leadership shape diplomatic paths and prospects for regional peace initiatives.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797186092,
+   "articles": [
+    {
+     "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A local sports hall has been transformed into a relief center to aid survivors of the fatal factory blasts near Belgrade. Community aid has mobilized rapidly to support those impacted.",
+   "why": "Represents the ongoing local civic and humanitarian response to a deadly industrial disaster.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797174729,
+   "articles": [
+    {
+     "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
+     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Iraqi Foreign Minister Fuad Hussein stated that national decision-making is returning to Iraqi authorities. He emphasized that maintaining a balance between Washington and Tehran is vital for stability.",
+   "why": "Iraq's ability to maintain diplomatic independence directly affects regional security dynamics between the US and Iran.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
   }
  ]
 }
