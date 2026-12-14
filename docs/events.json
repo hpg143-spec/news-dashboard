@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-13T20:32:14.743692Z",
+ "updated": "2026-12-14T09:21:11.406871Z",
  "events": [
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797237885,
+   "articles": [
+    {
+     "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+     "link": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "Economic expectations of falling inflation and rate cuts were reversed in 2026 due to the outbreak of a US-Israel war against Iran. This conflict drove unexpected movements across global oil, gold, and dollar markets.",
+   "why": "Direct military conflict involving major powers and oil producers severely disrupts the global economy, energy markets, and monetary policy.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.66
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797239181,
+   "articles": [
+    {
+     "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Iran claims drone attack on Kuwaiti airbase",
+     "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Iran's IRGC launched missiles and drones targeting a US communications control centre at Kuwait's Ali al Salem air base. Kuwait denounced the strikes as a flagrant violation.",
+   "why": "Direct missile and drone strikes on foreign military installations risk triggering broader interstate conflict across the Middle East.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
   {
    "pre": 5,
    "tier": "wire",
@@ -18,33 +71,9 @@
    ],
    "skip": false,
    "category": "Law & Policy",
-   "scale": "Global",
-   "summary": "Under a US third-country deportation program, a Cuban migrant was deported to the Central African Republic. The policy sends migrants to nations with which they have no prior ties.",
-   "why": "Deporting foreign nationals to unrelated third-party countries establishes an unprecedented precedent in international migration enforcement and human rights law.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.62
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797079479,
-   "articles": [
-    {
-     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-     "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Gaza doctors saved a baby delivered from a mother killed in an Israeli air strike. The attacks have disrupted cautious optimism surrounding the arrival of Israel's new prime minister, Gadi Eisenkot.",
-   "why": "Highlights ongoing civilian casualties and the fragility of regional political transitions during the conflict.",
+   "scale": "National",
+   "summary": "A Cuban migrant was deported by the US to the Central African Republic under a third-country deportations programme. The policy deports migrants to third nations where they have no existing ties.",
+   "why": "The implementation of third-country deportation policies sets a major precedent in international immigration law and human rights standards.",
    "impact": 6.8,
    "under_radar": true,
    "gap": 0.58
@@ -53,22 +82,22 @@
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797176131,
+   "ts": 1797158288,
    "articles": [
     {
-     "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
-     "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "Regional",
-   "summary": "Israel's new Prime Minister Eisenkot has automated military strikes in Gaza as physical berms restrict access to 65 percent of the territory. The operations continue to compress designated areas in the Strip.",
-   "why": "Systemic geographic cordoning of Gaza and changes in military operational doctrine have profound humanitarian and territorial ramifications.",
+   "scale": "National",
+   "summary": "A blast in Serbia has killed 13 people and injured nearly 1,800 others. The cause remains unknown, and local residents are still barred from returning to their homes.",
+   "why": "A massive explosion with mass casualties and thousands injured causes immediate public safety crises and threatens critical infrastructure.",
    "impact": 6.8,
    "under_radar": true,
    "gap": 0.58
@@ -91,377 +120,35 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "A major explosion at an explosives factory in Serbia left a number of people dead and hundreds injured. Local officials characterized the incident as a catastrophe.",
-   "why": "A deadly industrial explosion causing significant casualties and acute infrastructure damage.",
-   "impact": 6.6,
+   "summary": "A major explosion has ripped through an explosives factory in Serbia, killing several people and injuring hundreds. Local officials characterized the incident as a catastrophe.",
+   "why": "Major industrial explosions at weapons/explosives facilities impact national defense capacity, public safety, and civilian lives.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.56
+   "gap": 0.58
   },
   {
-   "pre": 7,
+   "pre": 5,
    "tier": "wire",
    "sources": [
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797171217,
+   "ts": 1797238948,
    "articles": [
     {
-     "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-     "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+     "title": "Serbia bolsters security at military facilities following deadly blast",
+     "link": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Security",
    "scale": "National",
-   "summary": "Israel's Prime Minister Eisenkot plans to launch an independent inquiry into the failures surrounding the October 7 attacks. This fulfilled a campaign commitment that had been opposed by former Prime Minister Netanyahu.",
-   "why": "A formal state inquiry into institutional intelligence and military breakdowns can redefine national defense strategy and domestic political accountability.",
+   "summary": "Serbia has increased security at military installations following a deadly explosion at an arms factory. Authorities are investigating the cause and have not ruled out the possibility of sabotage.",
+   "why": "Potential sabotage at state arms facilities carries serious national defense, counterintelligence, and geopolitical ramifications.",
    "impact": 6.4,
    "under_radar": true,
    "gap": 0.54
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1797192886,
-   "articles": [
-    {
-     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
-     "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "An explosion at an explosives factory in Barič, Serbia, has killed up to 14 people and injured more than 1,700. Thousands remain displaced as the cause of the blast remains undetermined.",
-   "why": "A massive industrial blast with thousands of casualties and evacuees poses a severe domestic crisis and triggers extensive infrastructure and safety ramifications.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.44
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1797132990,
-   "articles": [
-    {
-     "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-     "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "India, Canada end trade talks to cut tariffs, Carney says",
-     "link": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "International",
-   "summary": "Canada and India have successfully concluded negotiations on a bilateral trade agreement. The deal will cut or eliminate most tariffs between the two countries.",
-   "why": "Concluding a major bilateral trade agreement lowers trade barriers between two large economies, influencing significant cross-border commerce and supply chains.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.44
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "DW",
-    "NPR World"
-   ],
-   "n_sources": 2,
-   "ts": 1797084315,
-   "articles": [
-    {
-     "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-     "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-     "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Former Catalan leader Carles Puigdemont has returned to Spain following nearly a decade in self-imposed exile. Upon arrival, he stated intentions to revive Catalonia's independence movement.",
-   "why": "The return of Catalonia's former separatist leader poses immediate legal and political challenges to the Spanish government and risks reigniting constitutional unrest.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797190730,
-   "articles": [
-    {
-     "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-     "link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "At least 13 people died following explosions at the Prva Iskra explosives plant near Belgrade. The incident has drawn attention to the scale and drivers of Serbia's arms production industry.",
-   "why": "Draws scrutiny to industrial safety and the economic footprint of Serbia's defense manufacturing sector.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "n_sources": 2,
-   "ts": 1797182980,
-   "articles": [
-    {
-     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-     "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Republicans win final two seats in US Congress",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Republicans won the final two House seats of the midterms following runoff elections in Louisiana. The runoffs were held after no candidate secured a majority during the November elections.",
-   "why": "Finalizing the seats in the US Congress establishes the legislative balance of power and determines the margins for passing national policy.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.42
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797193585,
-   "articles": [
-    {
-     "title": "What we know about the deadly Serbia factory blast",
-     "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Authorities investigating the deadly factory blast in Serbia have not ruled out sabotage. The multiple explosions left 14 dead and hundreds of people injured.",
-   "why": "Potential sabotage involving critical explosives manufacturing raises severe national security and geopolitical concerns.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797032234,
-   "articles": [
-    {
-     "title": "How Canada's Carney and India's Modi are mending ruptured ties",
-     "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Indian Prime Minister Narendra Modi is visiting Canada for the first official visit in over a decade to mend ruptured ties. Leaders are focusing on trade ties ahead of contentious bilateral issues.",
-   "why": "Signifies a major diplomatic reset between two significant global economies after serious tensions.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797191440,
-   "articles": [
-    {
-     "title": "Are altered allegiances affecting the Ukraine war?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/13/are-altered-allegiances-affecting-the-ukraine-war?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Diplomatic relationships among the United States, Russia, and Ukraine are undergoing realignments. These shifting dynamics may alter the trajectory of the ongoing war in Ukraine.",
-   "why": "Shifts in major-power alliances directly dictate the terms, intensity, and potential resolution of major global conflicts.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797178062,
-   "articles": [
-    {
-     "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
-     "link": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "An Israeli strike on a tent killed three Palestinians, including a young girl, in Gaza. The fatal attacks persist despite an existing year-old ceasefire agreement.",
-   "why": "Fatal military strikes continuing under a nominal ceasefire pose direct threats to civilian life and regional stability.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1797180426,
-   "articles": [
-    {
-     "title": "France’s Greens vote to back Melenchon for president",
-     "link": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "France's hard left hails Greens' backing of Melenchon for president",
-     "link": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "France's Green party leader Marine Tondelier has withdrawn from the presidential race to endorse Jean-Luc Mélenchon. The move is intended to unite the left to defeat the far right.",
-   "why": "A formal coalition between the Greens and the hard left fundamentally alters the electoral math in a major European presidential contest.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797177603,
-   "articles": [
-    {
-     "title": "Six Colombian soldiers killed in attack near Venezuelan border",
-     "link": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Six Colombian soldiers were killed during an attack by armed groups near the Venezuelan border. Colombian President Abelardo de la Espriella pledged to track down and prosecute the perpetrators.",
-   "why": "Lethal insurgent attacks along unstable border regions disrupt domestic security and complicate bilateral cross-border relations.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1797127260,
-   "articles": [
-    {
-     "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
-     "link": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Donald Trump and Xi Jinping are scheduled to hold their fourth meeting of the year following the G20 summit in Miami, with US officials tempering expectations for the dinner. Russian President Vladimir Putin plans to attend the summit sessions virtually.",
-   "why": "Bilateral talks between the world's two largest economies guide global trade, strategic competition, and geopolitical alignments.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797158288,
-   "articles": [
-    {
-     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-     "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A blast in Serbia has killed 13 people and injured nearly 1,800 others. Smoke continues to rise from the site as evacuated residents remain barred from their homes.",
-   "why": "The blast represents a major domestic disaster involving thousands of civilian casualties and significant displacement.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
   },
   {
    "pre": 5,
@@ -481,155 +168,136 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Serbia declared three days of national mourning following an overnight explosion in Barič near Belgrade. Survivors reported waking to screams and severe blasts that shook homes.",
-   "why": "Reflects the national scope and tragic human toll of the Serbian munitions factory disaster.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "summary": "Serbia declared three days of national mourning following an overnight explosion in Barič near Belgrade. Survivors reported waking to screams and powerful blasts rocking their residences.",
+   "why": "Demonstrates the recognized national severity and trauma of a fatal industrial disaster.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
   },
   {
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797180958,
-   "articles": [
-    {
-     "title": "India and Canada strike landmark trade deal after years of tensions",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "India and Canada have agreed to a landmark trade deal after enduring years of diplomatic tensions. The agreement targets doubling bilateral trade between the two nations by 2030.",
-   "why": "A major bilateral trade pact between two large economies signals substantial diplomatic re-engagement and economic realignments.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797102184,
+   "ts": 1797161620,
    "articles": [
     {
-     "title": "Belgium's prime minister resigns after failed budget negotiations",
-     "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+     "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Belgian Prime Minister Bart De Wever has resigned from office. His departure follows months of unsuccessful negotiations concerning the national budget.",
-   "why": "The collapse of a national leadership over fiscal policy threatens governmental stability and halts economic reforms in a core European Union member state.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
+   "summary": "Republicans won the final two House seats of the midterms following runoff elections in Louisiana. The runoffs took place because no candidate secured a majority in November.",
+   "why": "Determining the final composition of the US House of Representatives establishes legislative majorities and dictates federal lawmaking.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
-   "pre": 7,
+   "pre": 8,
    "tier": "wire",
    "sources": [
-    "DW"
+    "DW",
+    "The Guardian World"
    ],
-   "n_sources": 1,
-   "ts": 1797144480,
+   "n_sources": 2,
+   "ts": 1797238200,
    "articles": [
     {
-     "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
-     "link": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
+     "link": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Regional",
-   "summary": "Kryvyi Rih's primary industrial facilities are halting operations as Russian military strikes persist. The industrial center faces significant economic distress and disruptions to residents' livelihoods.",
-   "why": "The degradation of major heavy industry cripples Ukraine's domestic economy and long-term reconstruction capacity.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "NPR World"
-   ],
-   "n_sources": 1,
-   "ts": 1797152845,
-   "articles": [
+    },
     {
-     "title": "New law bans Japanese princess from becoming empress, prompting protests",
-     "link": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "A newly enacted law in Japan prevents Princess Aiko from ascending the Chrysanthemum Throne as empress, sparking public protests. Supporters had advocated for the sole child of the Emperor and Empress to become the monarch.",
-   "why": "The formal codification of imperial succession rules impacts gender equity debates and legal traditions in a major constitutional monarchy.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797171126,
-   "articles": [
+     "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+     "source": "The Guardian World"
+    },
     {
-     "title": "Why Japan’s male-only royal succession rules are sparking protests",
-     "link": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Protests have erupted in Japan over a new law preserving male-only succession to the imperial throne. The legislation formally excludes the emperor's only child from ascending.",
-   "why": "New statutory law dictating royal succession defines institutional governance and triggers national debate on gender equality.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797085298,
-   "articles": [
-    {
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+     "link": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "Local",
-   "summary": "One person was killed in an attack targeting a Muslim community at a Milwaukee mosque. The 19-year-old suspect, who was wearing body armor bearing a swastika, was fatally shot by an armed individual.",
-   "why": "Violent ideologically motivated hate crimes at houses of worship exacerbate community trauma and highlight domestic extremist threats.",
-   "impact": 5.2,
+   "scale": "National",
+   "summary": "The UK sanctioned a Russian intelligence unit after tracing a cyberattack on its energy sector to the group, which was previously linked to targeting Poland's grid. The actions were taken shortly before a G20 summit.",
+   "why": "State-sponsored cyberattacks against critical national energy infrastructure pose severe threats to public safety and escalate international tensions.",
+   "impact": 5.8,
    "under_radar": false,
-   "gap": 0.42
+   "gap": 0.38
+  },
+  {
+   "pre": 10,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "NPR World",
+    "The Guardian World"
+   ],
+   "n_sources": 4,
+   "ts": 1797230784,
+   "articles": [
+    {
+     "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+     "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Earthquake in northwest China kills at least 61 people",
+     "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+     "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+     "source": "NPR World"
+    },
+    {
+     "title": "China earthquake kills at least 61 as rescuers race to find survivors in sub-zero temperatures",
+     "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "An earthquake in Gansu, China, collapsed homes and buildings, killing at least 61 people. Rescuers are searching for dozens believed to be trapped under freezing conditions.",
+   "why": "It represents a deadly natural disaster resulting in significant loss of life and acute humanitarian distress.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.16
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797225453,
+   "articles": [
+    {
+     "title": "Death tolls rises after earthquake hits northwest China",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "A magnitude 5.8 earthquake struck Gansu province in northwestern China. The disaster has resulted in more than 60 fatalities.",
+   "why": "The high death toll highlights significant structural vulnerabilities and urgent relief needs in the affected province.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
   },
   {
    "pre": 7,
@@ -638,166 +306,130 @@
     "DW"
    ],
    "n_sources": 1,
-   "ts": 1797146700,
+   "ts": 1797228060,
    "articles": [
     {
-     "title": "Friedrich Merz has low expectations for Trump's G20-Summit in Miami",
-     "link": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "Deadly earthquake jolts northwest China",
+     "link": "https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "Rescue efforts following a magnitude 5.8 earthquake in northwest China are being impeded by snow, blocked roads, and sub-zero temperatures. Dozens of people are still trapped beneath rubble.",
+   "why": "Severe weather combined with blocked infrastructure sharply narrows the window to rescue trapped disaster survivors.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797219668,
+   "articles": [
+    {
+     "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+     "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "National",
+   "summary": "Australian Prime Minister Albanese called for human oversight as cyberattacks driven by AI escalate. The political opposition stated that millions of individuals have had their data exposed amid widespread hacks.",
+   "why": "Large-scale exposure of national citizen data and emerging threats from AI-enabled cyber operations.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797213060,
+   "articles": [
+    {
+     "title": "G20: World leaders double down on diplomacy before summit begins",
+     "link": "https://www.dw.com/en/g20-world-leaders-double-down-on-diplomacy-before-summit-begins/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "Global",
-   "summary": "German Chancellor Friedrich Merz expressed concern over the agenda and guest list for the G20 summit organized by Donald Trump in Miami. Friction was further heightened by Trump expressing support for Germany's far-right AfD party.",
-   "why": "Direct foreign endorsement of opposition parties alongside diplomatic discord strains transatlantic alliances ahead of major multilateral summits.",
-   "impact": 5.2,
+   "summary": "President Donald Trump is convening world leaders in Miami for a G20 meeting intended to focus on the economy. Deliberations are expected to be dominated by active wars in Ukraine and Iran, alongside trade conflicts.",
+   "why": "High-level negotiations among major world powers set the trajectory for global trade policies and responses to active wars.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.42
+   "gap": 0.44
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
+    "BBC World",
+    "DW",
     "The Guardian World"
    ],
-   "n_sources": 1,
-   "ts": 1797189475,
+   "n_sources": 3,
+   "ts": 1797216840,
    "articles": [
     {
-     "title": "Woman killed by off-duty US border patrol officer was a paraeducator and mother",
-     "link": "https://www.theguardian.com/us-news/2026/dec/13/woman-killed-off-duty-border-patrol-officer-san-francisco",
+     "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+     "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Former Canadian Prime Minister Paul Martin dies at 88",
+     "link": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+     "link": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "Local",
-   "summary": "Olivia Kim Quinn, a 50-year-old paraeducator in San Francisco, was fatally shot by an off-duty US Customs and Border Protection officer. The shooting reportedly occurred during a road-rage incident.",
-   "why": "Fatal violence by off-duty federal law enforcement personnel carries severe legal implications and raises questions about federal officer conduct and accountability.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797163871,
-   "articles": [
-    {
-     "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
-     "link": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "The Kremlin confirmed that Vladimir Putin will participate in the G20 summit in Florida via video link. Donald Trump defended the exclusion of Ukraine's president by noting Russia is a G20 member while Ukraine is not.",
-   "why": "The inclusion of Putin and exclusion of Ukraine at a US-hosted G20 summit marks a significant diplomatic shift in international forum politics.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797191127,
-   "articles": [
-    {
-     "title": "Egypt releases two of six detained Matsadaash journalists",
-     "link": "https://www.aljazeera.com/news/2026/12/13/egypt-releases-two-of-six-detained-matsadaash-journalists?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
+   "category": "Other",
    "scale": "National",
-   "summary": "Egypt released two of six detained journalists from Matsadaash, with the remaining defendants facing potential life sentences. The trial for all six journalists has been postponed to December 27.",
-   "why": "Highlights the state of press freedom and severe judicial crackdowns in Egypt.",
-   "impact": 5.0,
+   "summary": "Former Canadian Prime Minister Paul Martin has died at the age of 88. Prime Minister Mark Carney paid tribute to his public service and legacy.",
+   "why": "The death of a former head of state marks the conclusion of a major political era in Canadian governance.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.4
+   "gap": 0.22
   },
   {
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797180074,
+   "ts": 1797187513,
    "articles": [
     {
-     "title": "Iran’s FM makes historic Libya visit in push for African ties",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/irans-fm-makes-historic-libya-visit-in-push-for-african-ties?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+     "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Iranian Foreign Minister Abbas Araghchi made a visit to Libya and Niger to build ties in Africa. The diplomatic outreach comes as Tehran searches for alternative markets facing a US naval blockade.",
-   "why": "Iran's engagement in North and West Africa reflects efforts to circumvent Western isolation and secure new economic corridors.",
-   "impact": 5.0,
+   "summary": "In his first major speech, Israel's new foreign minister Yair Lapid described the suffering of Gazans as a 'human tragedy'. He stated that the plight of Palestinians in the Strip contributed nothing to Israel's security.",
+   "why": "A rhetorical or diplomatic shift by Israel's foreign minister can signal potential changes in foreign policy or engagement strategies regarding Gaza.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797176515,
-   "articles": [
-    {
-     "title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
-     "link": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "China has reduced consumption and diversified suppliers away from Iranian oil, though it is anticipated to resume imports. Meanwhile, Iranian authorities remain defiant against US efforts targeting these exports.",
-   "why": "Shifts in Chinese crude purchases from Iran carry direct ramifications for global energy markets and sanctions enforcement.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797179962,
-   "articles": [
-    {
-     "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
-     "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Israeli Foreign Minister Lapid labeled violent West Bank settlers as 'terrorists'. He also rejected assertions of Israeli apartheid and genocide while ruling out the establishment of a Palestinian state.",
-   "why": "High-level rhetoric defining settler violence as terrorism impacts domestic political alignment and international diplomatic posture.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "pre": 5,
@@ -817,11 +449,11 @@
    "skip": false,
    "category": "Economy",
    "scale": "National",
-   "summary": "Chinese university graduates are facing severe difficulties securing employment amid a slowing domestic economy. The economic downturn is weakening the expected returns on higher education degrees.",
-   "why": "Widespread youth underemployment in the world's second-largest economy poses long-term risks to economic growth and social stability.",
-   "impact": 4.6,
+   "summary": "Chinese university graduates are facing severe difficulties securing employment amid a slowing national economy. Many are finding that degrees no longer guarantee upward mobility despite extensive job applications.",
+   "why": "Widespread youth unemployment in the world's second-largest economy poses significant demographic, social, and economic stability challenges.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.36
+   "gap": 0.4
   },
   {
    "pre": 5,
@@ -840,12 +472,12 @@
    ],
    "skip": false,
    "category": "Security",
-   "scale": "National",
-   "summary": "Volunteers provided food and mattresses to thousands of residents evacuated from the area around Barič following an explosion. Authorities warned displaced residents to avoid returning due to risk of further blasts.",
-   "why": "A dangerous industrial disaster has displaced thousands and poses ongoing secondary explosion hazards.",
-   "impact": 4.6,
+   "scale": "Local",
+   "summary": "Thousands of people evacuated from around Barič received food and mattresses from volunteers following a blast. Residents were instructed to remain away from homes due to the danger of further explosions.",
+   "why": "Reflects the ongoing humanitarian and civil displacement burden caused by an industrial or arms facility explosion.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.36
+   "gap": 0.4
   },
   {
    "pre": 5,
@@ -854,22 +486,22 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797083791,
+   "ts": 1797204851,
    "articles": [
     {
-     "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-     "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+     "title": "Should India's bank customers be worried about their money?",
+     "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
+   "category": "Security",
    "scale": "National",
-   "summary": "Former Catalan president Carles Puigdemont has renewed calls for independence after returning to Spain from exile in Belgium. He had originally fled to avoid arrest following an independence referendum held in 2017.",
-   "why": "The return of Catalonia's former separatist leader reignites a major constitutional and political dispute in Spain.",
-   "impact": 4.4,
+   "summary": "Indian bank customers are experiencing heightened fears regarding the security of their money due to global cyber attacks. In response, lenders are stepping up their security safeguards.",
+   "why": "Cybersecurity risks to national banking infrastructure can threaten depositor confidence and financial system integrity.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.4
   },
   {
    "pre": 5,
@@ -878,70 +510,70 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797181108,
+   "ts": 1797234338,
    "articles": [
     {
-     "title": "Somalia relaunches national airline after 35-year absence from the skies",
-     "link": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "Somalia has relaunched its national airline following a 35-year absence. The country aims to bolster its economy and reconnect with its diaspora through the move.",
-   "why": "Restoring a national carrier after decades of absence marks a significant step in national infrastructure recovery and trade connectivity.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797172870,
-   "articles": [
-    {
-     "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Israel's foreign minister stated that civilian suffering in Gaza does not aid Israeli security while pursuing peaceful coexistence. However, he maintained a stance rejecting the creation of an independent Palestinian state.",
-   "why": "Official declarations from foreign ministry leadership shape diplomatic paths and prospects for regional peace initiatives.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797186092,
-   "articles": [
-    {
-     "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+     "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+     "link": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "A local sports hall has been transformed into a relief center to aid survivors of the fatal factory blasts near Belgrade. Community aid has mobilized rapidly to support those impacted.",
-   "why": "Represents the ongoing local civic and humanitarian response to a deadly industrial disaster.",
-   "impact": 4.2,
+   "summary": "Two teenagers were killed in Bihar state amid a reported rise in anti-Muslim hate crimes in India.",
+   "why": "Lethal communal violence highlights persistent civil tensions and human rights concerns in India.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.32
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797233520,
+   "articles": [
+    {
+     "title": "Germany news: Merz calls on Xi to help end Ukraine conflict",
+     "link": "https://www.dw.com/en/germany-news-merz-calls-on-xi-to-help-end-ukraine-conflict/live-80214903?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The German chancellor urged Chinese President Xi Jinping to leverage his influence on Moscow regarding the war in Ukraine.",
+   "why": "High-level diplomatic effort engaging China to mediate or alter the course of the Russia-Ukraine conflict.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797226311,
+   "articles": [
+    {
+     "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+     "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Donald Trump is hosting world leaders for a G20 summit in Miami. The gathering is marked by controversy surrounding the exclusion of certain nations and international bodies.",
+   "why": "The composition and participation rules of major multilateral summits impact global governance and diplomatic alignment.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
   },
   {
    "pre": 5,
@@ -950,22 +582,75 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797174729,
+   "ts": 1797230903,
    "articles": [
     {
-     "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
-     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss",
+     "title": "Search underway for dozens trapped by India mine blast",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Two killed, dozens trapped after Indian coal mine explosion",
+     "link": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Iraqi Foreign Minister Fuad Hussein stated that national decision-making is returning to Iraqi authorities. He emphasized that maintaining a balance between Washington and Tehran is vital for stability.",
-   "why": "Iraq's ability to maintain diplomatic independence directly affects regional security dynamics between the US and Iran.",
-   "impact": 4.2,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "An explosion at a coal mine in India's West Bengal state has killed at least two workers. Dozens of others remain trapped underground as search efforts continue.",
+   "why": "A lethal industrial disaster threatening dozens of workers' lives and highlighting workplace safety issues.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.32
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "USGS Quakes"
+   ],
+   "n_sources": 1,
+   "ts": 1797223936,
+   "articles": [
+    {
+     "title": "M 5.4 - 73 km ENE of Dingxi, China",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+     "source": "USGS Quakes"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "A magnitude 5.4 earthquake struck 73 kilometers east-northeast of Dingxi, China, at a depth of 10 kilometers. The event prompted a Yellow PAGER alert and experienced ShakeMap VI shaking.",
+   "why": "Moderate-depth seismic activity in populated regions triggers structural damage and requires immediate disaster assessment.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797212308,
+   "articles": [
+    {
+     "title": "Elephant deaths raise alarm over Kenya’s shrinking wildlife habitats",
+     "link": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Expanding agricultural land and settlements are threatening Amboseli wildlife migration routes in Kenya, resulting in elephant fatalities.",
+   "why": "Habitat fragmentation directly endangers wildlife conservation and biodiversity in East Africa.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
   }
  ]
 }
