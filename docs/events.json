@@ -1,107 +1,64 @@
 {
- "updated": "2026-12-16T16:27:52.962300Z",
+ "updated": "2026-12-16T23:44:19.612292Z",
  "events": [
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797429847,
-   "articles": [
-    {
-     "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
-     "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Russia and Ukraine have agreed to three 48-hour ceasefires across December and January. The agreement coincides with discussions over conditions to end the war.",
-   "why": "Direct ceasefire agreements between warring states represent a potential de-escalation of a major international conflict.",
-   "impact": 8.8,
-   "under_radar": true,
-   "gap": 0.78
-  },
   {
    "pre": 6,
    "tier": "wire",
    "sources": [
-    "BBC World",
-    "DW"
+    "Al Jazeera",
+    "The Guardian World"
    ],
    "n_sources": 2,
-   "ts": 1797400020,
+   "ts": 1797452379,
    "articles": [
     {
-     "title": "US immigration agent charged with murder over Alex Pretti shooting",
-     "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+     "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+     "source": "Al Jazeera"
     },
     {
-     "title": "US: ICE agent who killed Alex Pretti charged with murder",
-     "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "Updates: Israeli shelling of UN position in Syria kills four peacekeepers",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+     "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "An Israeli strike in southern Syria killed four United Nations peacekeepers in what was described as an inadvertent attack. The lethal incident occurs immediately ahead of a UN Security Council vote regarding the UNDOF peacekeeping mandate.",
+   "why": "Fatal strikes on UN personnel risk direct diplomatic fallout and complicate the renewal of international peacekeeping mandates in the region.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797460920,
+   "articles": [
+    {
+     "title": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+     "link": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Border Patrol agent Jesus Ochoa has been charged with two counts of murder for the fatal shooting of US citizen Alex Pretti. The incident had previously triggered nationwide protests.",
-   "why": "Filing murder charges against federal law enforcement officers is a rare legal action with major accountability implications.",
-   "impact": 7.2,
+   "summary": "France's top court rejected Marine Le Pen's appeal against a conviction in a European Parliament fake jobs embezzlement scheme. The ruling affects the far-right presidential front-runner ahead of the upcoming election.",
+   "why": "The finality of the legal setback could directly determine eligibility and leadership dynamics in an upcoming presidential race.",
+   "impact": 7.4,
    "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797336000,
-   "articles": [
-    {
-     "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "An independent UN inquiry determined that Russia committed the crime against humanity of persecution by forcing its curriculum on Ukrainian children in occupied areas. The curriculum incorporated patriotic and military education.",
-   "why": "A formal finding of crimes against humanity carries substantial legal ramifications for international accountability and war crimes prosecutions.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797321188,
-   "articles": [
-    {
-     "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-     "link": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Ghana's anti-LGBT bill has been sent to the president for approval. The legislation ranks among the strictest in Africa, imposing prison terms for promoting homosexuality.",
-   "why": "The bill significantly impacts civil liberties and human rights for vulnerable groups across the country.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
+   "gap": 0.64
   },
   {
    "pre": 7,
@@ -110,7 +67,7 @@
     "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797432045,
+   "ts": 1797438699,
    "articles": [
     {
      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
@@ -120,12 +77,12 @@
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "UK diplomats at the UN are calling for the urgent release of an expert report detailing UAE arms shipments in Sudan. The delayed document asserts the UAE supplied weapons to factions and mercenaries in violation of a UN embargo.",
-   "why": "Disclosing state violations of arms embargoes could influence diplomatic pressure and the trajectory of Sudan's civil war.",
-   "impact": 6.6,
+   "scale": "Global",
+   "summary": "UK diplomats at the United Nations are urging the release of a delayed report alleging the United Arab Emirates supplied weapons to factions in Sudan. The report asserts these arms shipments violated a UN arms embargo.",
+   "why": "Proving systemic violations of a UN embargo in Sudan impacts international sanctions enforcement and regional diplomacy.",
+   "impact": 7.2,
    "under_radar": true,
-   "gap": 0.56
+   "gap": 0.62
   },
   {
    "pre": 7,
@@ -134,70 +91,46 @@
     "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797418930,
+   "ts": 1797462420,
    "articles": [
     {
-     "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
-     "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+     "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+     "link": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Tech & Science",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "Supermarket chain Woolworths announced its online shopping platform will remain offline until 2027 following a court injunction over compromised data. Australian federal police also reported related disruptions to an online crime reporting tool.",
-   "why": "A multi-year shutdown of major retail and public reporting infrastructure highlights critical cybersecurity vulnerabilities.",
-   "impact": 6.6,
+   "summary": "The US Supreme Court agreed to hear a challenge regarding the legality of a New Jersey law capping firearm magazine capacity. The review presents the court with another opportunity to clarify or expand the scope of Second Amendment gun rights nationwide.",
+   "why": "A supreme court ruling on magazine limits could invalidate similar gun control statutes across multiple US states.",
+   "impact": 7.0,
    "under_radar": true,
-   "gap": 0.56
+   "gap": 0.6
   },
   {
-   "pre": 9,
-   "tier": "primary",
+   "pre": 7,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797422400,
+   "ts": 1797453360,
    "articles": [
     {
-     "title": "Ukraine: War and cold forced nearly 4 million to flee",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-     "source": "UN News"
+     "title": "Ukraine wants to boost mobilization despite war fatigue",
+     "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Nearly four million people in Ukraine were displaced over the past year due to war and cold. The head of the International Organization for Migration warned that millions more could be forced to flee as power cuts and winter set in.",
-   "why": "Mass displacement compounded by severe winter conditions and infrastructure damage threatens a massive humanitarian crisis affecting millions.",
-   "impact": 6.2,
+   "summary": "Ukraine is tightening deferment criteria to boost mobilization despite ongoing war fatigue. The move is anticipated to affect tens of thousands of employed men.",
+   "why": "Expanding conscription eligibility significantly affects domestic manpower and the composition of frontline forces.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Bhutan certified malaria-free by WHO",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "Bhutan has been certified malaria-free by the World Health Organization. The milestone follows decades of public health efforts to eliminate the disease.",
-   "why": "Achieving complete eradication of malaria marks a permanent public health milestone and eliminates a deadly threat from the nation.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
+   "gap": 0.58
   },
   {
    "pre": 7,
@@ -217,113 +150,11 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Iranian authorities are reportedly using schools and economic hardship to recruit minors into paramilitary networks. This recruitment occurs alongside state-broadcast weapons tutorials and firearms displays at government rallies.",
-   "why": "Militarizing education institutions and recruiting children poses severe human rights concerns and long-term security implications.",
-   "impact": 6.2,
+   "summary": "Iranian authorities are reportedly using public schools and economic hardship to recruit minors into paramilitary networks. This effort is accompanied by state television weapons tutorials and firearm booths at rallies.",
+   "why": "Indoctrinating and recruiting minors into paramilitary forces drives long-term domestic militarization.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797354158,
-   "articles": [
-    {
-     "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-     "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "State",
-   "summary": "Ulrich Siegmund, leader of Saxony-Anhalt, announced plans to establish an office to coordinate 'remigration' of migrants. The policy was presented during his initial speech outlining new state initiatives.",
-   "why": "The formal establishment of state offices to deport or expel migrants signals a significant shift in German regional governance and immigration enforcement.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797336000,
-   "articles": [
-    {
-     "title": "Child homicide rates in Latin America and Caribbean triple global average",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169003",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Regional",
-   "summary": "UNICEF reported that child and adolescent homicide rates in Latin America and the Caribbean are more than triple the global average. The agency warned that armed violence is severely impacting young lives across the region.",
-   "why": "Highlights an extreme public safety and human rights crisis causing sustained, disproportionate mortality among youth.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1797414840,
-   "articles": [
-    {
-     "title": "Pakistan: 10 dead in Balochistan militant attack, army says",
-     "link": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "A militant attack in Pakistan's Balochistan province has left 10 people dead. The Pakistani military has accused India of sponsoring the militants behind the attack.",
-   "why": "Fatal attacks coupled with cross-border state blame exacerbate regional geopolitical tensions between nuclear-armed neighbors.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1797342720,
-   "articles": [
-    {
-     "title": "Venezuela pardons more than 1,000 people detained over political protests",
-     "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-     "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Venezuela issued a presidential decree pardoning over 1,000 individuals arrested during political demonstrations. An advocacy group confirmed more than 141 political detainees were released in the initial hours following the announcement.",
-   "why": "Mass pardons of political detainees represent an impactful shift in civil rights and domestic political tensions.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.4
+   "gap": 0.58
   },
   {
    "pre": 5,
@@ -343,35 +174,107 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Over 2,000 prisoners of war were swapped between Ukraine and Russia in Belarus, marking the largest exchange since the conflict began. US envoys Kushner and Witkoff attended the exchange.",
-   "why": "This represents the largest humanitarian exchange of the conflict and highlights active US involvement in diplomatic negotiations.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
+   "summary": "More than 2,000 prisoners of war were exchanged between Russia and Ukraine in Belarus, marking the largest prisoner swap since the conflict began. US envoys were in attendance during the two-day operation.",
+   "why": "The scale of the swap represents unprecedented bilateral coordination amid active war and highlights high-level international mediation.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
   },
   {
-   "pre": 7,
-   "tier": "primary",
+   "pre": 5,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797336000,
+   "ts": 1797457719,
    "articles": [
     {
-     "title": "Cuba facing its ‘most difficult year’ in decades",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
-     "source": "UN News"
+     "title": "Google agrees to $1bn settlement over AI use in schools",
+     "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Economy",
+   "category": "Tech & Science",
    "scale": "National",
-   "summary": "Tightened US sanctions since January have significantly escalated health, water, and food needs across Cuba. A top UN official warned the country is facing its most difficult year in recent history.",
-   "why": "Severe nationwide shortages of basic human necessities threaten the fundamental health and stability of an entire population.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "summary": "Google reached a $1 billion settlement concerning its use of artificial intelligence in schools. US regulators praised the agreement for strengthening parental authority over how minors interact with emerging tech.",
+   "why": "Sets a significant financial and regulatory benchmark for AI deployment, data collection, and child safety in educational institutions.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797399671,
+   "articles": [
+    {
+     "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+     "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "Five people in Kenya died after consuming hippopotamus meat contaminated with anthrax. Health authorities have introduced quarantine protocols and warned residents against informal livestock slaughter.",
+   "why": "Lethal anthrax contamination in the local food chain requires immediate quarantine enforcement to prevent broader zoonotic transmission.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797460737,
+   "articles": [
+    {
+     "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+     "link": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Homeland Security Secretary Markwayne Mullin defended the US decision to terminate Temporary Protected Status for Sudan. The administration justified the move based on the program's original statutory intent despite ongoing humanitarian crises.",
+   "why": "Revocation of legal protections puts thousands of Sudanese nationals at risk of deportation to an active conflict zone.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797414840,
+   "articles": [
+    {
+     "title": "Pakistan: 10 dead in Balochistan militant attack, army says",
+     "link": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Ten people were killed in a militant attack in Balochistan, according to the Pakistani army. Pakistan accused India of orchestrating the incident, labeling the perpetrators as state-sponsored terrorists.",
+   "why": "Casualties from regional insurgencies accompanied by state-level accusations can escalate regional tensions between nuclear-armed neighbors.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 7,
@@ -391,32 +294,211 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Global",
-   "summary": "The G20 summit concluded with Ukraine dominating talks while achieving little progress on artificial intelligence regulation. Donald Trump asserted that Vladimir Putin wants a deal while Volodymyr Zelensky does not.",
-   "why": "Statements by major world leaders at the G20 influence diplomatic negotiations and international policy on the war in Ukraine.",
+   "summary": "At the conclusion of the G20 summit, Donald Trump claimed Vladimir Putin wants a deal while Volodymyr Zelensky does not. Discussions were dominated by Ukraine, with little progress made on AI regulation.",
+   "why": "Diplomatic stances among major powers at the G20 heavily influence ongoing war negotiations and international regulatory frameworks.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797454778,
+   "articles": [
+    {
+     "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+     "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Supreme Court agreed to hear a Department of Justice bid to dismiss an $83.3 million defamation ruling against Donald Trump concerning E. Jean Carroll's sexual assault allegations.",
+   "why": "The ruling could redefine the scope of executive immunity and government intervention in civil judgments against presidents.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797401353,
+   "articles": [
+    {
+     "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+     "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Civil unrest is testing the Lebanese government's commitment to disarm Hezbollah. The standoff centers on who maintains the right to keep arms within the country.",
+   "why": "The contest over Hezbollah's weapons threatens Lebanon's state sovereignty and internal stability.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797455050,
+   "articles": [
+    {
+     "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+     "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The Pentagon approved its first conscientious objector discharge related to the Iran war. The Center on Conscience and War reported advising over 200 service members since the conflict began.",
+   "why": "It establishes a notable precedent for military personnel seeking legal discharge during active hostilities.",
    "impact": 5.6,
    "under_radar": false,
    "gap": 0.46
   },
   {
    "pre": 7,
-   "tier": "primary",
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797336000,
+   "ts": 1797462094,
    "articles": [
     {
-     "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-     "source": "UN News"
+     "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+     "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A wave of cyber-attacks has targeted more than 30 Australian government agencies and private organizations, disrupting services including Woolworths online shopping. A parliamentary inquiry is evaluating the nation's cyber preparedness while authorities advise the public to continue shopping normally.",
+   "why": "Widespread cyber disruption across government and major grocery supply chains exposes critical infrastructure vulnerabilities.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797388949,
+   "articles": [
+    {
+     "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+     "link": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "US President Donald Trump held a news conference in Florida following the G20 summit, addressing matters regarding Ukraine.",
+   "why": "Shifts in US executive posture directly alter the geopolitical landscape and military support dynamics for Ukraine.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797449176,
+   "articles": [
+    {
+     "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "US immigration agent charged with murder over Alex Pretti shooting",
+     "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "US: ICE agent who killed Alex Pretti charged with murder",
+     "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "A nationwide arrest warrant has been issued for US immigration agent Jesus Ochoa following murder charges in the fatal shooting of citizen Alex Pretti. Ochoa remains at large as authorities seek his arrest.",
+   "why": "Murder charges against an active federal immigration agent test legal accountability and prosecutorial jurisdiction over federal officers.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797385467,
+   "articles": [
+    {
+     "title": "G20 exposes rifts between Trump and allies on Russia",
+     "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The G20 summit highlighted key disagreements and rifts over Russia between Donald Trump and traditional US allies.",
+   "why": "Divergence among major global powers over policy toward Russia complicates international security and diplomatic alignments.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797294712,
+   "articles": [
+    {
+     "title": "How India became the world's 'protest capital'",
+     "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "National",
-   "summary": "A UN-brokered deal between rival Libyan blocs set a path toward presidential and parliamentary elections under a unified government within two years. Although initially rejected by the High Council of State, diplomats are addressing the process to prevent external conflict.",
-   "why": "The agreement outlines a pathway to unified governance and stabilization in a divided, strategically crucial nation.",
+   "summary": "India logged more protests than any other nation in 2026. The widespread unrest is fueled by economic hardship, political grievances, and youth activism.",
+   "why": "Large-scale civic mobilization at this scale can force shifts in national policy and governance stability.",
    "impact": 5.4,
    "under_radar": false,
    "gap": 0.44
@@ -437,180 +519,120 @@
     }
    ],
    "skip": false,
-   "category": "Health",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "Israel's new security minister pledged prison reforms as the Supreme Court investigates an ongoing scabies outbreak. The minister announced reviews of detention policies following reported abuses under the prior administration.",
-   "why": "Judicial reviews and executive pledges address widespread public health and human rights issues within national detention facilities.",
-   "impact": 5.4,
+   "summary": "Israel's new security minister Yair Golan committed to reviewing detention policies and addressing prison conditions amid a severe scabies outbreak. The pledge coincides with an ongoing supreme court investigation into the spread of the treatable disease among detainees.",
+   "why": "Signals a potential policy shift in legal standards and humane treatment for incarcerated Palestinians under domestic judicial scrutiny.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.44
+   "gap": 0.42
   },
   {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797385467,
-   "articles": [
-    {
-     "title": "G20 exposes rifts between Trump and allies on Russia",
-     "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Disagreements surfaced between the United States and its closest partners regarding Russia during the G20 summit.",
-   "why": "Diplomatic rifts among leading global powers can destabilize coordinated sanctions and broader geopolitical strategy regarding the war in Ukraine.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797399671,
-   "articles": [
-    {
-     "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-     "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Local",
-   "summary": "Five people died in Kenya after consuming anthrax-infected hippo meat. Authorities have instituted quarantine measures and urged the public to cease slaughtering livestock at home.",
-   "why": "Anthrax outbreaks pose severe, acute public health threats and carry risk of disease spread through food systems.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 8,
+   "pre": 6,
    "tier": "wire",
    "sources": [
     "BBC World",
     "NPR World"
    ],
    "n_sources": 2,
-   "ts": 1797403698,
+   "ts": 1797464116,
    "articles": [
     {
-     "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-     "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+     "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+     "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     },
     {
-     "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+     "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
      "source": "NPR World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Russia and Ukraine exchanged around 1,000 prisoners on Tuesday, with approximately 500 from each side. Additional prisoner exchanges are anticipated in the following days.",
-   "why": "It represents a significant bilateral exchange of personnel amidst an active conflict, preserving hundreds of lives.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.3
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1797432641,
-   "articles": [
-    {
-     "title": "Cuba announces pardons for 709 prisoners ahead of Christmas",
-     "link": "https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Cuba to grant presidential pardon to more than 700 prisoners",
-     "link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
    "scale": "National",
-   "summary": "The Cuban government announced pardons for 709 prisoners ahead of the Christmas holidays. Authorities cited good conduct, health conditions, and specific offense categories as criteria for release.",
-   "why": "The pardon alters the legal status and liberty of hundreds of individuals under state detention.",
+   "summary": "Cuba announced plans to release over 700 prisoners ahead of the holidays amid mounting diplomatic pressure from the United States. Opposition media reports indicate only a small number, including some political prisoners, have been freed so far.",
+   "why": "The prisoner release marks a diplomatic concession by the Cuban government in response to intensifying US pressure.",
    "impact": 5.0,
    "under_radar": false,
    "gap": 0.3
   },
   {
-   "pre": 8,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "BBC World",
-    "The Guardian World"
+    "BBC World"
    ],
-   "n_sources": 2,
-   "ts": 1797437609,
+   "n_sources": 1,
+   "ts": 1797443166,
    "articles": [
     {
-     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-     "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "title": "Florida couple charged after pet raccoon kills baby at nursery",
+     "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
-    },
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Local",
+   "summary": "A Florida couple operating a home nursery has been charged after an unsecured pet raccoon fatally attacked an infant. Police stated the animal was allowed to roam freely and will be euthanized.",
+   "why": "Highlights fatal safety lapses in unregulated home child-care environments and the risks of keeping exotic animals near infants.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797380635,
+   "articles": [
     {
-     "title": "Supreme court to review $83m verdict that Trump defamed E Jean Carroll",
-     "link": "https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review",
-     "source": "The Guardian World"
-    },
-    {
-     "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-     "source": "The Guardian World"
+     "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+     "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The US Supreme Court has agreed to hear an appeal regarding an $83 million defamation judgment against the US president won by writer E Jean Carroll.",
-   "why": "The decision could set legal precedents concerning presidential liability, immunity, and defamation damages.",
-   "impact": 4.6,
+   "summary": "Five young men have accused the former owners of a $200 million US migrant bail business of sexual assault.",
+   "why": "Exposes serious abuse allegations and potential systemic exploitation within the privatized immigration support industry.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.26
+   "gap": 0.4
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "The Guardian World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797435592,
+   "ts": 1797447197,
    "articles": [
     {
-     "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
-     "source": "The Guardian World"
+     "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+     "link": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A 22-year-old man was sentenced to 20 years in prison for plotting to behead a soldier and attack members of the royal family. The individual had traveled to Windsor to carry out the planned attacks.",
-   "why": "The formal sentencing concludes a high-profile national counter-terrorism case.",
-   "impact": 4.4,
+   "category": "Health",
+   "scale": "Local",
+   "summary": "Palestinian conjoined twins died in Gaza after Israeli restrictions delayed their medical evacuation abroad for separation surgery amidst medical supply shortages.",
+   "why": "It highlights the critical impact of border restrictions and medical shortages on vulnerable patients in conflict zones.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.38
   },
   {
    "pre": 5,
@@ -630,11 +652,11 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Former Ohio missionary Jeriah West was sentenced to 33 years in prison for child sexual abuse in Haiti. West admitted to molesting more than 30 boys over a 15-year period.",
-   "why": "The sentencing concludes a major transnational child abuse case, providing legal accountability for extensive cross-border crimes.",
-   "impact": 4.4,
+   "summary": "Former missionary Jeriah West was sentenced to 33 years in prison after admitting to molesting over 30 boys in Haiti across 15 years. The sentencing was handed down in US federal court following his confession.",
+   "why": "Concludes a severe transnational abuse case demonstrating extraterritorial prosecution of crimes committed under the cover of missionary work.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.38
   },
   {
    "pre": 5,
@@ -643,22 +665,22 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797436932,
+   "ts": 1797459330,
    "articles": [
     {
-     "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-     "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+     "title": "Latvian security guard jailed for spying for Russia",
+     "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Israeli political figures, including Gadi Eisenkot, condemned attacks on Arabs during an anti-government protest in Jerusalem. Protesters crossed what Eisenkot described as a red line by attacking passers-by and drivers.",
-   "why": "Racially motivated public violence during political demonstrations threatens civil stability in Israel.",
-   "impact": 4.4,
+   "summary": "A Latvian court sentenced security guard Igors Andrejevs to eight years in prison for espionage on behalf of Russia. He was convicted of gathering intelligence on national border defenses and local supporters of Ukraine.",
+   "why": "Reflects persistent counterintelligence threats targeting border security in Baltic nations bordering Russia.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.38
   },
   {
    "pre": 5,
@@ -667,22 +689,22 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797332417,
+   "ts": 1797435964,
    "articles": [
     {
-     "title": "Oklahoma town reels after police force quits following violent traffic stop",
-     "link": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+     "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+     "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Local Civic",
-   "scale": "Local",
-   "summary": "An Oklahoma town's police force resigned following public fallout after an officer used a stun gun on a 70-year-old woman. The subsequent disruptions have led to the cancellation of local events.",
-   "why": "The complete collapse of a municipality's police force creates an immediate local law enforcement and governance vacuum.",
-   "impact": 4.4,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "A former Goldman Sachs banker received a 10-year prison sentence in the United States for paying bribes to Ghanaian government officials. The US court did not identify the recipients, and no charges have been filed in Ghana.",
+   "why": "Marks a significant US foreign bribery enforcement action, underscoring ongoing international crackdowns on corrupt financial practices.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.38
   },
   {
    "pre": 5,
@@ -691,91 +713,43 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797406720,
+   "ts": 1797292993,
    "articles": [
     {
-     "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-     "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+     "title": "Will the Nvidia scandal help rival chip makers?",
+     "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "International",
-   "summary": "President Kagame dismissed EU sanctions on Rwanda's new mining minister as an act of contempt. He asserted the sanctions were an attempt to punish Rwanda.",
-   "why": "Tensions between the EU and Rwanda over mining leadership could disrupt regional diplomatic ties and mineral supply oversight.",
-   "impact": 4.2,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "A scandal involving Nvidia's CEO has raised questions regarding whether rival semiconductor manufacturers will capture market share.",
+   "why": "Leadership disruptions at key AI hardware firms could alter competitive dynamics across the global semiconductor industry.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797421487,
-   "articles": [
-    {
-     "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-     "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "Rescue efforts are underway in West Bengal, India, to reach miners trapped underground.",
-   "why": "Active industrial disasters involve imminent threats to human life and often prompt mine safety regulatory reviews.",
-   "impact": 4.2,
-   "under_radar": false,
-   "gap": 0.32
+   "gap": 0.38
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797334152,
+   "ts": 1797340440,
    "articles": [
     {
-     "title": "Top court asks for Air India crash report to be submitted confidentially",
-     "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "International Criminal Court receives EU's Sakharov Prize",
+     "link": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
-   "scale": "National",
-   "summary": "A top court has requested that an Air India crash report be submitted confidentially. This stands in contrast to global standards requiring aircraft accident investigation reports to be made public.",
-   "why": "Confidential submission of crash investigations undermines global aviation transparency and regulatory compliance.",
-   "impact": 4.0,
-   "under_radar": false,
-   "gap": 0.3
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797358978,
-   "articles": [
-    {
-     "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-     "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Donald Trump agreed to sit for a deposition under oath beginning January 19 in a BBC defamation lawsuit. The arrangement was confirmed following an agreement reached by lawyers on Tuesday.",
-   "why": "Subjecting an incoming or sitting US president to sworn testimony sets legal precedent and affects high-stakes media law.",
+   "scale": "Regional",
+   "summary": "The European Parliament awarded the 2026 Sakharov Prize for freedom of thought to the International Criminal Court. The award comes while the ICC faces criticism from the Trump administration.",
+   "why": "The recognition signals formal European backing for the international tribunal amid diplomatic friction with the US.",
    "impact": 4.0,
    "under_radar": false,
    "gap": 0.3
