@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:01:43.416093Z",
+ "updated": "2026-12-17T17:36:47.809628Z",
  "events": [
   {
    "pre": 5,
@@ -19,99 +19,11 @@
    "skip": false,
    "category": "Economy",
    "scale": "Global",
-   "summary": "India and the European Union have signed a landmark trade deal to open markets and reshape bilateral ties. The agreement comes amid global tariff wars initiated by Donald Trump.",
-   "why": "A comprehensive trade deal between India and the EU alters global supply chains and economic alignments amid shifting trade barriers.",
-   "impact": 8.0,
+   "summary": "India and the European Union have signed a landmark trade deal aimed at opening markets and strengthening ties. The agreement comes as global trade dynamics shift in response to US tariff policies under Donald Trump.",
+   "why": "A comprehensive trade pact between two of the world's largest economic blocs reshapes global trade flows amidst rising protectionism.",
+   "impact": 8.2,
    "under_radar": true,
-   "gap": 0.7
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1797502852,
-   "articles": [
-    {
-     "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Philippines votes to impeach Vice President Sara Duterte",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Philippine Senate votes to impeach VP Sarah Duterte",
-     "link": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
-     "link": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "The Philippine Senate voted to impeach Vice President Sara Duterte, with a senator casting the decisive vote. The conviction bars her from running in the 2028 presidential race, where she was considered a frontrunner.",
-   "why": "The removal and political disqualification of a sitting vice president and top presidential contender reshapes Philippine national governance and succession.",
-   "impact": 7.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797506414,
-   "articles": [
-    {
-     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Sara Duterte has been ousted as Philippines vice president and banned from politics after an impeachment conviction. The Senate impeachment court convicted her over unexplained wealth.",
-   "why": "A formal conviction and removal of a sitting vice president sets a massive constitutional precedent in the Philippines.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.62
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797508596,
-   "articles": [
-    {
-     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "Regional",
-   "summary": "TikTok has been fined €1.9 billion and ordered to cease its 'addictive features.' The social media platform expressed strong disagreement and announced plans to appeal.",
-   "why": "A multibillion-euro regulatory penalty targeting core product mechanics sets a major precedent for algorithmic regulation and platform accountability.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
+   "gap": 0.72
   },
   {
    "pre": 5,
@@ -131,11 +43,11 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Ukrainian police report that around 60 soldiers have been poisoned under a Russian tactic that grooms vulnerable girls, including children, as suspects.",
-   "why": "The recruitment of minors for chemical attacks highlights an escalating and unlawful hybrid warfare tactic targeting military personnel.",
-   "impact": 6.8,
+   "summary": "Ukrainian police reported that around 60 Ukrainian soldiers have been poisoned after being targeted through vulnerable girls groomed by Russia. Several of the individuals suspected in the operation were children.",
+   "why": "The tactic marks an egregious use of child exploitation in covert hybrid warfare against military personnel.",
+   "impact": 7.6,
    "under_radar": true,
-   "gap": 0.58
+   "gap": 0.66
   },
   {
    "pre": 5,
@@ -155,11 +67,11 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Global",
-   "summary": "The G20 summit highlighted key disagreements between the US under Trump and its closest partners regarding Russia.",
-   "why": "Shifts in US alignment with international allies regarding Russia significantly impact global security frameworks and sanctions enforcement.",
-   "impact": 6.4,
+   "summary": "The G20 summit highlighted policy rifts and disagreements between Donald Trump and traditional US allies regarding Russia.",
+   "why": "Divergence among major Western powers threatens unified diplomatic and economic strategies toward Russia and international security.",
+   "impact": 7.2,
    "under_radar": true,
-   "gap": 0.54
+   "gap": 0.62
   },
   {
    "pre": 5,
@@ -168,46 +80,46 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797504089,
+   "ts": 1797510624,
    "articles": [
     {
-     "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-     "link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "India has appointed five unelected members to the regional assembly in Kashmir. Critics argue the move is intended to dilute the lawmaking influence of Muslim legislators in the disputed region.",
-   "why": "Altering the legislative composition directly affects governance and political representation in a highly volatile disputed territory.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797502838,
-   "articles": [
-    {
-     "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
-     "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+     "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+     "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "Yemeni forces and Houthis have clashed in Taiz, causing severe impacts on civilians, while missiles were downed over Saudi Arabia.",
-   "why": "Renewed cross-border missile attacks and internal fighting threaten regional stability and expand civilian casualties.",
-   "impact": 6.4,
+   "summary": "Russian strikes on Kharkiv and Zaporizhia killed eight people, including a child, and injured two others. In response to the attacks, the EU introduced new sanctions.",
+   "why": "The deadly strikes led directly to retaliatory economic sanctions from the European Union, escalating geopolitical measures.",
+   "impact": 7.0,
    "under_radar": true,
-   "gap": 0.54
+   "gap": 0.6
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797525514,
+   "articles": [
+    {
+     "title": "Five countries to receive first ever payouts from UN climate fund",
+     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Global",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu were selected from 119 countries to receive the first-ever payouts from a UN climate fund. This marks the initial distribution of funds under the mechanism.",
+   "why": "It establishes a working precedent for multilateral climate compensation payouts to vulnerable developing nations.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
   },
   {
    "pre": 5,
@@ -216,22 +128,22 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797502211,
+   "ts": 1797526308,
    "articles": [
     {
-     "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-     "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+     "title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
+     "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Tech & Science",
+   "category": "Law & Policy",
    "scale": "Global",
-   "summary": "US Commerce Secretary Howard Lutnick is testifying before lawmakers regarding his role in export controls on Nvidia AI chips amid national security concerns.",
-   "why": "US export controls on high-end semiconductors determine global technological supply chains and geopolitical AI competitiveness.",
-   "impact": 6.4,
+   "summary": "The International Criminal Court has issued arrest warrants for two Venezuelan officials over alleged torture and sexual violence. The allegations involve actions taken against political opponents.",
+   "why": "ICC arrest warrants against state officials represent a major international legal escalation with significant diplomatic and accountability repercussions.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.54
+   "gap": 0.58
   },
   {
    "pre": 5,
@@ -240,31 +152,7 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797500019,
-   "articles": [
-    {
-     "title": "Nigeria hit by nationwide blackout after power grid collapse",
-     "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "Nigeria suffered a nationwide blackout following the collapse of its electricity grid. The event highlights persistent, long-standing systemic issues within the country's power sector.",
-   "why": "A total collapse of a national power grid paralyzes critical infrastructure, commerce, and public health services across Africa's most populous nation.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797506577,
+   "ts": 1797518540,
    "articles": [
     {
      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
@@ -275,35 +163,11 @@
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "Seven people are missing after a fire broke out on the tanker Lilac off Djibouti's coast. While Djibouti stated the cause was unknown, a British maritime agency reported the vessel was struck by a projectile.",
-   "why": "Hostile projectile attacks on commercial maritime tankers threaten critical global shipping corridors and risk wider regional escalation.",
-   "impact": 6.0,
+   "summary": "Seven people, including two Indian seafarers, are missing after a fire broke out on a tanker off the coast of Djibouti. While Djibouti reported the cause as unknown, India stated the vessel was attacked.",
+   "why": "Suspected maritime attacks off the Horn of Africa threaten critical commercial shipping lanes and elevate regional security risks.",
+   "impact": 6.4,
    "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797449176,
-   "articles": [
-    {
-     "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "A nationwide arrest warrant remains active for Jesus Ochoa, a US immigration agent charged with murder in the death of citizen Alex Pretti. Ochoa continues to evade apprehension by authorities.",
-   "why": "The murder charge and flight from justice of a federal law enforcement officer raises significant legal and institutional accountability concerns.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
+   "gap": 0.54
   },
   {
    "pre": 5,
@@ -321,13 +185,229 @@
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A former Australian fighter pilot has been extradited from Australia to the United States. He faces charges of violating US arms-control laws by training Chinese military pilots.",
-   "why": "The extradition highlights intensified Western enforcement against the unauthorized transfer of sensitive military expertise to China.",
+   "category": "Geopolitics",
+   "scale": "International",
+   "summary": "An Australian citizen and former fighter pilot has been extradited to the United States to face criminal charges. He stands accused of violating US arms-control laws by training Chinese military pilots.",
+   "why": "The extradition highlights intensified Western legal crackdowns on former military personnel transferring sensitive defense skills to China.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797516803,
+   "articles": [
+    {
+     "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+     "link": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Israel has approved 3,000 settlement units in the West Bank. The move expands settlements despite Prime Minister Eisenkot's earlier pledge to rein in violence.",
+   "why": "Constructing thousands of settlement units establishes irreversible physical facts on the ground, impacting regional sovereignty disputes.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797521449,
+   "articles": [
+    {
+     "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+     "link": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "Alice Huang and Kang Wei face potential indictment regarding billions of dollars in Nvidia AI chips smuggled to China. Lutnick stated an indictment is expected very soon.",
+   "why": "Enforcement against multi-billion-dollar chip smuggling affects US-China strategic tech controls and critical AI supply chains.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797522216,
+   "articles": [
+    {
+     "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+     "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Iran has signaled a strategic shift in managing maritime tensions in the oil-rich Gulf region. This involves entering a purported 'new phase' for the Strait of Hormuz.",
+   "why": "Shifts in maritime posture in the Strait of Hormuz directly impact global energy security and shipping stability.",
    "impact": 5.8,
    "under_radar": false,
    "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797471763,
+   "articles": [
+    {
+     "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+     "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "A student in India's Jharkhand state continues to struggle with reading five years after COVID-19 disrupted her education at age 10.",
+   "why": "It exemplifies the persistent, long-term learning loss experienced by millions of disadvantaged children following pandemic school closures.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797525788,
+   "articles": [
+    {
+     "title": "Landslide in Peru’s Andean region kills at least 13",
+     "link": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Local",
+   "summary": "A landslide triggered by El Nino-linked heavy rain in Peru's Andean region has killed at least 13 people. Four individuals remain missing and 194 have been displaced.",
+   "why": "Deadly weather-induced landslides cause irreversible loss of life and highlight the escalating dangers of climate-driven extreme weather.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797525737,
+   "articles": [
+    {
+     "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Local",
+   "summary": "Heavy rain caused floodwaters to reach a Gaza field hospital. The flooding submerged beds belonging to patients.",
+   "why": "Flooding in an active conflict zone's medical facility directly impairs critical care and threatens vulnerable patients' lives.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797517907,
+   "articles": [
+    {
+     "title": "Kataib Hezbollah fighters leave central Iraq after order",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Kataib Hezbollah fighters have withdrawn from central Iraq following an order.",
+   "why": "Movement of prominent paramilitary groups alters local power dynamics and security arrangements in Iraq.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797510337,
+   "articles": [
+    {
+     "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+     "link": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Belgian police raided property connected to DRC President Tshisekedi following a legal complaint by NGOs. The complaint alleges the misappropriation of mining revenues and resources.",
+   "why": "Cross-border law enforcement actions targeting sitting heads of state disrupt international diplomatic relations and resource governance.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797512860,
+   "articles": [
+    {
+     "title": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.",
+   "why": "The passing and burial of a historic Indigenous environmental leader marks a major leadership transition in Amazon conservation efforts.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
   },
   {
    "pre": 5,
@@ -347,185 +427,35 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Five young men have accused the former owners of a $200 million US immigration bail business of sexual assault.",
-   "why": "The allegations expose potential widespread abuse and lack of oversight in privatized immigration services.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797466693,
-   "articles": [
-    {
-     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-     "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "Nvidia CEO Jensen Huang disclosed additional sexual encounters with foreign nationals to US congressional members. The admission is expected to increase oversight shortly after his reinstatement as chief executive.",
-   "why": "Congressional scrutiny of the leadership of a foundational global semiconductor company introduces governance and geopolitical risks.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797507897,
-   "articles": [
-    {
-     "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-     "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Gaurav Srivastava has been accused of impersonating a CIA operative while serving as an intermediary in diplomatic talks between the US and Iran.",
-   "why": "The penetration of sensitive bilateral negotiations by an alleged impersonator exposes severe counterintelligence and diplomatic vulnerabilities.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797504548,
-   "articles": [
-    {
-     "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-     "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "The Democratic Republic of Congo suspended French broadcaster TV5Monde for 78 days over its reporting on a Belgian investigation into President Tshisekedi's family.",
-   "why": "The suspension restricts media freedom and strains diplomatic relations between the DRC, Belgium, and France.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797505094,
-   "articles": [
-    {
-     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-     "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Ukrainian President Zelensky described Donald Trump's claim that Ukraine does not want a peace deal as 'nonsense.' Zelensky stated the remarks at the G20 summit in Miami indicated Trump was 'taking Russia's side.'",
-   "why": "Public diplomatic conflict between Ukraine's leadership and the US administration signals critical friction in international support for Ukraine's defense.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797504900,
-   "articles": [
-    {
-     "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-     "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "South Africa criticized Nigeria and Kenya for failing to speak out after Donald Trump excluded South Africa from the G20 summit. Trump had barred the country following criticism of its government on multiple issues.",
-   "why": "Exclusion from the G20 and subsequent finger-pointing creates diplomatic rifts among major African economies and reshapes multilateral engagement.",
+   "summary": "Five young men have accused the former owners of a major US immigration business of sexual assault. The company ran a $200 million migrant bail operation.",
+   "why": "It exposes alleged systemic abuse within a major private immigration financing firm operating at scale in the US.",
    "impact": 4.8,
    "under_radar": false,
    "gap": 0.38
   },
   {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1797506589,
-   "articles": [
-    {
-     "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
-     "link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-     "link": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "EU prosecutors raided the Madrid headquarters of Spain's far-right Vox party. The party is being investigated for alleged forgery and misappropriation of public funds.",
-   "why": "An EU-level fraud probe into a prominent European political party carries major implications for party financing and domestic politics in Spain.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.26
-  },
-  {
    "pre": 5,
    "tier": "wire",
    "sources": [
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797502974,
+   "ts": 1797510436,
    "articles": [
     {
-     "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
-     "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+     "title": "‘Streets on fire’: Political violence grips Israel for another night",
+     "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Health",
+   "category": "Security",
    "scale": "National",
-   "summary": "An eight-year-old girl from Gaza returned from eight months of medical treatment in Jordan with a bionic hand, but without its battery or charger after they were seized by Israel.",
-   "why": "The incident demonstrates the severe humanitarian and logistical barriers governing medical hardware entering Gaza.",
-   "impact": 4.6,
+   "summary": "Political violence and protests have gripped Israel for another night. Critics attribute ongoing societal tensions to historic racial policies.",
+   "why": "Sustained political violence threatens internal domestic stability and civil order.",
+   "impact": 4.4,
    "under_radar": false,
-   "gap": 0.36
+   "gap": 0.34
   }
  ]
 }
