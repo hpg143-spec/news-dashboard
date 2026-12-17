@@ -1,50 +1,114 @@
 {
- "updated": "2026-12-17T03:43:39.423127Z",
+ "updated": "2026-12-17T12:01:43.416093Z",
  "events": [
   {
-   "pre": 7,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "The Guardian World"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797438699,
+   "ts": 1797488525,
    "articles": [
     {
-     "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-     "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-     "source": "The Guardian World"
+     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "UK diplomats at the United Nations are urging the prompt release of a UN weapons experts' report on the Sudan civil war. The delayed report asserts that the United Arab Emirates has armed factions and mercenaries in violation of a UN arms embargo.",
-   "why": "Official UN documentation of arms embargo violations by regional powers could shift diplomatic leverage and international policy surrounding the catastrophic Sudanese conflict.",
-   "impact": 6.8,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "India and the European Union have signed a landmark trade deal to open markets and reshape bilateral ties. The agreement comes amid global tariff wars initiated by Donald Trump.",
+   "why": "A comprehensive trade deal between India and the EU alters global supply chains and economic alignments amid shifting trade barriers.",
+   "impact": 8.0,
    "under_radar": true,
-   "gap": 0.58
+   "gap": 0.7
   },
   {
-   "pre": 7,
+   "pre": 6,
    "tier": "wire",
    "sources": [
-    "The Guardian World"
+    "Al Jazeera",
+    "DW"
    ],
-   "n_sources": 1,
-   "ts": 1797462420,
+   "n_sources": 2,
+   "ts": 1797502852,
    "articles": [
     {
-     "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
-     "link": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
-     "source": "The Guardian World"
+     "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Philippines votes to impeach Vice President Sara Duterte",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/philippines-votes-to-impeach-vice-president-sara-duterte?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Philippine Senate votes to impeach VP Sarah Duterte",
+     "link": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
+     "link": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The US Supreme Court agreed to evaluate the legality of a New Jersey law that restricts gun magazine capacities. The move provides the court an opportunity to further define the constitutional scope of Second Amendment rights.",
-   "why": "A Supreme Court ruling on magazine limits could invalidate firearm restrictions across multiple states and redefine national Second Amendment jurisprudence.",
+   "summary": "The Philippine Senate voted to impeach Vice President Sara Duterte, with a senator casting the decisive vote. The conviction bars her from running in the 2028 presidential race, where she was considered a frontrunner.",
+   "why": "The removal and political disqualification of a sitting vice president and top presidential contender reshapes Philippine national governance and succession.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797506414,
+   "articles": [
+    {
+     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Sara Duterte has been ousted as Philippines vice president and banned from politics after an impeachment conviction. The Senate impeachment court convicted her over unexplained wealth.",
+   "why": "A formal conviction and removal of a sitting vice president sets a massive constitutional precedent in the Philippines.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797508596,
+   "articles": [
+    {
+     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Regional",
+   "summary": "TikTok has been fined €1.9 billion and ordered to cease its 'addictive features.' The social media platform expressed strong disagreement and announced plans to appeal.",
+   "why": "A multibillion-euro regulatory penalty targeting core product mechanics sets a major precedent for algorithmic regulation and platform accountability.",
    "impact": 6.8,
    "under_radar": true,
    "gap": 0.58
@@ -56,19 +120,115 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797430978,
+   "ts": 1797467457,
    "articles": [
     {
-     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+     "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Ukrainian police report that around 60 soldiers have been poisoned under a Russian tactic that grooms vulnerable girls, including children, as suspects.",
+   "why": "The recruitment of minors for chemical attacks highlights an escalating and unlawful hybrid warfare tactic targeting military personnel.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797385467,
+   "articles": [
+    {
+     "title": "G20 exposes rifts between Trump and allies on Russia",
+     "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The G20 summit highlighted key disagreements between the US under Trump and its closest partners regarding Russia.",
+   "why": "Shifts in US alignment with international allies regarding Russia significantly impact global security frameworks and sanctions enforcement.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797504089,
+   "articles": [
+    {
+     "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+     "link": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
    "scale": "Regional",
-   "summary": "More than 2,000 prisoners of war were exchanged between Russia and Ukraine in Belarus, marking the largest prisoner swap since the war started. US envoys attended the exchange.",
-   "why": "The largest prisoner exchange of the conflict directly restores freedom to thousands of soldiers and represents rare diplomatic coordination between the belligerents.",
+   "summary": "India has appointed five unelected members to the regional assembly in Kashmir. Critics argue the move is intended to dilute the lawmaking influence of Muslim legislators in the disputed region.",
+   "why": "Altering the legislative composition directly affects governance and political representation in a highly volatile disputed territory.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797502838,
+   "articles": [
+    {
+     "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+     "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Yemeni forces and Houthis have clashed in Taiz, causing severe impacts on civilians, while missiles were downed over Saudi Arabia.",
+   "why": "Renewed cross-border missile attacks and internal fighting threaten regional stability and expand civilian casualties.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797502211,
+   "articles": [
+    {
+     "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+     "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "US Commerce Secretary Howard Lutnick is testifying before lawmakers regarding his role in export controls on Nvidia AI chips amid national security concerns.",
+   "why": "US export controls on high-end semiconductors determine global technological supply chains and geopolitical AI competitiveness.",
    "impact": 6.4,
    "under_radar": true,
    "gap": 0.54
@@ -80,124 +240,46 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797399671,
+   "ts": 1797500019,
    "articles": [
     {
-     "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-     "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
+     "title": "Nigeria hit by nationwide blackout after power grid collapse",
+     "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Health",
-   "scale": "Local",
-   "summary": "Five people died in Kenya after consuming anthrax-infected hippo meat. Authorities responded by imposing quarantine measures and warning residents against slaughtering livestock at home.",
-   "why": "An outbreak of a deadly zoonotic disease presents serious public health and quarantine challenges for the affected region.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Nigeria suffered a nationwide blackout following the collapse of its electricity grid. The event highlights persistent, long-standing systemic issues within the country's power sector.",
+   "why": "A total collapse of a national power grid paralyzes critical infrastructure, commerce, and public health services across Africa's most populous nation.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
   },
   {
-   "pre": 7,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "The Guardian World"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797404432,
+   "ts": 1797506577,
    "articles": [
     {
-     "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-     "link": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Israel's new security minister pledged prison reforms and a review of detention policies following an outbreak of scabies in detention centers. The country's supreme court is actively investigating the outbreak.",
-   "why": "Policy shifts in Israeli detention management address significant legal and human rights concerns scrutinized by the nation's supreme court.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797465718,
-   "articles": [
-    {
-     "title": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
-     "link": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "The Law Commission is proposing changes to compensation rules so wrongfully convicted individuals no longer have to prove their innocence to receive payments. The recommendations also call for the removal of payment caps.",
-   "why": "Reforming wrongful conviction compensation would significantly alter legal remedies and financial restitution for victims of miscarriages of justice.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797477807,
-   "articles": [
-    {
-     "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
-     "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "National",
-   "summary": "ANZ revealed it fended off a surge in hacking attempts as Australian businesses face heightened cyber risks. A parliamentary inquiry is actively evaluating Australia's civil preparedness and supply chain diversity.",
-   "why": "Major banking sector cyber threats highlight vulnerabilities in national financial infrastructure and drive national security policy inquiries.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "NPR World"
-   ],
-   "n_sources": 2,
-   "ts": 1797464116,
-   "articles": [
-    {
-     "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-     "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+     "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+     "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
-    },
-    {
-     "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-     "source": "NPR World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Cuba announced the release of over 700 prisoners ahead of Christmas, with opposition media reporting only a few releases so far, including political prisoners. The announcement comes amid increasing pressure from the Trump administration.",
-   "why": "The release affects hundreds of detainees and marks a tangible diplomatic response to escalating bilateral tensions with the US.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.26
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Seven people are missing after a fire broke out on the tanker Lilac off Djibouti's coast. While Djibouti stated the cause was unknown, a British maritime agency reported the vessel was struck by a projectile.",
+   "why": "Hostile projectile attacks on commercial maritime tankers threaten critical global shipping corridors and risk wider regional escalation.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 5,
@@ -217,11 +299,11 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "A nationwide arrest warrant remains active for US immigration agent Jesus Ochoa, who has been charged with murder in the death of US citizen Alex Pretti.",
-   "why": "A murder charge against an active federal immigration agent touches on critical issues of law enforcement accountability and jurisdiction.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.36
+   "summary": "A nationwide arrest warrant remains active for Jesus Ochoa, a US immigration agent charged with murder in the death of citizen Alex Pretti. Ochoa continues to evade apprehension by authorities.",
+   "why": "The murder charge and flight from justice of a federal law enforcement officer raises significant legal and institutional accountability concerns.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 5,
@@ -230,19 +312,217 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797427666,
+   "ts": 1797487508,
    "articles": [
     {
-     "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-     "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+     "title": "Former fighter pilot extradited from Australia to face charges in US",
+     "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A former Australian fighter pilot has been extradited from Australia to the United States. He faces charges of violating US arms-control laws by training Chinese military pilots.",
+   "why": "The extradition highlights intensified Western enforcement against the unauthorized transfer of sensitive military expertise to China.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797380635,
+   "articles": [
+    {
+     "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+     "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "A former Ohio missionary was sentenced to 33 years in prison after confessing to molesting more than 30 boys in Haiti over 15 years.",
-   "why": "The case concludes a major federal prosecution of extraterritorial child exploitation by foreign aid workers.",
+   "summary": "Five young men have accused the former owners of a $200 million US immigration bail business of sexual assault.",
+   "why": "The allegations expose potential widespread abuse and lack of oversight in privatized immigration services.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797466693,
+   "articles": [
+    {
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Nvidia CEO Jensen Huang disclosed additional sexual encounters with foreign nationals to US congressional members. The admission is expected to increase oversight shortly after his reinstatement as chief executive.",
+   "why": "Congressional scrutiny of the leadership of a foundational global semiconductor company introduces governance and geopolitical risks.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797507897,
+   "articles": [
+    {
+     "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+     "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Gaurav Srivastava has been accused of impersonating a CIA operative while serving as an intermediary in diplomatic talks between the US and Iran.",
+   "why": "The penetration of sensitive bilateral negotiations by an alleged impersonator exposes severe counterintelligence and diplomatic vulnerabilities.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797504548,
+   "articles": [
+    {
+     "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+     "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "The Democratic Republic of Congo suspended French broadcaster TV5Monde for 78 days over its reporting on a Belgian investigation into President Tshisekedi's family.",
+   "why": "The suspension restricts media freedom and strains diplomatic relations between the DRC, Belgium, and France.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797505094,
+   "articles": [
+    {
+     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+     "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Ukrainian President Zelensky described Donald Trump's claim that Ukraine does not want a peace deal as 'nonsense.' Zelensky stated the remarks at the G20 summit in Miami indicated Trump was 'taking Russia's side.'",
+   "why": "Public diplomatic conflict between Ukraine's leadership and the US administration signals critical friction in international support for Ukraine's defense.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797504900,
+   "articles": [
+    {
+     "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "South Africa criticized Nigeria and Kenya for failing to speak out after Donald Trump excluded South Africa from the G20 summit. Trump had barred the country following criticism of its government on multiple issues.",
+   "why": "Exclusion from the G20 and subsequent finger-pointing creates diplomatic rifts among major African economies and reshapes multilateral engagement.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1797506589,
+   "articles": [
+    {
+     "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+     "link": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+     "link": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Regional",
+   "summary": "EU prosecutors raided the Madrid headquarters of Spain's far-right Vox party. The party is being investigated for alleged forgery and misappropriation of public funds.",
+   "why": "An EU-level fraud probe into a prominent European political party carries major implications for party financing and domestic politics in Spain.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.26
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797502974,
+   "articles": [
+    {
+     "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+     "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "An eight-year-old girl from Gaza returned from eight months of medical treatment in Jordan with a bionic hand, but without its battery or charger after they were seized by Israel.",
+   "why": "The incident demonstrates the severe humanitarian and logistical barriers governing medical hardware entering Gaza.",
    "impact": 4.6,
    "under_radar": false,
    "gap": 0.36
