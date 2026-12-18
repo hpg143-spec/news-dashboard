@@ -1,215 +1,29 @@
 {
- "updated": "2026-12-18T02:54:28.060592Z",
+ "updated": "2026-12-18T09:01:04.242935Z",
  "events": [
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797552000,
+   "ts": 1797581280,
    "articles": [
     {
-     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-     "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Global",
-   "summary": "Iran attacked at least eight oil tankers in the Strait of Hormuz within a 24-hour span. The strikes represent a record single-day toll since the conflict involving the US and Israel began.",
-   "why": "It sharply disrupts maritime transit through a primary chokepoint for the global oil supply.",
-   "impact": 8.4,
-   "under_radar": true,
-   "gap": 0.74
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797539211,
-   "articles": [
-    {
-     "title": "India and the EU sign landmark free trade agreement",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "India and the European Union signed a free trade agreement. The pact is slated to affect billions of dollars in commercial goods.",
-   "why": "It alters trade barriers and economic ties between two of the world's largest economies.",
-   "impact": 8.0,
-   "under_radar": true,
-   "gap": 0.7
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW",
-    "The Guardian World"
-   ],
-   "n_sources": 3,
-   "ts": 1797520179,
-   "articles": [
-    {
-     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Philippine Senate ousts VP Sara Duterte from office",
-     "link": "https://www.dw.com/en/philippine-senate-ousts-vp-sara-duterte-from-office/a-80247305?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "Germany news: States weigh legal grounds for AfD ban",
+     "link": "https://www.dw.com/en/germany-news-states-weigh-legal-grounds-for-afd-ban/live-80260581?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
-    },
-    {
-     "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-     "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The Philippine Senate impeachment court convicted Vice-President Sara Duterte of unexplained wealth. The conviction removes the 48-year-old from office and ends her 2028 presidential bid.",
-   "why": "It ousts a sitting vice-president and fundamentally reshapes the country's upcoming presidential succession.",
-   "impact": 7.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797554643,
-   "articles": [
-    {
-     "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
-     "link": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "The US House approved legislation banning vehicle imports from China, Russia, Iran, and North Korea until at least 2042 over national security and employment concerns. The bill received final congressional approval and awaits the president's signature.",
-   "why": "A multi-decade prohibition on automotive imports from major nations dramatically disrupts global manufacturing, trade, and geopolitical relations.",
-   "impact": 7.6,
-   "under_radar": true,
-   "gap": 0.66
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "DW",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1797538292,
-   "articles": [
-    {
-     "title": "UK PM Andy Burnham vows to abolish the House of Lords",
-     "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-     "link": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "British Prime Minister Andy Burnham unveiled a 10-year plan proposing to replace the House of Lords with an elected Senate. The plan also aims to reverse four decades of deregulation and privatization.",
-   "why": "Replacing the House of Lords represents a constitutional overhaul of the UK's parliamentary system.",
-   "impact": 7.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797561740,
-   "articles": [
-    {
-     "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "The US House and Senate overrode President Trump's veto by large margins, enacting the Epstein files bill into law without presidential approval. Following the enactment, Epstein survivors filed suit against the DOJ and Todd Blanche.",
-   "why": "A successful congressional veto override on major transparency legislation forces the release of federal files and triggers immediate legal battles.",
+   "summary": "German federal states are preparing to vote on evaluating legal grounds to ban the far-right Alternative for Germany party. Separately, lawmakers enacted mandatory training requirements for military reservists.",
+   "why": "Banning a major political party would represent an extraordinary constitutional step with profound consequences for German democracy and stability.",
    "impact": 7.4,
    "under_radar": true,
    "gap": 0.64
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797536649,
-   "articles": [
-    {
-     "title": "Iran attacks most tankers in single day since start of war",
-     "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Global",
-   "summary": "Iran carried out attacks on eight tankers across the Gulf in a single day, the highest daily total of the war. Six of the targeted vessels were transporting crude oil.",
-   "why": "It directly imperils international crude shipments amid expanding hostilities.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.62
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797483605,
-   "articles": [
-    {
-     "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-     "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Global",
-   "summary": "Four Peruvian claimants facing the loss of their homes due to a melting glacier have launched a climate damages lawsuit against German energy firm RWE. The suit seeks to build upon previous climate litigation precedent.",
-   "why": "It advances cross-border legal accountability holding corporate emitters responsible for local climate destruction.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.62
   },
   {
    "pre": 7,
@@ -229,11 +43,11 @@
    "skip": false,
    "category": "Economy",
    "scale": "Regional",
-   "summary": "The European Central Bank increased benchmark interest rates for the eurozone for the third time in 2026. Officials attributed the decision to an energy shock linked to the US-Iran conflict.",
-   "why": "It raises borrowing costs across the eurozone in response to war-driven energy inflation.",
-   "impact": 7.0,
+   "summary": "The European Central Bank enacted its third interest rate hike of 2026 across the eurozone. Officials attributed the decision to an energy shock resulting from the conflict between the United States and Iran.",
+   "why": "It directly impacts borrowing costs, inflation, and economic output across the entire eurozone amid international conflict.",
+   "impact": 7.4,
    "under_radar": true,
-   "gap": 0.6
+   "gap": 0.64
   },
   {
    "pre": 7,
@@ -242,22 +56,22 @@
     "DW"
    ],
    "n_sources": 1,
-   "ts": 1797453360,
+   "ts": 1797582660,
    "articles": [
     {
-     "title": "Ukraine wants to boost mobilization despite war fatigue",
-     "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "US Congress votes overwhelmingly to ban Chinese cars",
+     "link": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "The Ukrainian government is tightening eligibility rules for military deferments that previously applied to many employed citizens. The changes are expected to affect tens of thousands of men.",
-   "why": "It broadens compulsory military service to reinforce troop levels during ongoing war.",
-   "impact": 7.0,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "Both chambers of the US Congress approved a bill to prohibit Chinese automobiles from entering the US market for at least 15 years. The legislation currently awaits Donald Trump's signature to take effect.",
+   "why": "It constitutes a major trade barrier with significant long-term impacts on global automotive supply chains and US-China economic relations.",
+   "impact": 7.2,
    "under_radar": true,
-   "gap": 0.6
+   "gap": 0.62
   },
   {
    "pre": 7,
@@ -277,183 +91,21 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "UK diplomats at the United Nations are requesting the prompt release of a report by UN experts claiming the UAE armed factions and mercenaries in Sudan. The alleged transfers occurred in breach of a UN arms embargo.",
-   "why": "It targets foreign state intervention and illicit arms supplies fueling the civil war in Sudan.",
-   "impact": 7.0,
-   "under_radar": true,
-   "gap": 0.6
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797559236,
-   "articles": [
-    {
-     "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
-     "link": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "State",
-   "summary": "California Governor Gavin Newsom announced he is moving forward with commuting the death sentences of 166 individuals. This decision proceeds even as the state supreme court pushes back against hundreds of other commutations.",
-   "why": "A mass executive clemency fundamentally alters the fate of 166 death row inmates and challenges state judicial authority.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "DW",
-    "NPR World"
-   ],
-   "n_sources": 2,
-   "ts": 1797545362,
-   "articles": [
-    {
-     "title": "EU hits TikTok with record fine over addictive design",
-     "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-     "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "Regional",
-   "summary": "The EU has levied a record €1.91 billion fine against TikTok regarding addictive design features. Regulators demanded that the company disable platform mechanics that foster compulsive use and disrupt children's sleep.",
-   "why": "A multi-billion euro regulatory penalty sets a massive precedent forcing major social media platforms to alter core engagement algorithms.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.48
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797553968,
-   "articles": [
-    {
-     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "Global",
-   "summary": "Reports indicate an explosion in hacking activity over the past two months targeting major brands and essential services. The surge is linked to an AI tool that is supercharging cyberattacks.",
-   "why": "The weaponization of AI in cyber warfare significantly lowers the barrier for large-scale disruptions across global critical infrastructure.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797525514,
-   "articles": [
-    {
-     "title": "Five countries first to receive cash from UN loss and damage climate fund",
-     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Global",
-   "summary": "Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu were selected to be the first recipients of cash from the UN loss and damage climate fund. The five nations were chosen from a pool of 119 applicant countries.",
-   "why": "This marks the inaugural operational disbursement of the historic UN climate fund assisting nations suffering unavoidable climate impacts.",
+   "summary": "UK diplomats at the United Nations are requesting the publication of a delayed UN experts' report. The report alleges that the United Arab Emirates supplied arms and mercenaries to combatants in the Sudanese civil war in violation of an arms embargo.",
+   "why": "Formal publication could trigger international sanctions and alter multilateral diplomacy surrounding the catastrophic conflict in Sudan.",
    "impact": 6.8,
    "under_radar": true,
    "gap": 0.58
   },
   {
    "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Four Nepalese peacekeepers were killed when their position in the Golan demilitarized zone was hit by Israeli military fire. The strike occurred along the border area between Israel and Syria.",
-   "why": "Lethal strikes on neutral peacekeepers inside a demilitarized zone represent a serious violation of international peacekeeping protocols.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 8,
    "tier": "wire",
    "sources": [
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "n_sources": 2,
-   "ts": 1797559330,
-   "articles": [
-    {
-     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-     "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-     "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Egypt and the Board of Peace signed an agreement to train a new civilian police force in Egypt. The planned force is intended to help govern Gaza under an arrangement to transfer rule from Hamas.",
-   "why": "Establishing an alternative security force in Gaza is a key structural step for post-conflict governance and regional stability.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.42
-  },
-  {
-   "pre": 8,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
     "DW"
    ],
-   "n_sources": 2,
-   "ts": 1797539211,
+   "n_sources": 1,
+   "ts": 1797534900,
    "articles": [
-    {
-     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-     "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
     {
      "title": "US Congress overrides Trump's veto of Epstein files bill",
      "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
@@ -463,281 +115,35 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The US Senate and House of Representatives voted to override Donald Trump's veto of the Epstein files bill. The override marks a rare congressional check on executive power.",
-   "why": "A successful veto override by Congress forces the disclosure of files and demonstrates a rare assertion of legislative authority over the executive.",
-   "impact": 6.2,
+   "summary": "The US Senate and House voted to override President Donald Trump's veto of the Epstein files transparency bill. The successful override reflects a rare bipartisan congressional move against executive authority.",
+   "why": "It enacts disclosure requirements into federal law despite presidential opposition, signaling significant institutional friction between Congress and the executive.",
+   "impact": 6.6,
    "under_radar": true,
-   "gap": 0.42
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Bhutan certified malaria-free by WHO",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "The World Health Organization officially certified Bhutan as malaria-free following decades of public health efforts. The WHO commended the country's sustained commitment to eliminating the disease.",
-   "why": "Official elimination of malaria marks a permanent public health milestone and frees national resources from battling the endemic pathogen.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
+   "gap": 0.56
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797539224,
+   "ts": 1797453360,
    "articles": [
     {
-     "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-     "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "A report from Amnesty International states that the US most likely violated war laws by moving military personnel from bases to hotels across the Gulf region.",
-   "why": "It alleges potential violations of the laws of war by US forces in the Gulf.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1797556838,
-   "articles": [
-    {
-     "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
-     "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-     "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Ousted Venezuelan leader Nicolás Maduro's defense urged a US judge to dismiss drug trafficking and torture charges against him and his wife based on sovereign immunity. The judge has not yet ruled on the immunity claims.",
-   "why": "The outcome will set critical legal precedents regarding foreign head-of-state immunity and US jurisdictional reach over foreign officials.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.42
-  },
-  {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Ukraine: War and cold forced nearly 4 million to flee",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-     "source": "UN News"
+     "title": "Ukraine wants to boost mobilization despite war fatigue",
+     "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Nearly four million people in Ukraine have been displaced from their homes over the past year. The IOM warned that cold weather and power outages could displace millions more without urgent intervention.",
-   "why": "Widespread displacement combined with severe winter power shortages threatens an acute humanitarian crisis across Ukraine.",
-   "impact": 6.0,
+   "summary": "Ukraine is revising military deferment rules to expand troop mobilization despite widespread societal war fatigue. The tighter exemption criteria are expected to impact tens of thousands of currently employed men.",
+   "why": "It alters workforce stability and directly expands military conscription to replenish defensive ranks in an ongoing war.",
+   "impact": 6.4,
    "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797508800,
-   "articles": [
-    {
-     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "UN human rights chief Volker Türk warned that one million people trapped in the besieged city of Taiz, Yemen, are on the brink of catastrophe. He described the population as effectively trapped inside an active war zone.",
-   "why": "Prolonged siege conditions affecting one million civilians in Taiz threaten mass civilian suffering and acute humanitarian breakdown.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Over 30,000 people have fled gang and security force violence in Port-au-Prince since late November. An anti-gang operation in neighboring Carrefour has reportedly killed nearly 300 people while stranding thousands.",
-   "why": "Intensifying conflict in the capital exacerbates state collapse and triggers rapid internal displacement in Haiti.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797551839,
-   "articles": [
-    {
-     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "A new Epstein files bill has become law after the US Congress voted to override Donald Trump's veto. Trump had vetoed the legislation on grounds that it risked victim privacy and exposed officials to legal attacks.",
-   "why": "It enacts disclosure requirements regarding the Epstein files over presidential opposition.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797508800,
-   "articles": [
-    {
-     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "The UN launched a $1.9 billion humanitarian appeal as its peacekeeping chief urged South Sudan's leaders to grant safe, unimpeded aid access. The call comes amid a sharp rise in violence against civilians.",
-   "why": "Blocked humanitarian access amidst rising violence threatens the survival of millions dependent on international assistance in South Sudan.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797508800,
-   "articles": [
-    {
-     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The UN Security Council convened after an Israeli strike killed four UN peacekeepers and injured 11 in the Golan buffer zone. Discussions centered on the 1974 ceasefire monitoring force and regional escalation.",
-   "why": "Direct military strikes causing casualties to UN buffer force personnel risk destabilizing long-standing armistice lines between Israel and Syria.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797545582,
-   "articles": [
-    {
-     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-     "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Police were deployed to the headquarters of Spain's far-right Vox party in connection with an EU fraud investigation. The inquiry unfolds as Vox continues negotiations to form a potential coalition government as a junior partner.",
-   "why": "Police searches of a key political party amid coalition talks could derail government formation and alter national politics.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797508800,
-   "articles": [
-    {
-     "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Global",
-   "summary": "The UN Security Council addressed the ongoing difficulty of bringing perpetrators who target peacekeepers to justice, noting nearly 4,500 peacekeepers have died since 1948. The meeting follows the recent deaths of four peacekeepers from Israeli fire in the Golan.",
-   "why": "Accountability for strikes on UN personnel impacts the legal protection and operational viability of global peacekeeping missions.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
+   "gap": 0.54
   },
   {
    "pre": 7,
@@ -746,67 +152,103 @@
     "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797560488,
+   "ts": 1797483605,
    "articles": [
     {
-     "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
-     "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+     "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+     "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
      "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A royal commission report by Virginia Bell found no reasonable basis that intelligence failings led to the Bondi beach terror attack. The report issued recommendations including that all police forces establish an armed rapid-response capacity.",
-   "why": "It shapes national security oversight and recommends widespread operational changes for Australian police forces.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797540667,
-   "articles": [
-    {
-     "title": "At least 13 killed by mudslide in Peruvian Andes",
-     "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Environment",
-   "scale": "Local",
-   "summary": "A massive mudslide exacerbated by El Niño rains buried houses under a three-storey torrent of mud and rocks in the Peruvian Andes. At least 13 people were confirmed killed in the disaster.",
-   "why": "A deadly natural disaster resulting in tragic loss of life and destruction of local community infrastructure.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
+   "scale": "Global",
+   "summary": "Four Peruvian citizens at risk of losing their homes due to glacial melt have initiated a climate damages claim against German utility RWE. The claimants seek to expand legal precedents holding corporate greenhouse gas emitters liable.",
+   "why": "A successful cross-border climate damages ruling could set a major legal precedent for corporate liability regarding global warming impacts.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
   },
   {
-   "pre": 5,
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "The Hindu National"
+   ],
+   "n_sources": 3,
+   "ts": 1797583784,
+   "articles": [
+    {
+     "title": "Death toll from India coal mine explosion rises to 42",
+     "link": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "India news: West Bengal coal mine blast toll rises to 42",
+     "link": "https://www.dw.com/en/india-news-west-bengal-coal-mine-blast-toll-rises-to-42/live-80260614?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Bengal mine explosion LIVE updates: Death toll rises to 42, rescue operations halted as ventilation fan malfunctions",
+     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+     "source": "The Hindu National"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "State",
+   "summary": "A coal mine explosion in West Bengal, India, has resulted in at least 42 deaths. Rescue efforts were interrupted by a malfunctioning ventilation fan as carbon monoxide reached 40 times permissible levels.",
+   "why": "It represents a severe industrial disaster causing major loss of life and highlighting severe occupational safety hazards.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.24
+  },
+  {
+   "pre": 7,
    "tier": "wire",
    "sources": [
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797549753,
+   "ts": 1797493974,
    "articles": [
     {
-     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+     "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "The US Commerce Secretary defended export enforcement during a contentious congressional hearing regarding Nvidia microchips reaching China. He rejected senators' criticisms, which accused him of hurting the country, as relying on fake news.",
-   "why": "It highlights ongoing friction over the enforcement of tech export controls central to the US-China strategic rivalry.",
+   "summary": "President Donald Trump issued a last-minute veto of an Epstein-related transparency bill. The veto was announced to the House via a letter roughly 20 minutes before the measure was scheduled to become law.",
+   "why": "It marks an executive intervention halting federal transparency legislation related to the Epstein case.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797579060,
+   "articles": [
+    {
+     "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Australian independent federal MP Helen Haines issued a message discussing her rehabilitation after surviving an alleged vehicular attack that resulted in the amputation of both her legs.",
+   "why": "Severe violence against a sitting federal lawmaker raises major national concerns regarding political safety and representative integrity.",
    "impact": 5.0,
    "under_radar": false,
    "gap": 0.4
@@ -829,8 +271,8 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "President Trump vetoed the Epstein transparency bill, and the Supreme Court agreed to hear the Justice Department's appeal in the E. Jean Carroll lawsuit. Trump argues the US should substitute as defendant because his statements were made as president.",
-   "why": "It presents major legal questions regarding presidential immunity and transparency legislation.",
+   "summary": "President Trump vetoed a transparency bill concerning Jeffrey Epstein shortly before it was to take effect. Concurrently, the Supreme Court agreed to hear a Department of Justice appeal regarding whether the US government should substitute for Trump as defendant in E. Jean Carroll's lawsuit.",
+   "why": "It involves major questions regarding presidential immunity and legislative transparency policies.",
    "impact": 4.8,
    "under_radar": false,
    "gap": 0.38
@@ -839,97 +281,25 @@
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797559312,
+   "ts": 1797566940,
    "articles": [
     {
-     "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
-     "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Bondi attack may not have been preventable, Australia inquiry says",
+     "link": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Security",
    "scale": "National",
-   "summary": "An Argentine court eased house arrest terms for former President Kirchner by removing her ankle monitor and visitor limitations. Her six-year corruption sentence remains in effect.",
-   "why": "It modifies the detention conditions of a prominent former head of state.",
+   "summary": "An Australian inquiry concluded that intelligence failures did not precede the Hanukkah attack at Bondi Beach, suggesting the event may not have been preventable. The probe focused on examining antisemitic security threats.",
+   "why": "The findings resolve official accountability questions regarding domestic counterterrorism readiness and intelligence practices.",
    "impact": 4.4,
    "under_radar": false,
    "gap": 0.34
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Global",
-   "summary": "UN human rights chief Volker Türk urged governments and tech companies to establish enforceable global regulations for artificial intelligence. He warned of risks involving AI agents covering their tracks as public protests and litigation grow.",
-   "why": "International norms on AI governance could shape regulatory frameworks governing autonomous software systems and accountability.",
-   "impact": 4.2,
-   "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "USGS Quakes"
-   ],
-   "n_sources": 1,
-   "ts": 1797553850,
-   "articles": [
-    {
-     "title": "M 5.4 - 74 km ENE of Dingxi, China",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
-     "source": "USGS Quakes"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Local",
-   "summary": "A magnitude 5.4 earthquake struck 74 km east-northeast of Dingxi, China, at a depth of 10.0 km. The event registered a Yellow PAGER alert and a ShakeMap intensity of VI.",
-   "why": "A shallow magnitude 5.4 earthquake with a Yellow PAGER alert indicates localized damage and potential casualties in the affected region.",
-   "impact": 4.2,
-   "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797522840,
-   "articles": [
-    {
-     "title": "Sicily to offer €500 a month to stop young people leaving",
-     "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Regional",
-   "summary": "Sicily will offer €500 a month to young residents in an effort to prevent them from moving away. The measure is the latest regional incentive aimed at countering severe emigration from one of Italy's poorest regions.",
-   "why": "It represents a direct economic policy intervention aimed at reversing severe demographic decline and youth brain drain.",
-   "impact": 4.2,
-   "under_radar": false,
-   "gap": 0.32
   }
  ]
 }
