@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-17T21:37:31.803058Z",
+ "updated": "2026-12-18T02:54:28.060592Z",
  "events": [
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797488525,
+   "ts": 1797552000,
    "articles": [
     {
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Economy",
+   "category": "Security",
    "scale": "Global",
-   "summary": "India and the European Union have signed a landmark trade agreement to open markets and reshape bilateral ties. The pact comes amid global tariff disputes spurred by US policy.",
-   "why": "A comprehensive trade accord between two of the world's largest economic blocs fundamentally restructures international commerce and supply chains.",
-   "impact": 8.2,
+   "summary": "Iran attacked at least eight oil tankers in the Strait of Hormuz within a 24-hour span. The strikes represent a record single-day toll since the conflict involving the US and Israel began.",
+   "why": "It sharply disrupts maritime transit through a primary chokepoint for the global oil supply.",
+   "impact": 8.4,
    "under_radar": true,
-   "gap": 0.72
+   "gap": 0.74
   },
   {
    "pre": 7,
@@ -32,22 +32,22 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797536649,
+   "ts": 1797539211,
    "articles": [
     {
-     "title": "Iran attacks most tankers in single day since start of war",
-     "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+     "title": "India and the EU sign landmark free trade agreement",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Iran conducted attacks on eight tankers across the Gulf in a single day, marking the highest daily total since the conflict began. Six of the eight struck vessels were carrying crude oil.",
-   "why": "Targeting commercial crude tankers sharply escalates regional conflict and threatens global energy shipments.",
-   "impact": 7.8,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "India and the European Union signed a free trade agreement. The pact is slated to affect billions of dollars in commercial goods.",
+   "why": "It alters trade barriers and economic ties between two of the world's largest economies.",
+   "impact": 8.0,
    "under_radar": true,
-   "gap": 0.68
+   "gap": 0.7
   },
   {
    "pre": 7,
@@ -79,419 +79,65 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The Philippine Senate impeachment court convicted Vice President Sara Duterte of unexplained wealth, removing her from office. The ruling bars her from holding future political office, terminating her 2028 presidential bid.",
-   "why": "The removal and disqualification of a sitting vice president reshapes the national executive branch and future leadership succession.",
+   "summary": "The Philippine Senate impeachment court convicted Vice-President Sara Duterte of unexplained wealth. The conviction removes the 48-year-old from office and ends her 2028 presidential bid.",
+   "why": "It ousts a sitting vice-president and fundamentally reshapes the country's upcoming presidential succession.",
    "impact": 7.6,
    "under_radar": false,
    "gap": 0.46
   },
   {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797525514,
-   "articles": [
-    {
-     "title": "Five countries first to receive cash from UN loss and damage climate fund",
-     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Global",
-   "summary": "Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu were selected from 119 nations to become the first recipients of cash from the UN loss and damage climate fund.",
-   "why": "This marks the operational milestone of the historic UN fund designed to provide direct financial compensation to vulnerable nations facing climate devastation.",
-   "impact": 7.4,
-   "under_radar": true,
-   "gap": 0.64
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797516228,
-   "articles": [
-    {
-     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "Global",
-   "summary": "TikTok has been ordered to halt addictive features and hit with a 1.9 billion euro fine. The platform stated it strongly disagrees with the ruling and intends to appeal.",
-   "why": "The multi-billion euro penalty and mandate to dismantle engagement features establish a major regulatory precedent for social media design and child safety.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.62
-  },
-  {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797539211,
-   "articles": [
-    {
-     "title": "India and the EU sign landmark free trade agreement",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "India and the European Union have signed a landmark free trade agreement. The pact will eventually affect billions of dollars in trade goods between the two economies.",
-   "why": "It reshapes major global trade flows and economic ties between India and the European Union.",
-   "impact": 7.0,
-   "under_radar": true,
-   "gap": 0.6
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
     "The Guardian World"
    ],
-   "n_sources": 2,
-   "ts": 1797535302,
+   "n_sources": 1,
+   "ts": 1797554643,
    "articles": [
     {
-     "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-     "link": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-     "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+     "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+     "link": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "International",
-   "summary": "The International Criminal Court has revealed arrest warrants for two Venezuelan officials accused of crimes against humanity, including torture and sexual violence against political opponents. The alleged offenses were directed at opponents of former President Nicolas Maduro.",
-   "why": "This marks a major escalation in international legal accountability targeting senior Venezuelan state actors for human rights abuses.",
-   "impact": 7.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Four Nepalese peacekeepers were killed when their position in the Golan demilitarized zone was hit by Israeli military fire. The strike occurred along the border between Israel and Syria.",
-   "why": "The direct killing of foreign UN peacekeepers risks international diplomatic fallout and escalating regional tensions.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1797519240,
-   "articles": [
-    {
-     "title": "ECB raises interest rates again amid Iran war energy inflation",
-     "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
    "category": "Economy",
-   "scale": "Regional",
-   "summary": "The European Central Bank raised its benchmark interest rates for the eurozone for the third time in 2026. Officials cited an energy shock triggered by the outbreak of conflict between the United States and Iran.",
-   "why": "Higher borrowing costs across the eurozone affect millions of households and businesses navigating war-driven inflation.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1797453360,
-   "articles": [
-    {
-     "title": "Ukraine wants to boost mobilization despite war fatigue",
-     "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "The Ukrainian government is tightening criteria for military deferments that previously protected many employed workers. Tens of thousands of men are expected to be affected by the increased mobilization efforts.",
-   "why": "Broadening conscription directly impacts tens of thousands of citizens and alters the domestic labor force during wartime.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797536233,
-   "articles": [
-    {
-     "title": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
-     "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
    "scale": "Global",
-   "summary": "The UN Security Council has reached a deadlock, failing to agree on appointing the next UN leader due to deep political divisions among member states.",
-   "why": "A leadership impasse at the head of the United Nations directly paralyzes international diplomacy and crisis response mechanisms.",
-   "impact": 6.8,
+   "summary": "The US House approved legislation banning vehicle imports from China, Russia, Iran, and North Korea until at least 2042 over national security and employment concerns. The bill received final congressional approval and awaits the president's signature.",
+   "why": "A multi-decade prohibition on automotive imports from major nations dramatically disrupts global manufacturing, trade, and geopolitical relations.",
+   "impact": 7.6,
    "under_radar": true,
-   "gap": 0.58
+   "gap": 0.66
   },
   {
    "pre": 6,
    "tier": "wire",
    "sources": [
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "n_sources": 2,
-   "ts": 1797529564,
-   "articles": [
-    {
-     "title": "Nigeria hit by nationwide blackouts after power grid collapse",
-     "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-     "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "Nigeria suffered widespread blackouts following two power grid collapses within a 48-hour period. The incidents reflect ongoing structural difficulties within the nation's electricity sector.",
-   "why": "Nationwide power grid failures severely disrupt economic activity, essential services, and daily life across the country.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.46
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797534968,
-   "articles": [
-    {
-     "title": "US House votes to approve Chinese car ban, sends to Trump",
-     "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "The U.S. House of Representatives passed legislation banning Chinese cars and sent the measure to Donald Trump. The bill grants authority to extend the ban indefinitely on national security grounds.",
-   "why": "It could permanently exclude Chinese automakers from the U.S. market and deepen bilateral trade tensions.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797467457,
-   "articles": [
-    {
-     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-     "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Ukrainian police report that around 60 Ukrainian soldiers have been poisoned in a scheme where Russian handlers groomed vulnerable girls, including children, to deliver the poison.",
-   "why": "Highlights an alarming hybrid warfare tactic using coerced minors to conduct chemical or biological assassination attempts on military personnel.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797539955,
-   "articles": [
-    {
-     "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-     "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The UN Security Council extended the UNDOF mandate as UN envoys demanded an Israeli withdrawal from southern Syria following the deaths of peacekeepers.",
-   "why": "Direct military confrontations involving UN peacekeepers risk wider escalations across volatile Middle Eastern borders.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Ukraine: War and cold forced nearly 4 million to flee",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Nearly four million people in Ukraine were displaced from their homes over the past year. IOM head Amy Pope warned that millions more could be displaced as cold weather and power outages worsen.",
-   "why": "It highlights an escalating displacement crisis impacting millions of lives amidst severe winter infrastructure disruptions.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 9,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
     "DW",
     "The Guardian World"
    ],
-   "n_sources": 3,
-   "ts": 1797539211,
+   "n_sources": 2,
+   "ts": 1797538292,
    "articles": [
     {
-     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-     "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "US Congress overrides Trump's veto of Epstein files bill",
-     "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "UK PM Andy Burnham vows to abolish the House of Lords",
+     "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Trump’s Epstein veto was political masochism – and Republicans are no longer joining",
-     "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+     "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
+     "link": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The US Senate and House voted to override a presidential veto regarding the Epstein files bill. The vote represents a rare congressional override check on executive power.",
-   "why": "It enforces legislation against presidential opposition in a significant assertion of congressional authority.",
-   "impact": 6.2,
-   "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "Over 30,000 people have fled gang and security force violence in Port-au-Prince since late November. Thousands remain trapped in neighboring Carrefour, where an anti-gang operation has killed nearly 300 individuals.",
-   "why": "It reflects severe state destabilization and mass displacement caused by deadly armed operations and gang warfare.",
-   "impact": 6.2,
+   "summary": "British Prime Minister Andy Burnham unveiled a 10-year plan proposing to replace the House of Lords with an elected Senate. The plan also aims to reverse four decades of deregulation and privatization.",
+   "why": "Replacing the House of Lords represents a constitutional overhaul of the UK's parliamentary system.",
+   "impact": 7.6,
    "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797422400,
-   "articles": [
-    {
-     "title": "Bhutan certified malaria-free by WHO",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "The World Health Organization officially certified Bhutan as malaria-free. The WHO commended the country for decades of dedicated efforts to eradicate the disease.",
-   "why": "It marks a milestone public health achievement permanently eliminating a deadly disease within a sovereign nation.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
+   "gap": 0.56
   },
   {
    "pre": 7,
@@ -500,7 +146,7 @@
     "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797540606,
+   "ts": 1797561740,
    "articles": [
     {
      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
@@ -511,131 +157,35 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "The U.S. House and Senate voted to override President Donald Trump's veto of the Epstein files bill by margins exceeding two-thirds, enacting the measure into law. Following enactment, Epstein survivors filed suit against the Department of Justice and Todd Blanche.",
-   "why": "A successful congressional veto override forces executive disclosure and initiates new legal challenges from survivors.",
-   "impact": 6.2,
+   "summary": "The US House and Senate overrode President Trump's veto by large margins, enacting the Epstein files bill into law without presidential approval. Following the enactment, Epstein survivors filed suit against the DOJ and Todd Blanche.",
+   "why": "A successful congressional veto override on major transparency legislation forces the release of federal files and triggers immediate legal battles.",
+   "impact": 7.4,
    "under_radar": true,
-   "gap": 0.52
+   "gap": 0.64
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797522952,
+   "ts": 1797536649,
    "articles": [
     {
-     "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-     "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Iran attacks most tankers in single day since start of war",
+     "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Israel's new government has advanced plans for 3,000 settler homes, drawing condemnation from Palestinians and Israeli peace groups. The new defence minister stated that the government remains committed to strengthening settlements.",
-   "why": "Expanding settlements alters the physical and demographic reality of contested territories, complicating peace prospects and exacerbating regional tensions.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797385467,
-   "articles": [
-    {
-     "title": "G20 exposes rifts between Trump and allies on Russia",
-     "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
+   "category": "Security",
    "scale": "Global",
-   "summary": "The G20 summit highlighted policy rifts and disagreements between the US under Trump and its close partner nations regarding Russia.",
-   "why": "Diplomatic fractures between major powers undermine coordinated international security policies and sanctions regimes.",
-   "impact": 6.2,
+   "summary": "Iran carried out attacks on eight tankers across the Gulf in a single day, the highest daily total of the war. Six of the targeted vessels were transporting crude oil.",
+   "why": "It directly imperils international crude shipments amid expanding hostilities.",
+   "impact": 7.2,
    "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1797438699,
-   "articles": [
-    {
-     "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-     "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The UK mission at the United Nations is urging the immediate publication of a delayed UN report on the Sudan civil war. The report by weapons experts claims the United Arab Emirates supplied arms to factions and mercenaries in violation of a UN embargo.",
-   "why": "Exposing alleged embargo violations by foreign powers could alter diplomatic pressure and accountability in Sudan's conflict.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797508800,
-   "articles": [
-    {
-     "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Nearly 4,500 UN peacekeepers have died in service since 1948, including four recently killed by Israeli fire in the Golan. The UN Security Council continues discussions on accountability for attacks targeting peacekeepers.",
-   "why": "It addresses ongoing challenges in legal accountability and international protection for multinational peacekeeping personnel.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797508800,
-   "articles": [
-    {
-     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The UN Security Council convened after an Israeli strike in the Golan killed four UN peacekeepers and injured 11 others. Members met to address the peacekeeping force monitoring the 1974 Israel-Syria buffer zone.",
-   "why": "It involves high-level diplomatic escalation following fatal military strikes on international peacekeepers in an active buffer zone.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
+   "gap": 0.62
   },
   {
    "pre": 7,
@@ -655,107 +205,185 @@
    "skip": false,
    "category": "Environment",
    "scale": "Global",
-   "summary": "Four Peruvian claimants facing the risk of losing their homes due to glacial melting have initiated climate damages claims against German energy firm RWE. The legal action seeks to build upon previous international climate litigation precedents.",
-   "why": "It tests whether multinational energy corporations can be held legally and financially liable for distant climate-related damage.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
+   "summary": "Four Peruvian claimants facing the loss of their homes due to a melting glacier have launched a climate damages lawsuit against German energy firm RWE. The suit seeks to build upon previous climate litigation precedent.",
+   "why": "It advances cross-border legal accountability holding corporate emitters responsible for local climate destruction.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797518540,
+   "ts": 1797519240,
    "articles": [
     {
-     "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-     "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Seven crew members, including two Indian seafarers, are missing following a fire on an oil tanker off the coast of Djibouti. While Djibouti stated the cause remains unknown, India reported the tanker was attacked.",
-   "why": "Potential maritime attacks off the Horn of Africa threaten critical shipping lanes and raise regional security concerns.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797487508,
-   "articles": [
-    {
-     "title": "Former fighter pilot extradited from Australia to face charges in US",
-     "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "International",
-   "summary": "An Australian citizen and former fighter pilot has been extradited to the United States. He faces charges of violating US arms-control laws by training Chinese fighter pilots.",
-   "why": "The extradition highlights intensified Western legal enforcement against military personnel transferring tactical expertise to China.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797538907,
-   "articles": [
-    {
-     "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
-     "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "ECB raises interest rates again amid Iran war energy inflation",
+     "link": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Economy",
-   "scale": "National",
-   "summary": "US Commerce Secretary Lutnick faced contentious questioning from lawmakers during an hours-long congressional hearing concerning an Nvidia scandal.",
-   "why": "Scrutiny of top trade and commerce officials can influence critical semiconductor regulation and tech sector oversight.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
+   "scale": "Regional",
+   "summary": "The European Central Bank increased benchmark interest rates for the eurozone for the third time in 2026. Officials attributed the decision to an energy shock linked to the US-Iran conflict.",
+   "why": "It raises borrowing costs across the eurozone in response to war-driven energy inflation.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797538831,
+   "ts": 1797453360,
    "articles": [
     {
-     "title": "Iranian FM visits western Africa to build trade and security relations",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Ukraine wants to boost mobilization despite war fatigue",
+     "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The Ukrainian government is tightening eligibility rules for military deferments that previously applied to many employed citizens. The changes are expected to affect tens of thousands of men.",
+   "why": "It broadens compulsory military service to reinforce troop levels during ongoing war.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797438699,
+   "articles": [
+    {
+     "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+     "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Iran's Foreign Minister visited western Africa to forge security and trade ties amid shifting regional alliances away from Western nations in the Sahel.",
-   "why": "Signals a broader realignment of Sahelian geopolitics toward alternative powers including Iran, reshaping security architecture in West Africa.",
-   "impact": 5.8,
-   "under_radar": false,
+   "summary": "UK diplomats at the United Nations are requesting the prompt release of a report by UN experts claiming the UAE armed factions and mercenaries in Sudan. The alleged transfers occurred in breach of a UN arms embargo.",
+   "why": "It targets foreign state intervention and illicit arms supplies fueling the civil war in Sudan.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797559236,
+   "articles": [
+    {
+     "title": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+     "link": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "State",
+   "summary": "California Governor Gavin Newsom announced he is moving forward with commuting the death sentences of 166 individuals. This decision proceeds even as the state supreme court pushes back against hundreds of other commutations.",
+   "why": "A mass executive clemency fundamentally alters the fate of 166 death row inmates and challenges state judicial authority.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "NPR World"
+   ],
+   "n_sources": 2,
+   "ts": 1797545362,
+   "articles": [
+    {
+     "title": "EU hits TikTok with record fine over addictive design",
+     "link": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Regional",
+   "summary": "The EU has levied a record €1.91 billion fine against TikTok regarding addictive design features. Regulators demanded that the company disable platform mechanics that foster compulsive use and disrupt children's sleep.",
+   "why": "A multi-billion euro regulatory penalty sets a massive precedent forcing major social media platforms to alter core engagement algorithms.",
+   "impact": 6.8,
+   "under_radar": true,
    "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797553968,
+   "articles": [
+    {
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "Reports indicate an explosion in hacking activity over the past two months targeting major brands and essential services. The surge is linked to an AI tool that is supercharging cyberattacks.",
+   "why": "The weaponization of AI in cyber warfare significantly lowers the barrier for large-scale disruptions across global critical infrastructure.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797525514,
+   "articles": [
+    {
+     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Global",
+   "summary": "Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu were selected to be the first recipients of cash from the UN loss and damage climate fund. The five nations were chosen from a pool of 119 applicant countries.",
+   "why": "This marks the inaugural operational disbursement of the historic UN climate fund assisting nations suffering unavoidable climate impacts.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
   },
   {
    "pre": 7,
@@ -764,22 +392,184 @@
     "UN News"
    ],
    "n_sources": 1,
-   "ts": 1797508800,
+   "ts": 1797422400,
    "articles": [
     {
-     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+     "title": "Four Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
      "source": "UN News"
     }
    ],
    "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Four Nepalese peacekeepers were killed when their position in the Golan demilitarized zone was hit by Israeli military fire. The strike occurred along the border area between Israel and Syria.",
+   "why": "Lethal strikes on neutral peacekeepers inside a demilitarized zone represent a serious violation of international peacekeeping protocols.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1797559330,
+   "articles": [
+    {
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+     "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
    "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Egypt and the Board of Peace signed an agreement to train a new civilian police force in Egypt. The planned force is intended to help govern Gaza under an arrangement to transfer rule from Hamas.",
+   "why": "Establishing an alternative security force in Gaza is a key structural step for post-conflict governance and regional stability.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.42
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797539211,
+   "articles": [
+    {
+     "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+     "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "US Congress overrides Trump's veto of Epstein files bill",
+     "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "The UN and partners launched a $1.9 billion humanitarian appeal amid a sharp rise in violence against civilians in South Sudan. The UN's top peacekeeping official urged South Sudanese leaders to grant safe, unimpeded aid access.",
-   "why": "It seeks critical funding and security guarantees to alleviate severe humanitarian distress for millions in South Sudan.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "summary": "The US Senate and House of Representatives voted to override Donald Trump's veto of the Epstein files bill. The override marks a rare congressional check on executive power.",
+   "why": "A successful veto override by Congress forces the disclosure of files and demonstrates a rare assertion of legislative authority over the executive.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797422400,
+   "articles": [
+    {
+     "title": "Bhutan certified malaria-free by WHO",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169011",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "The World Health Organization officially certified Bhutan as malaria-free following decades of public health efforts. The WHO commended the country's sustained commitment to eliminating the disease.",
+   "why": "Official elimination of malaria marks a permanent public health milestone and frees national resources from battling the endemic pathogen.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797539224,
+   "articles": [
+    {
+     "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+     "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A report from Amnesty International states that the US most likely violated war laws by moving military personnel from bases to hotels across the Gulf region.",
+   "why": "It alleges potential violations of the laws of war by US forces in the Gulf.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1797556838,
+   "articles": [
+    {
+     "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+     "link": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+     "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Ousted Venezuelan leader Nicolás Maduro's defense urged a US judge to dismiss drug trafficking and torture charges against him and his wife based on sovereign immunity. The judge has not yet ruled on the immunity claims.",
+   "why": "The outcome will set critical legal precedents regarding foreign head-of-state immunity and US jurisdictional reach over foreign officials.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.42
+  },
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797422400,
+   "articles": [
+    {
+     "title": "Ukraine: War and cold forced nearly 4 million to flee",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Nearly four million people in Ukraine have been displaced from their homes over the past year. The IOM warned that cold weather and power outages could displace millions more without urgent intervention.",
+   "why": "Widespread displacement combined with severe winter power shortages threatens an acute humanitarian crisis across Ukraine.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 7,
@@ -799,11 +589,11 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "UN human rights chief Volker Türk warned that civilians in Yemen's Taiz City face a humanitarian catastrophe under siege. Approximately one million people remain trapped in the conflict zone.",
-   "why": "It signals an acute humanitarian emergency endangering the lives and access to supplies for a million trapped civilians.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "summary": "UN human rights chief Volker Türk warned that one million people trapped in the besieged city of Taiz, Yemen, are on the brink of catastrophe. He described the population as effectively trapped inside an active war zone.",
+   "why": "Prolonged siege conditions affecting one million civilians in Taiz threaten mass civilian suffering and acute humanitarian breakdown.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 7,
@@ -815,67 +605,91 @@
    "ts": 1797422400,
    "articles": [
     {
-     "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+     "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169018",
      "source": "UN News"
     }
    ],
    "skip": false,
-   "category": "Tech & Science",
-   "scale": "Global",
-   "summary": "UN human rights chief Volker Türk urged governments and tech companies to establish enforceable global rules as AI agents risk covering their tracks. He noted that citizens worldwide are increasingly resorting to protests, advocacy, and litigation over AI risks.",
-   "why": "It reflects international pressure to establish binding governance frameworks over emerging autonomous AI systems.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
+   "category": "Security",
+   "scale": "National",
+   "summary": "Over 30,000 people have fled gang and security force violence in Port-au-Prince since late November. An anti-gang operation in neighboring Carrefour has reportedly killed nearly 300 people while stranding thousands.",
+   "why": "Intensifying conflict in the capital exacerbates state collapse and triggers rapid internal displacement in Haiti.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797539224,
+   "ts": 1797551839,
    "articles": [
     {
-     "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-     "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "An Amnesty International report found that the United States most likely violated laws of war by relocating military personnel from bases to hotels across the Gulf. The findings detail the movement of U.S. troops into civilian lodging facilities.",
-   "why": "Allegations of war law violations by U.S. forces in civilian areas carry serious international legal and diplomatic ramifications.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
+   "scale": "National",
+   "summary": "A new Epstein files bill has become law after the US Congress voted to override Donald Trump's veto. Trump had vetoed the legislation on grounds that it risked victim privacy and exposed officials to legal attacks.",
+   "why": "It enacts disclosure requirements regarding the Epstein files over presidential opposition.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
-   "pre": 5,
-   "tier": "wire",
+   "pre": 7,
+   "tier": "primary",
    "sources": [
-    "Al Jazeera"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1797540258,
+   "ts": 1797508800,
    "articles": [
     {
-     "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
-     "link": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The UN launched a $1.9 billion humanitarian appeal as its peacekeeping chief urged South Sudan's leaders to grant safe, unimpeded aid access. The call comes amid a sharp rise in violence against civilians.",
+   "why": "Blocked humanitarian access amidst rising violence threatens the survival of millions dependent on international assistance in South Sudan.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797508800,
+   "articles": [
+    {
+     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+     "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "The departure of the US deputy ambassador to the UN, coupled with Mike Waltz moving to become White House press secretary, has created a leadership vacuum for the US delegation at the UN.",
-   "why": "Vacancies at high diplomatic levels undermine US influence and decision-making authority within global governance bodies.",
-   "impact": 5.4,
+   "scale": "Regional",
+   "summary": "The UN Security Council convened after an Israeli strike killed four UN peacekeepers and injured 11 in the Golan buffer zone. Discussions centered on the 1974 ceasefire monitoring force and regional escalation.",
+   "why": "Direct military strikes causing casualties to UN buffer force personnel risk destabilizing long-standing armistice lines between Israel and Syria.",
+   "impact": 5.6,
    "under_radar": false,
-   "gap": 0.44
+   "gap": 0.46
   },
   {
    "pre": 5,
@@ -884,19 +698,43 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797380635,
+   "ts": 1797545582,
    "articles": [
     {
-     "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-     "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "Five young men have filed sexual assault allegations against the former owners of a major $200m US migrant bail company.",
-   "why": "Exposes serious abuse allegations within the privatized and loosely regulated immigration detention bond industry.",
+   "summary": "Police were deployed to the headquarters of Spain's far-right Vox party in connection with an EU fraud investigation. The inquiry unfolds as Vox continues negotiations to form a potential coalition government as a junior partner.",
+   "why": "Police searches of a key political party amid coalition talks could derail government formation and alter national politics.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797508800,
+   "articles": [
+    {
+     "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Global",
+   "summary": "The UN Security Council addressed the ongoing difficulty of bringing perpetrators who target peacekeepers to justice, noting nearly 4,500 peacekeepers have died since 1948. The meeting follows the recent deaths of four peacekeepers from Israeli fire in the Golan.",
+   "why": "Accountability for strikes on UN personnel impacts the legal protection and operational viability of global peacekeeping missions.",
    "impact": 5.2,
    "under_radar": false,
    "gap": 0.42
@@ -905,49 +743,25 @@
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "The Guardian World"
    ],
    "n_sources": 1,
-   "ts": 1797493974,
+   "ts": 1797560488,
    "articles": [
     {
-     "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-     "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Security",
    "scale": "National",
-   "summary": "President Trump vetoed an Epstein-related bill 20 minutes before it was scheduled to become law. The veto notice was officially read to the House of Representatives.",
-   "why": "It marks executive action blocking the enactment of transparency legislation regarding high-profile investigative files.",
-   "impact": 4.8,
+   "summary": "A royal commission report by Virginia Bell found no reasonable basis that intelligence failings led to the Bondi beach terror attack. The report issued recommendations including that all police forces establish an armed rapid-response capacity.",
+   "why": "It shapes national security oversight and recommends widespread operational changes for Australian police forces.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797530984,
-   "articles": [
-    {
-     "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Donald Trump vetoed a bill intended to compel his administration to release additional Jeffrey Epstein files. The legislation would have mandated greater transparency surrounding the records.",
-   "why": "It blocks congressional efforts to mandate the executive branch's public disclosure of sensitive investigative files.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.38
+   "gap": 0.42
   },
   {
    "pre": 5,
@@ -956,22 +770,46 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797515549,
+   "ts": 1797540667,
    "articles": [
     {
-     "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-     "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+     "title": "At least 13 killed by mudslide in Peruvian Andes",
+     "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Security",
+   "category": "Environment",
    "scale": "Local",
-   "summary": "A new report on a fatal Florida jet crash indicates pilots were warned of bad weather prior to the accident. Data revealed the Learjet was descending at over 50,000 feet per minute in its final seconds.",
-   "why": "Investigation findings provide critical technical data into the causes of fatal aviation accidents.",
-   "impact": 4.8,
+   "summary": "A massive mudslide exacerbated by El Niño rains buried houses under a three-storey torrent of mud and rocks in the Peruvian Andes. At least 13 people were confirmed killed in the disaster.",
+   "why": "A deadly natural disaster resulting in tragic loss of life and destruction of local community infrastructure.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.38
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797549753,
+   "articles": [
+    {
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "The US Commerce Secretary defended export enforcement during a contentious congressional hearing regarding Nvidia microchips reaching China. He rejected senators' criticisms, which accused him of hurting the country, as relying on fake news.",
+   "why": "It highlights ongoing friction over the enforcement of tech export controls central to the US-China strategic rivalry.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
   },
   {
    "pre": 7,
@@ -991,83 +829,83 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "President Donald Trump vetoed the Epstein transparency bill shortly before it was slated to become law. Additionally, the Supreme Court agreed to hear the Department of Justice's appeal regarding whether the U.S. government should replace Trump as defendant in E. Jean Carroll's lawsuit.",
-   "why": "It impacts federal records transparency and tests legal precedents regarding presidential immunity in civil lawsuits.",
-   "impact": 4.6,
+   "summary": "President Trump vetoed the Epstein transparency bill, and the Supreme Court agreed to hear the Justice Department's appeal in the E. Jean Carroll lawsuit. Trump argues the US should substitute as defendant because his statements were made as president.",
+   "why": "It presents major legal questions regarding presidential immunity and transparency legislation.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.36
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797519305,
-   "articles": [
-    {
-     "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-     "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Ukrainian President Zelensky dismissed remarks made by Trump at the G20 summit claiming Ukraine does not want a peace deal as nonsense. Zelensky asserted that Trump's statements demonstrated he was taking Russia's side.",
-   "why": "Rhetoric between major political leaders signals potential diplomatic shifts in Western support and negotiation dynamics regarding the war in Ukraine.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.36
+   "gap": 0.38
   },
   {
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797456621,
+   "ts": 1797559312,
    "articles": [
     {
-     "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-     "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+     "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "Newly released CCTV footage presented in court shows the events preceding the killing of Liang Jie Cai last month. The footage captures the moments before the deadly subway attack in New York.",
-   "why": "It provides critical evidence in a fatal public transit attack trial in New York City.",
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "An Argentine court eased house arrest terms for former President Kirchner by removing her ankle monitor and visitor limitations. Her six-year corruption sentence remains in effect.",
+   "why": "It modifies the detention conditions of a prominent former head of state.",
    "impact": 4.4,
    "under_radar": false,
    "gap": 0.34
   },
   {
-   "pre": 5,
-   "tier": "wire",
+   "pre": 7,
+   "tier": "primary",
    "sources": [
-    "BBC World"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1797542429,
+   "ts": 1797422400,
    "articles": [
     {
-     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+     "source": "UN News"
     }
    ],
    "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "During a heated hearing, Lutnick rejected blame for Nvidia chip smuggling and accused senators of citing fake news. His responses prompted calls for his resignation from lawmakers.",
-   "why": "The dispute highlights congressional scrutiny over export controls on critical semiconductor technology and high-level government accountability.",
-   "impact": 4.4,
+   "category": "Law & Policy",
+   "scale": "Global",
+   "summary": "UN human rights chief Volker Türk urged governments and tech companies to establish enforceable global regulations for artificial intelligence. He warned of risks involving AI agents covering their tracks as public protests and litigation grow.",
+   "why": "International norms on AI governance could shape regulatory frameworks governing autonomous software systems and accountability.",
+   "impact": 4.2,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "USGS Quakes"
+   ],
+   "n_sources": 1,
+   "ts": 1797553850,
+   "articles": [
+    {
+     "title": "M 5.4 - 74 km ENE of Dingxi, China",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t",
+     "source": "USGS Quakes"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Local",
+   "summary": "A magnitude 5.4 earthquake struck 74 km east-northeast of Dingxi, China, at a depth of 10.0 km. The event registered a Yellow PAGER alert and a ShakeMap intensity of VI.",
+   "why": "A shallow magnitude 5.4 earthquake with a Yellow PAGER alert indicates localized damage and potential casualties in the affected region.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
   },
   {
    "pre": 5,
@@ -1086,12 +924,12 @@
    ],
    "skip": false,
    "category": "Economy",
-   "scale": "Local",
-   "summary": "Sicily will offer 500 euros a month to dissuade young residents from leaving the region. The financial incentive is part of ongoing efforts to reduce emigration from one of Italy's poorest areas.",
-   "why": "It represents a direct economic policy intervention aimed at counteracting severe regional demographic decline and brain drain.",
-   "impact": 4.0,
+   "scale": "Regional",
+   "summary": "Sicily will offer €500 a month to young residents in an effort to prevent them from moving away. The measure is the latest regional incentive aimed at countering severe emigration from one of Italy's poorest regions.",
+   "why": "It represents a direct economic policy intervention aimed at reversing severe demographic decline and youth brain drain.",
+   "impact": 4.2,
    "under_radar": false,
-   "gap": 0.3
+   "gap": 0.32
   }
  ]
 }
