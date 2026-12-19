@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:23:51.861265Z",
+ "updated": "2026-12-19T02:54:21.192260Z",
  "events": [
   {
    "pre": 7,
@@ -19,11 +19,35 @@
    "skip": false,
    "category": "Economy",
    "scale": "Global",
-   "summary": "The US House and Senate approved legislation barring Chinese automobiles from the US market for at least 15 years. The measure now awaits President Donald Trump's signature.",
-   "why": "A 15-year statutory ban profoundly affects international trade, the automotive supply chain, and US-China relations.",
-   "impact": 7.2,
+   "summary": "Both chambers of the US Congress approved a bill to prohibit Chinese automobiles from entering the US market for at least 15 years. The legislation awaits the signature of President Donald Trump.",
+   "why": "The measure could reshape global automotive supply chains and deeply alter international trade relations between the US and China.",
+   "impact": 7.4,
    "under_radar": true,
-   "gap": 0.62
+   "gap": 0.64
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797595200,
+   "articles": [
+    {
+     "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "UNICEF warned that funding shortages are forcing health centres to shut down in Afghanistan, leading to increased child mortality. This crisis persists even after a record one million children received treatment for acute malnutrition this year.",
+   "why": "Closing vital health clinics threatens tens of thousands of malnourished children with preventable death amid severe humanitarian funding shortfalls.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
   },
   {
    "pre": 7,
@@ -43,41 +67,47 @@
    "skip": false,
    "category": "Economy",
    "scale": "Regional",
-   "summary": "The European Central Bank raised its benchmark interest rates for the third time in 2026. The rate hike was attributed to an energy shock linked to the conflict between Iran and the United States.",
-   "why": "Central bank interest rate hikes across the eurozone directly influence borrowing costs, inflation, and broader economic stability.",
-   "impact": 7.2,
+   "summary": "The European Central Bank raised its benchmark interest rates for the eurozone for the third time in 2026. The bank cited an energy shock linked to the outbreak of conflict between Iran and the United States.",
+   "why": "Central bank interest rate hikes increase borrowing costs across Europe to counter inflation triggered by international armed conflict.",
+   "impact": 7.0,
    "under_radar": true,
-   "gap": 0.62
+   "gap": 0.6
   },
   {
-   "pre": 6,
+   "pre": 9,
    "tier": "wire",
    "sources": [
+    "BBC World",
     "DW",
     "The Guardian World"
    ],
-   "n_sources": 2,
-   "ts": 1797600143,
+   "n_sources": 3,
+   "ts": 1797609118,
    "articles": [
     {
-     "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
-     "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "German states back commission to assess possible ban on far-right AfD",
+     "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "German states approve commission to explore banning far-right AfD",
+     "link": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-     "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "title": "German states appoint working group to examine possible AfD ban",
+     "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
      "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Ukraine carried out an attack against the Kerch Bridge connecting Russia to annexed Crimea. The structure serves as a critical supply route between mainland Russia and the Crimean peninsula.",
-   "why": "Striking the Kerch Bridge disrupts critical military logistics and escalates armed conflict across the region.",
-   "impact": 7.0,
-   "under_radar": true,
-   "gap": 0.5
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Twelve of Germany's 16 states have endorsed an effort to investigate whether banning the far-right AfD is constitutionally permissible. The move appoints a working group to assess legal options for a ban.",
+   "why": "Initiating constitutional procedures to ban a major political party could fundamentally alter Germany's democratic landscape and set significant legal precedents.",
+   "impact": 6.8,
+   "under_radar": false,
+   "gap": 0.38
   },
   {
    "pre": 5,
@@ -86,22 +116,22 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797628704,
+   "ts": 1797611148,
    "articles": [
     {
-     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-     "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+     "title": "We have never seen this many cyber-attacks. This is why they're happening",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Seven Chilean firefighters and forestry workers were sentenced to between 20 and 38 years in prison for igniting fires in 2024. The blazes resulted in the deaths of 138 people.",
-   "why": "These significant criminal convictions address severe insider arson that resulted in massive loss of life and property.",
-   "impact": 7.0,
+   "category": "Security",
+   "scale": "Global",
+   "summary": "A significant surge in cyber-attacks over the past two months has disrupted major commercial brands and public services. Reports indicate current hacking volumes have reached unprecedented levels.",
+   "why": "Widespread digital infrastructure attacks pose severe systemic risks to public services, business operations, and global data integrity.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.6
+   "gap": 0.58
   },
   {
    "pre": 5,
@@ -110,22 +140,130 @@
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797626865,
+   "ts": 1797648269,
    "articles": [
     {
-     "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+     "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+     "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Japan approved revisions to its national security strategy documents on Friday. The updates include a sharp increase in defence spending.",
-   "why": "A major expansion of Japan's defense posture and spending fundamentally alters the security dynamic and balance of power in East Asia.",
-   "impact": 7.0,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Former Philippine Vice President Sara Duterte has accepted her removal from office while urging supporters to refrain from street protests. Although she labeled her impeachment trial as rigged, she deferred any subsequent political actions until next year.",
+   "why": "The formal departure of the Vice President alters executive governance and mitigates immediate unrest in a major Asian democracy.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.6
+   "gap": 0.58
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1797640997,
+   "articles": [
+    {
+     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+     "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+     "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Seven defendants, including firefighters and forestry workers, received prison terms between 20 and 38 years in Chile. They were sentenced for intentionally starting fires that resulted in 138 deaths in 2024.",
+   "why": "The substantial sentences establish legal accountability for one of Chile's deadliest arson and environmental disasters.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.46
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1797626340,
+   "articles": [
+    {
+     "title": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+     "link": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+     "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The Supreme Court of Canada ruled that random traffic stops in Quebec constitute racial profiling and cause significant harms to Black people. The legal challenge was initiated by Joseph-Christopher Luamba, who had been stopped nearly a dozen times in 18 months.",
+   "why": "The top court's decision establishes binding limits on arbitrary police authority and protects civil rights against systemic racial profiling.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797508800,
+   "articles": [
+    {
+     "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "UN human rights chief Volker Türk warned that Yemen's Taiz City is facing a humanitarian catastrophe under siege. Approximately one million people remain trapped within an active war zone.",
+   "why": "The ongoing siege isolates a million civilians from basic supplies and medical care, creating severe risks of widespread starvation and collapse.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797620966,
+   "articles": [
+    {
+     "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+     "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Canada's Supreme Court struck down provisions of Quebec's highway safety legislation authorizing random traffic stops. The ruling concluded that the law enabled racial profiling following a case brought by a Black man stopped nearly a dozen times.",
+   "why": "Striking down statutory random stop powers invalidates a primary mechanism of discretionary policing and expands legal protections for minority motorists.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
   },
   {
    "pre": 6,
@@ -151,205 +289,86 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "The UN Security Council passed a resolution allowing the peacekeeping mission in Lebanon to carry out certain activities following the formal end of its mandate. The phased withdrawal will take place over the next year.",
-   "why": "Altering UN peacekeeping operations directly impacts regional stability and security arrangements in southern Lebanon.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.46
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797624533,
-   "articles": [
-    {
-     "title": "How tricky will it be to scrap the House of Lords?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "UK Prime Minister Andy Burnham made a surprise announcement regarding plans to scrap the House of Lords. The move has prompted a rare royal reaction to a political matter.",
-   "why": "Abolishing an entire chamber of parliament would represent the most radical overhaul of the UK's constitutional structure in centuries.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797616687,
-   "articles": [
-    {
-     "title": "US farm bill passes Senate, heads to Trump for signature",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "The US Senate passed the farm bill, resolving years of legislative gridlock. The bill now heads to President Trump for his signature.",
-   "why": "The legislation secures agricultural safety nets and shapes nationwide food, farm, and economic policies.",
+   "summary": "The United Nations Security Council passed a resolution allowing its peacekeeping force in Lebanon to conduct certain activities following the mandate's expiration. The resolution provides for a phased withdrawal over the coming year.",
+   "why": "Altering the mandate and initiating the withdrawal of UN peacekeepers significantly impacts regional border stability and security in Lebanon.",
    "impact": 6.4,
    "under_radar": true,
-   "gap": 0.54
+   "gap": 0.44
   },
   {
-   "pre": 5,
+   "pre": 6,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "DW",
+    "The Guardian World"
    ],
-   "n_sources": 1,
-   "ts": 1797611148,
+   "n_sources": 2,
+   "ts": 1797600143,
    "articles": [
     {
-     "title": "We have never seen this many cyber-attacks. This is why they're happening",
-     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "Global",
-   "summary": "A major surge in cyber-attacks over the past two months has disrupted major brands and essential services worldwide. The volume of attacks has reached unprecedented levels.",
-   "why": "Systemic escalation in cyber warfare poses significant threats to critical digital infrastructure and commerce globally.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797627211,
-   "articles": [
-    {
-     "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-     "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "The United States added 47 entities, including Megaspeed Indonesia, to its trade blacklist. The action restricts their access to advanced US technology for allegedly aiding users of concern.",
-   "why": "Export blacklists reshape international tech supply chains and intensify global trade restrictions on critical technologies.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797626858,
-   "articles": [
-    {
-     "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-     "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Regional",
-   "summary": "The UN Refugee Agency warned that Chad is on the front line of the world's largest displacement crisis. Tens of thousands of people continue to flee the conflict in Sudan, driving up humanitarian aid needs.",
-   "why": "Mass displacement across borders strains regional stability and requires significant international humanitarian intervention.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797624409,
-   "articles": [
-    {
-     "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+     "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     },
     {
-     "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-     "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Israeli Prime Minister Gadi Eisenkot stated that Israeli troops will stay in Gaza for a very long time. He vowed that forces will remain to dismantle Hamas.",
-   "why": "A long-term military presence in Gaza significantly shapes future governance, regional stability, and post-war reconstruction.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797597290,
-   "articles": [
-    {
-     "title": "Eight people die as floods hit Tanzania's main city",
-     "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "National",
-   "summary": "Flooding in Tanzania's main city has killed at least eight people. Weather agencies anticipate additional rainfall across the country in the coming days.",
-   "why": "Fatal flooding in a major urban center threatens infrastructure, livelihoods, and public safety amid forecasts of worsening weather.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797553077,
-   "articles": [
-    {
-     "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-     "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+     "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+     "source": "The Guardian World"
     }
    ],
    "skip": false,
    "category": "Security",
+   "scale": "Regional",
+   "summary": "Ukraine has reportedly launched an attack on the Kerch rail bridge linking annexed Crimea to Russia. The bridge serves as a critical supply route between the Russian mainland and the peninsula.",
+   "why": "Disrupting this primary logistics corridor severely impacts military resupply and operational capacity in the Russia-Ukraine war.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797508800,
+   "articles": [
+    {
+     "title": "South Sudan: UN peacekeeping chief presses for aid access as $1.9 billion appeal launches",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169023",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
    "scale": "National",
-   "summary": "Recent communal attacks in Nigeria have escalated an enduring conflict involving land rights, farming, grazing, and cattle rustling. The violence has resulted in multiple casualties and trauma among survivors.",
-   "why": "Persistent communal violence over land and resources destabilizes regional security and agricultural production.",
+   "summary": "The UN launched a $1.9 billion appeal for South Sudan for 2027 amid a sharp rise in violence against civilians. The UN peacekeeping chief called on the nation's leaders to grant safe, unimpeded access for humanitarian aid deliveries.",
+   "why": "Securing billions in aid and unimpeded physical access is critical to preventing large-scale famine and stabilizing an escalating civilian conflict.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797508800,
+   "articles": [
+    {
+     "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The UN Security Council convened to address the Israel-Syria ceasefire observation force after an Israeli strike killed four peacekeepers and injured 11 in the Golan. Members also scheduled discussions addressing Israel's regional actions.",
+   "why": "Lethal strikes on UN personnel along the Golan buffer zone threaten the fragile 1974 ceasefire framework and escalate broader regional tensions.",
    "impact": 6.0,
    "under_radar": true,
    "gap": 0.5
@@ -358,46 +377,22 @@
    "pre": 7,
    "tier": "wire",
    "sources": [
-    "DW"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797599100,
+   "ts": 1797638400,
    "articles": [
     {
-     "title": "Germany news: Coalition divided over approach to AfD ban",
-     "link": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Germany's governing coalition is divided over whether to pursue a ban against the far-right Alternative for Germany (AfD) party. The AfD has accused political rivals of attempting to sideline it.",
-   "why": "Banning a major political party carries profound constitutional and democratic ramifications for a nation.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1797618179,
-   "articles": [
-    {
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Russia reported that Ukraine struck a Russian bridge connecting to Crimea. Train services were temporarily suspended, though the full extent of the damage remains unclear.",
-   "why": "Strikes on critical logistics links between Russia and Crimea disrupt military supply chains and escalate regional warfare.",
+   "summary": "Iran has accused the United States of continuing to arm domestic dissidents. Iranian authorities reported seizing nearly 500 smuggled weapons over the span of a month.",
+   "why": "Escalating cross-border accusations of weapon smuggling heighten military and geopolitical tensions in the region.",
    "impact": 5.8,
    "under_radar": false,
    "gap": 0.48
@@ -420,11 +415,11 @@
    "skip": false,
    "category": "Environment",
    "scale": "Regional",
-   "summary": "A major storm system brought tornadoes, strong winds, and heavy rainfall across the eastern United States, hitting Florida severely. Concurrently, blizzards struck Gansu province in China following an earthquake, worsening conditions for displaced populations.",
-   "why": "Severe weather events cause physical destruction and compound humanitarian emergencies for vulnerable populations across multiple regions.",
-   "impact": 5.6,
+   "summary": "A major storm system brought tornadoes, strong winds, and heavy rainfall across the eastern United States, hitting Florida severely. In China's Gansu province, blizzards created further disruptions for people displaced by an earthquake.",
+   "why": "Severe weather disruptions threaten life, infrastructure, and emergency relief operations across multiple continents.",
+   "impact": 5.8,
    "under_radar": false,
-   "gap": 0.46
+   "gap": 0.48
   },
   {
    "pre": 5,
@@ -444,59 +439,83 @@
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "At least 15 migrants, including eight women and seven children, died after their dinghy struck rocks off an Italian island. Thirty-two survivors were rescued while several others remain missing.",
-   "why": "The fatal shipwreck highlights the ongoing, acute human cost of Mediterranean migration crossings.",
+   "summary": "At least 15 migrants, including eight women and seven children, died after their dinghy crashed into rocks off an Italian island. Rescuers brought 32 survivors to safety while several individuals remain missing.",
+   "why": "Highlights the persistent and fatal humanitarian risks inherent to irregular Mediterranean migration corridors.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797605034,
+   "articles": [
+    {
+     "title": "US man who faced nine execution dates told by judge he can walk free from court",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "State",
+   "summary": "Richard Glossip, who was convicted of murder in 1997 and faced nine execution dates, has been told by a judge that he can walk free from court. His legal effort to prove his innocence had previously garnered celebrity support.",
+   "why": "It represents a rare exoneration and release of a long-standing death row inmate following decades of legal challenges.",
    "impact": 5.6,
    "under_radar": false,
    "gap": 0.46
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "DW"
    ],
    "n_sources": 1,
-   "ts": 1797623262,
+   "ts": 1797599100,
    "articles": [
     {
-     "title": "Serbia raises death toll from arms factory explosions to 16 people",
-     "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Germany news: Coalition divided over approach to AfD ban",
+     "link": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Germany's governing coalition is divided over whether to pursue a ban against the far-right Alternative for Germany (AfD) party. The AfD has accused political opponents of seeking to sideline the party.",
+   "why": "A formal ban of a major political party would constitute a significant democratic and legal shift in Germany.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797508800,
+   "articles": [
+    {
+     "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+     "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "National",
-   "summary": "Explosions at a Serbian arms factory have resulted in a confirmed death toll of 16 people. European experts are assessing the site while searches continue to determine if evacuated residents can return home.",
-   "why": "A fatal industrial disaster at a defense facility causes significant loss of life and disrupts local infrastructure and arms supply.",
-   "impact": 5.6,
+   "scale": "Regional",
+   "summary": "The UN Security Council addressed difficulties in holding perpetrators accountable for attacks on peacekeepers, following the death of four personnel from Israeli fire in the Golan. Since 1948, nearly 4,500 UN peacekeepers have lost their lives in service.",
+   "why": "Targeting UN peacekeepers directly tests international legal protections and the enforcement capability of the Security Council.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797619852,
-   "articles": [
-    {
-     "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-     "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Mauritius agreed on a roadmap with the UK regarding the Chagos islands. Earlier plans for the UK to return the islands and lease back a military base had stalled due to US opposition.",
-   "why": "Sovereignty over the Chagos archipelago directly impacts international maritime law and strategic military basing in the Indian Ocean.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
+   "gap": 0.44
   },
   {
    "pre": 7,
@@ -516,59 +535,59 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "President Trump vetoed an Epstein transparency bill shortly before it was set to become law. Additionally, the Supreme Court is set to hear the Department of Justice's appeal regarding whether the US should replace Trump as defendant in E. Jean Carroll's lawsuit.",
-   "why": "The actions involve significant presidential disclosure decisions and Supreme Court tests of official executive immunity.",
-   "impact": 5.2,
+   "summary": "President Trump vetoed a transparency bill related to Jeffrey Epstein shortly before it became law. Separately, the Supreme Court agreed to hear the Department of Justice's appeal regarding E. Jean Carroll's lawsuit against Trump.",
+   "why": "It involves major presidential powers, including legislative veto authority and executive immunity claims before the Supreme Court.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.42
+   "gap": 0.44
   },
   {
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1797619603,
+   "ts": 1797630315,
    "articles": [
     {
-     "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Russia reported that Ukraine struck the Kerch Bridge connecting Crimea to Russia, causing train services to be temporarily suspended. The full extent of the structural damage remains unclear.",
+   "why": "Temporary suspension of rail connectivity constrains critical Russian transit and supply lines to occupied territories.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797634919,
+   "articles": [
+    {
+     "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+     "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "Protesters rallied outside the Israeli Embassy in Kathmandu following an Israeli artillery strike that killed four Nepalese troops.",
-   "why": "The deaths of foreign peacekeepers or service members in regional conflicts risk sparking international diplomatic fallout and domestic unrest.",
-   "impact": 5.2,
+   "summary": "Hong Kong activist Joshua Wong received an additional 10-year prison sentence. Letters to friends have served as his primary means to stay connected with the city during his incarceration.",
+   "why": "Demonstrates the continued judicial suppression and long-term imprisonment of prominent pro-democracy figures in Hong Kong.",
+   "impact": 5.4,
    "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797615525,
-   "articles": [
-    {
-     "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Local",
-   "summary": "A 33-day-old Palestinian infant died from extreme cold in Gaza.",
-   "why": "The incident highlights the acute humanitarian crisis and severe lack of shelter affecting vulnerable civilians in Gaza.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
+   "gap": 0.44
   },
   {
    "pre": 7,
@@ -588,128 +607,175 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "President Trump vetoed a bill concerning Jeffrey Epstein 20 minutes before it was scheduled to become law. The veto was announced to the House via a letter from the president.",
-   "why": "A presidential veto blocks transparency legislation and sets up potential legislative or political conflict over executive disclosure.",
-   "impact": 4.8,
+   "summary": "President Donald Trump issued a last-minute veto of an Epstein-related bill, announced via a letter read to the House. The veto occurred 20 minutes before the measure was scheduled to become law.",
+   "why": "The executive action halts congressional legislation aimed at releasing records related to Jeffrey Epstein.",
+   "impact": 5.2,
    "under_radar": false,
-   "gap": 0.38
+   "gap": 0.42
   },
   {
-   "pre": 5,
+   "pre": 7,
    "tier": "wire",
    "sources": [
     "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797619527,
+   "ts": 1797632080,
    "articles": [
     {
-     "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-     "link": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss",
+     "title": "US government to extend Trump tariff refunds to small importers",
+     "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "US special envoy to Iraq and Syria Tom Barrack discussed Iraq's disarmament plan, stating the US aims to assist and usher rather than control the Iraqi government.",
-   "why": "US-Iraqi security coordination affects long-term stability and regional armed group management in the Middle East.",
+   "category": "Economy",
+   "scale": "National",
+   "summary": "The United States government will extend tariff refunds to small importers. These businesses were previously excluded from the government's electronic tariff refund system.",
+   "why": "It broadens administrative financial relief directly to smaller businesses impacted by import tariffs.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797640139,
+   "articles": [
+    {
+     "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+     "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "Cancer patients in Kenya continue to face extreme financial burdens despite a new deal intended to provide cheaper pharmaceuticals. Experts indicate that the existing price reductions are insufficient to meet overall patient needs.",
+   "why": "Addresses critical healthcare affordability and life-saving treatment access across an entire national population.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 4,
+   "ts": 1797639737,
+   "articles": [
+    {
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+     "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+     "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Luigi Mangione was sentenced to over 35 years in prison for the targeted killing of UnitedHealthcare CEO Brian Thompson. The sentencing followed emotional testimony from Thompson's family and an apology from Mangione.",
+   "why": "It concludes a high-profile criminal case involving targeted violence against corporate healthcare leadership.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.06
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797639159,
+   "articles": [
+    {
+     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "A US soldier was convicted of wire fraud over a $400,000 bet concerning the ouster of Venezuelan leader Nicolás Maduro. He was acquitted on four other counts, including unlawfully using confidential information.",
+   "why": "Sets a rare legal precedent addressing the misuse and financial exploitation of military-related foreign policy intelligence.",
    "impact": 4.6,
    "under_radar": false,
    "gap": 0.36
   },
   {
    "pre": 7,
-   "tier": "wire",
+   "tier": "primary",
    "sources": [
-    "The Guardian World"
+    "USGS Quakes"
    ],
    "n_sources": 1,
-   "ts": 1797627572,
+   "ts": 1797646772,
    "articles": [
     {
-     "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
-     "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-     "source": "The Guardian World"
+     "title": "M 7.1 - East of Hokkaido, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+     "source": "USGS Quakes"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Representative Thomas Massie condemned President Trump's veto of the Epstein transparency bill, while survivors initiated applications to force the release of additional files. Separately, the House ethics committee reported examining relevant bank records.",
-   "why": "The dispute highlights political fallout from the veto and initiates independent legal pathways to disclose protected files.",
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "A magnitude 7.1 earthquake struck east of Hokkaido, Japan, at a depth of 79.74 kilometers on December 18, 2026. The event triggered a Yellow PAGER alert with maximum reported shaking intensities of VII.",
+   "why": "A major seismic event in northern Japan carries potential risks of regional infrastructure damage and aftershock hazards.",
    "impact": 4.2,
    "under_radar": false,
    "gap": 0.32
   },
   {
-   "pre": 5,
-   "tier": "wire",
+   "pre": 7,
+   "tier": "primary",
    "sources": [
-    "Al Jazeera"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1797611711,
+   "ts": 1797595200,
    "articles": [
     {
-     "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+     "source": "UN News"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "Local",
-   "summary": "Palestinian families in the occupied West Bank buried two teenagers after Israel returned their bodies. The remains had been withheld by Israeli authorities for months.",
-   "why": "The practice and resolution of withholding remains touches on sensitive legal and human rights issues in the occupied territories.",
-   "impact": 4.2,
-   "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797611670,
-   "articles": [
-    {
-     "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-     "link": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "UK counterterrorism police advised mosques to maintain vigilance following a series of bomb threat emails. Authorities stated the messages were designed to cause significant fear and alarm.",
-   "why": "Targeted threats against religious institutions require national police intervention and threaten community safety.",
-   "impact": 4.0,
-   "under_radar": false,
-   "gap": 0.3
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1797610659,
-   "articles": [
-    {
-     "title": "Russian strike sets wooden Ukrainian church ablaze",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "A Russian strike struck Zaporizhzhia, Ukraine, setting a wooden Cossack-style church on fire.",
-   "why": "The attack represents ongoing physical destruction of cultural and religious heritage in the war zone.",
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The UN migration chief warned of intensifying anti-migrant sentiment across the world. Migrants fleeing conflict or seeking work are confronting increasingly hostile environments and restrictive government policies.",
+   "why": "Growing global restrictions on migration affect international labor mobility and humanitarian protections for displaced populations.",
    "impact": 4.0,
    "under_radar": false,
    "gap": 0.3
