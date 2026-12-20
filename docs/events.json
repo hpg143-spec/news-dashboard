@@ -1,4 +1,730 @@
 {
- "updated": "2026-12-19T23:37:52.034265Z",
- "events": []
+ "updated": "2026-12-20T02:36:38.840393Z",
+ "events": [
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797595200,
+   "articles": [
+    {
+     "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169027",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "UNICEF warned that funding shortfalls are forcing health clinics in Afghanistan to close, which will lead to increased child fatalities. The warning comes despite a record one million children receiving treatment for acute malnutrition in the country this year.",
+   "why": "Funding reductions directly imperil essential healthcare and malnutrition treatment for hundreds of thousands of Afghan children.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797698940,
+   "articles": [
+    {
+     "title": "Sudan war still world's largest humanitarian crisis",
+     "link": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "The ongoing war in Sudan remains the world's largest humanitarian crisis with no peace agreement in sight. The humanitarian situation continues to deteriorate as external actors prolong the conflict by supporting opposing sides.",
+   "why": "Foreign intervention and unabated fighting perpetuate extreme human suffering and destabilize the broader East African region.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797595200,
+   "articles": [
+    {
+     "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169034",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "The UN Security Council voted to organize the final phase of its southern Lebanon peacekeeping mission, which has operated since 1978. Departing peacekeepers will continue clearing explosives and assisting the Lebanese Navy over the next year.",
+   "why": "The scheduled withdrawal of a decades-long UN peacekeeping force creates a potential security vacuum along the Lebanon-Israel border.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797724826,
+   "articles": [
+    {
+     "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Tehran warned the United States of greater risks if military conflict resumes. This warning coincided with demands from Syria and Nepal for accountability over an Israeli strike that killed four Nepali peacekeepers.",
+   "why": "Escalating rhetoric and attacks causing peacekeeper casualties heighten the probability of broader regional war involving foreign powers.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797700960,
+   "articles": [
+    {
+     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Romania has accused Russia of conducting drone attacks against three cargo ships in the waters of a NATO member state. The incidents occur amid mounting concern across Europe regarding Russian actions against nations supporting Ukraine.",
+   "why": "Direct Russian attacks on commercial shipping within NATO territorial waters carry significant escalation risks.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.48
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797723990,
+   "articles": [
+    {
+     "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+     "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+     "link": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Bangladeshi security forces opened fire to disperse supporters of ousted Prime Minister Sheikh Hasina who were blocking highways, leaving multiple people dead. Over 60 people were injured during the clashes in central Bangladesh.",
+   "why": "Lethal state violence against political demonstrators indicates severe ongoing civil unrest and political instability.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797614296,
+   "articles": [
+    {
+     "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+     "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Canada's Supreme Court ruled that laws granting police wide latitude to arbitrarily stop motorists violate individual rights. The court found that these arbitrary powers disproportionately resulted in racial profiling.",
+   "why": "It sets a nationwide binding legal precedent curbing arbitrary police traffic stops to prevent racial profiling.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797665243,
+   "articles": [
+    {
+     "title": "US says thousands of Somali refugees could be deported",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US State Department stated that thousands of Somali refugees could be subject to deportation. The department cited claims that Somali refugees present a 'persistent terrorist threat' to the United States.",
+   "why": "The move threatens the legal status, safety, and residence of thousands of refugees facing forced repatriation.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797707558,
+   "articles": [
+    {
+     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+     "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The US State Department announced plans to sell $7.8bn in weapons to four allies, including a planned arms shipment to Israel. The proposed transfer drew public outrage from a top Democratic lawmaker.",
+   "why": "Multibillion-dollar US weapons transfers directly affect military balances and conflict dynamics in the Middle East and elsewhere.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797710526,
+   "articles": [
+    {
+     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+     "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Houthis claimed strikes against Saudi power infrastructure and called for port evacuations, while accusing Saudi Arabia of deadly attacks in Sanaa.",
+   "why": "Escalating cross-border strikes threaten critical energy infrastructure and destabilize regional security in the Arabian Peninsula.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797595200,
+   "articles": [
+    {
+     "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Local",
+   "summary": "An 11-day-old baby died from extreme cold exposure in Gaza on December 10, according to the UN aid coordination office. This marks the second child death caused by winter conditions reported so far this season.",
+   "why": "It illustrates the lethal humanitarian consequences of severe weather on vulnerable displaced populations in Gaza.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Hindu National"
+   ],
+   "n_sources": 2,
+   "ts": 1797700598,
+   "articles": [
+    {
+     "title": "India news: Watchdog proposes social media curbs for children",
+     "link": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
+     "link": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+     "source": "The Hindu National"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "India's child rights watchdog proposed guidelines aimed at establishing social media curbs for children. If implemented, the rules could mandate platforms to redesign how minors access their services.",
+   "why": "The proposed regulatory overhaul could reshape online access and safety standards for hundreds of millions of youth in India.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797695999,
+   "articles": [
+    {
+     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Ukrainian authorities identified a suspect in a Kyiv car bombing that killed a senior general. Officials plan to charge the individual with terrorism offenses in absentia.",
+   "why": "The identification marks progress in investigating high-profile targeted assassinations of senior military officials within Ukraine.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797728082,
+   "articles": [
+    {
+     "title": "Jordan to execute three men for deadly church attack, state media say",
+     "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Jordanian state media reported that three men—two brothers and their brother-in-law—will be executed for a deadly church attack. The three individuals received death sentences in November.",
+   "why": "The planned executions reflect Jordan's strict application of capital punishment for acts of sectarian terrorism.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797595200,
+   "articles": [
+    {
+     "title": "Anti-migrant sentiment growing worldwide: IOM chief",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169025",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Global",
+   "summary": "The head of the International Organization for Migration warned that migrants worldwide are facing increasing hostility and more restrictive policies. This trend impacts individuals fleeing armed conflict as well as those relocating for employment.",
+   "why": "Tightening migration restrictions and rising hostility threaten the basic legal protections and safety of displaced populations worldwide.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "USGS Quakes"
+   ],
+   "n_sources": 1,
+   "ts": 1797732853,
+   "articles": [
+    {
+     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+     "source": "USGS Quakes"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "A magnitude 5.8 earthquake struck 34 km east-southeast of Erciş, Turkey, at a depth of 10.00 km on December 19, 2026. The event registered a ShakeMap intensity of VIII and received a Yellow PAGER alert.",
+   "why": "A shallow earthquake producing severe shaking near populated areas poses immediate risks of structural damage and casualties.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797721879,
+   "articles": [
+    {
+     "title": "UN set for caretaker leader: Here’s what we know",
+     "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The UN Security Council is scheduled to meet to formalize its choice for an interim leader.",
+   "why": "Leadership transitions at the United Nations impact global diplomatic operations and multilateral peacekeeping mandates.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797713536,
+   "articles": [
+    {
+     "title": "Israel imposes sweeping movement restrictions across West Bank",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Israel initiated a major military operation in the occupied West Bank, shutting down more than 50 checkpoints.",
+   "why": "The closure of dozens of checkpoints severely restricts the movement, livelihoods, and basic access of the civilian population in the West Bank.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797655667,
+   "articles": [
+    {
+     "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+     "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Fiji extended its state of disaster due to severe drought worsened by El Niño. Critical water supply levels have been reached at over 65% of the country's monitored sources.",
+   "why": "Severe water shortages across the majority of national supplies present critical risks to public health and the economy.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797724106,
+   "articles": [
+    {
+     "title": "Why has Nigeria’s national power grid crashed again?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "A national power grid crash has triggered widespread electricity cuts across Nigeria, Africa's most populous country and largest oil producer.",
+   "why": "National grid collapses severely disrupt economic activity, essential services, and daily life for over 200 million people.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "USGS Quakes"
+   ],
+   "n_sources": 1,
+   "ts": 1797694791,
+   "articles": [
+    {
+     "title": "M 7.1 - East of Hokkaido, Japan",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727",
+     "source": "USGS Quakes"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "A magnitude 7.1 earthquake occurred east of Hokkaido, Japan, at a depth of 79.74 km on December 18, 2026. The seismic event generated a ShakeMap intensity of VII and prompted a Yellow PAGER alert.",
+   "why": "A major earthquake off northern Japan creates regional hazards and tests local disaster preparedness systems.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797711899,
+   "articles": [
+    {
+     "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+     "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "National",
+   "summary": "Spanish rail operator Renfe suffered a cyberattack compromising customer personal data, prompting safety advisories for website users.",
+   "why": "Cyberattacks on critical national infrastructure expose sensitive consumer data and signal vulnerabilities in transport networks.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797592626,
+   "articles": [
+    {
+     "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+     "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "A major storm system brought tornadoes, strong winds, and heavy rainfall across the eastern United States, hitting Florida severely. In China's Gansu province, blizzards created additional challenges for displaced people following an earthquake.",
+   "why": "Severe weather events disrupted livelihoods, compounded post-earthquake recovery in China, and impacted multiple regions.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797708789,
+   "articles": [
+    {
+     "title": "Why Nigeria’s battleground state is split ahead of January elections",
+     "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "State",
+   "summary": "Voters in Nigeria's Kano State are politically divided ahead of upcoming elections, departing from historically unified voting trends.",
+   "why": "Shifts in the political alignment of major swing states can critically determine the outcome of national elections in Nigeria.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797715800,
+   "articles": [
+    {
+     "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Chile suspends Anglo American copper mine after pollution spill",
+     "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Local",
+   "summary": "Chile's environmental watchdog ordered Anglo American's copper mine east of the capital to suspend operations for 10 days. The suspension follows a pollution spill at the facility.",
+   "why": "The regulatory shutdown targets industrial pollution while temporarily halting copper production from a major mining operator.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.22
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797723872,
+   "articles": [
+    {
+     "title": "Iran claims the US is arming dissidents. Is it true?",
+     "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Iran reported seizing nearly 500 smuggled weapons over the past month, alleging foreign involvement.",
+   "why": "Allegations of foreign weapons smuggling into Iran heighten regional tensions and signal internal security crackdowns.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797717226,
+   "articles": [
+    {
+     "title": "Police fire tear gas as anti-government protests sweep France",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Local Civic",
+   "scale": "National",
+   "summary": "Police deployed tear gas and arrested hundreds of individuals as anti-government demonstrations spread across France.",
+   "why": "Widespread nationwide civil unrest and mass arrests signal significant domestic instability in a major European economy.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797714629,
+   "articles": [
+    {
+     "title": "Three survivors rescued after US boat strike in Pacific",
+     "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Three survivors were rescued following a US military strike on a vessel allegedly linked to drug trafficking in Pacific waters.",
+   "why": "Direct military strikes against maritime drug trafficking highlight aggressive enforcement methods with potential legal and jurisdictional implications.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797595200,
+   "articles": [
+    {
+     "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Secretary-General António Guterres presented his final UN80 progress report ahead of leaving office, urging Member States to sustain reforms to make the organization more effective. He warned that the United Nations must not let successive crises dictate its future.",
+   "why": "The outgoing UN chief's final reform appeal underscores institutional vulnerabilities in global governance mechanisms.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  }
+ ]
 }
