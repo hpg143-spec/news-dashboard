@@ -1,4 +1,293 @@
 {
- "updated": "2026-12-21T00:02:09.985572Z",
- "events": []
+ "updated": "2026-12-21T03:51:36.602297Z",
+ "events": [
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797793440,
+   "articles": [
+    {
+     "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+     "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Ukraine stated that recent strikes on the Crimean Bridge have completely severed transport connections between Russia and occupied Crimea.",
+   "why": "Severing the main transport artery disrupts vital Russian military logistics and resupply capabilities into the Crimean peninsula.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797801415,
+   "articles": [
+    {
+     "title": "What will the end of the UN mission in Lebanon mean?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "United Nations peacekeepers are scheduled to undergo a phased withdrawal from Lebanon, while the UN mission in Syria has been extended.",
+   "why": "The departure of UN peacekeepers shifts regional security dynamics and could destabilize volatile borders in the Middle East.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797802080,
+   "articles": [
+    {
+     "title": "Serbia to seek international help over arms factory blast",
+     "link": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "International",
+   "summary": "Serbia's national security council agreed to internationalize an investigation into a fatal explosion at an explosives facility. The move follows reports that US intelligence suspects Russian involvement in the blast.",
+   "why": "Suspicions of foreign state-sponsored sabotage against European arms infrastructure carry severe geopolitical and security repercussions.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797789317,
+   "articles": [
+    {
+     "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+     "link": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Senate approved a bipartisan compromise to renew FISA surveillance powers, sending the legislation to the president's desk. The measure passed following debates over privacy protections and national security.",
+   "why": "The reauthorization of key intelligence authorities determines the legal scope of federal surveillance and civil privacy rights.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797812460,
+   "articles": [
+    {
+     "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+     "link": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Gunmen killed several people and wounded seven others during a shooting in western Colombia. The incident comes amid a broader wave of violence confronting President Abelardo de la Espriella's administration.",
+   "why": "The lethal attack underscores surging criminal violence and presents a serious security challenge to Colombia's executive leadership.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797797948,
+   "articles": [
+    {
+     "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+     "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Iran's parliament has approved Hamid Bovard as the country's new oil minister. The appointment comes amid increasing US sanctions and energy sector pressures.",
+   "why": "Leadership of Iran's oil ministry directly impacts the nation's primary economic engine and global energy market maneuvering under sanctions.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797791864,
+   "articles": [
+    {
+     "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+     "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Over 60 Palestinians were arrested during Israeli raids in the occupied West Bank, coinciding with multiple settler attacks across the area. France has condemned the settler violence as acts of terror.",
+   "why": "Escalating arrests and settler attacks heighten local instability and draw growing international diplomatic friction.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797805738,
+   "articles": [
+    {
+     "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+     "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "State",
+   "summary": "The death toll from a coal mine explosion in West Bengal has risen to 50 as rescue operations enter their final phase. Authorities have warned families of missing workers to prepare for the worst.",
+   "why": "The industrial disaster represents a major loss of life and highlights severe workplace safety vulnerabilities in the region's mining sector.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797795177,
+   "articles": [
+    {
+     "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Gunfire in Beirut following a mass rally by Hezbollah supporters left one person dead and several others wounded.",
+   "why": "Lethal political violence in Beirut risks triggering broader sectarian clashes in an already fragile domestic environment.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797771120,
+   "articles": [
+    {
+     "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+     "link": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "International firms are hiring remote IT staff in Pakistan to reduce labor costs, taking advantage of minimal worker protections. Many remote personnel face sudden termination without notice or legal recourse.",
+   "why": "The practice highlights cross-border labor market exploitation and systemic deficiencies in domestic legal protections for gig and remote workers.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797779700,
+   "articles": [
+    {
+     "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+     "link": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Local Civic",
+   "scale": "National",
+   "summary": "Supporters of former Prime Minister Benjamin Netanyahu staged demonstrations in Tel Aviv calling for the ouster of Prime Minister Gadi Eisenkot. Eisenkot declared that he will not surrender to violent protests.",
+   "why": "Direct conflict between right-wing opposition factions and the prime minister threatens governance and internal stability.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797791129,
+   "articles": [
+    {
+     "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Local Civic",
+   "scale": "National",
+   "summary": "Protests against Israel's new government intensified as more than 7,000 demonstrators blocked the Ayalon highway in Tel Aviv.",
+   "why": "Widespread civil disruption reflects deep domestic political divisions and challenges the stability of the governing administration.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  }
+ ]
 }
