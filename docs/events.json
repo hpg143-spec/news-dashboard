@@ -1,4 +1,905 @@
 {
- "updated": "2026-12-22T13:03:40.032424Z",
- "events": []
+ "updated": "2026-12-22T20:40:44.435836Z",
+ "events": [
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797854400,
+   "articles": [
+    {
+     "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Fighting in Sudan is spreading into Blue Nile State, while drone strikes kill civilians and tensions with neighboring Ethiopia rise. Ceasefire efforts remain stalled amid persistent famine conditions across parts of the country as the UN Security Council convenes.",
+   "why": "The escalation and regional spillover toward Ethiopia threaten to destabilize the Horn of Africa and exacerbate an already catastrophic famine.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.66
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797969843,
+   "articles": [
+    {
+     "title": "What we know about Ukraine's new ballistic missile",
+     "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Ukraine claims first successful use of its own ballistic missile",
+     "link": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "President Zelensky reported that a domestically developed Ukrainian ballistic missile successfully struck a Russian target for the first time.",
+   "why": "Ukraine's development of indigenous ballistic missile capabilities reduces its dependence on Western-supplied weapons restrictions and alters the strategic balance in the conflict.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797854400,
+   "articles": [
+    {
+     "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169041",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "The UN peacekeeping chief warned of a real risk of a security vacuum in Lebanon as UNIFIL prepares to withdraw. The force's mandate is scheduled to expire at the end of the month.",
+   "why": "The departure of UN peacekeepers from southern Lebanon risks sparking immediate military escalation and cross-border conflict.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.64
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797959487,
+   "articles": [
+    {
+     "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+     "link": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Congressional Democrats have called US Defense Secretary Pete Hegseth to testify regarding the administration's military campaign against Iran. The conflict, initiated by the US and Israel in February, has resulted in thousands of deaths.",
+   "why": "Congressional oversight of an ongoing war that has caused thousands of casualties carries major international security and governance implications.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.64
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797952707,
+   "articles": [
+    {
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Russia and Ukraine escalated strikes on bridges ahead of an anticipated Christmas ceasefire. Concurrently, Ukraine stated it has successfully launched a new domestically produced ballistic missile.",
+   "why": "The deployment of domestic ballistic missiles and destruction of critical bridge infrastructure represent significant tactical evolutions in the conflict.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797944255,
+   "articles": [
+    {
+     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+     "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The death toll from a blast in Serbia has risen to 20 while authorities investigate potential sabotage. The Kremlin has dismissed allegations of Russian involvement as baseless.",
+   "why": "A mass-casualty incident involving potential state-backed sabotage could trigger serious diplomatic and security crises in the Balkans.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797940800,
+   "articles": [
+    {
+     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "UN official Ramiz Alakbarov warned that conditions are deteriorating and needs are sharply rising in Gaza and the West Bank. The UN launched a $4.6 billion humanitarian needs and response plan for 2027.",
+   "why": "The massive appeal highlights the severe collapse of living conditions and essential infrastructure affecting millions of Palestinians.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797940800,
+   "articles": [
+    {
+     "title": "As super El Niño peaks, impact will last through 2027",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Global",
+   "summary": "The World Meteorological Organization announced that the super El Niño phenomenon is peaking as 2026 ends before gradually weakening. Its impacts are expected to persist through 2027.",
+   "why": "A super El Niño fundamentally disrupts global weather patterns, threatening agriculture, water supplies, and disaster preparedness worldwide.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797854400,
+   "articles": [
+    {
+     "title": "Famine projected in three areas of South Sudan by March",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "UN agencies warned that famine is projected to take hold in three areas of South Sudan's Jonglei State by the end of March 2027. Agencies called for an immediate funding increase and unhindered humanitarian access to avert the crisis.",
+   "why": "Projected famine threatens catastrophic loss of life and permanent community displacement if immediate aid is not delivered.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797812382,
+   "articles": [
+    {
+     "title": "US Senate passes export-control bill amid Nvidia concerns",
+     "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "The US Senate passed export-control legislation designed to limit Chinese access to sensitive American semiconductors and technology. The measure has now moved to the House of Representatives amid growing pressure on lawmakers.",
+   "why": "Statutory export controls on advanced chips directly reshape global technology trade and heighten US-China economic rivalry.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1797946045,
+   "articles": [
+    {
+     "title": "Iran vows revenge over 'assassinations' in Iraq",
+     "link": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+     "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Iran's top security official threatened revenge following a drone strike in southern Iraq that killed Iranian personnel. The strike is reportedly attributed to the United States.",
+   "why": "Direct military strikes on Iranian figures and resulting retaliation threats risk broader escalation across the Middle East.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797943633,
+   "articles": [
+    {
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Iran blamed the US for a drone strike on a car in southern Iraq that killed three Iranians and an Iraqi. The US government has not officially responded to the accusation.",
+   "why": "Lethal strikes targeting foreign state operatives inside Iraq heighten the risk of direct confrontation between Iran and the US.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797924932,
+   "articles": [
+    {
+     "title": "Inside the fight to stop Ebola spreading in DR Congo",
+     "link": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "Infectious disease specialists are working to contain an active outbreak of the Ebola virus in the Democratic Republic of Congo.",
+   "why": "Ebola poses an acute, high-mortality epidemic threat requiring urgent containment to prevent broader regional spread.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797968100,
+   "articles": [
+    {
+     "title": "China and EU criticise US move to restrict AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "EU pushes back against new US export controls on AI chips",
+     "link": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "China and the EU have criticized new United States export restrictions on AI chips. Beijing's Commerce Ministry warned it will implement countermeasures if the US moves forward with the passed legislation.",
+   "why": "Stricter chip export controls and retaliatory countermeasures significantly disrupt global tech supply chains, semiconductor trade, and geopolitical relations.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797940602,
+   "articles": [
+    {
+     "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+     "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Federal Trade Commission has filed a lawsuit against Roblox and its CEO. The agency alleges the company prioritized revenue while making false claims regarding child safety protections.",
+   "why": "Federal regulatory action against a massive digital gaming platform could establish stringent safety compliance standards for millions of underage users.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797959511,
+   "articles": [
+    {
+     "title": "Houthis and Yemen government trade blame after strike kills 17",
+     "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A strike on a civilian camp killed 17 people in Yemen, prompting mutual accusations between Houthi rebels and the government. Houthis attributed the attack to Saudi aircraft, while the government blamed a Houthi ballistic missile.",
+   "why": "Fatal strikes on civilians exacerbate the humanitarian emergency and jeopardize regional ceasefires in the ongoing Yemeni conflict.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797925568,
+   "articles": [
+    {
+     "title": "India bans foreigners from joining anti-government protests",
+     "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "India has prohibited foreign nationals from participating in anti-government protests. The directive follows the recent expulsion of actor Imran Khan after he took part in a demonstration.",
+   "why": "The policy restricts political expression for foreign residents and deepens state control over civic dissent in India.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797874699,
+   "articles": [
+    {
+     "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+     "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The judge investigating the Beirut port explosion has issued new arrest warrants targeting former senior officials. Approximately 30 individuals, including an ex-prime minister, have been summoned in connection with the inquiry.",
+   "why": "The warrants signify renewed domestic efforts to enforce accountability against Lebanon's elite over one of the largest non-nuclear explosions in history.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797947880,
+   "articles": [
+    {
+     "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+     "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A 20-point Gaza ceasefire plan proposed by Donald Trump has stalled amid political deadlock. Implementation of the framework faces significant governance and security obstacles.",
+   "why": "The halting of ceasefire negotiations prolongs regional conflict and leaves humanitarian and governance arrangements in limbo.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797847231,
+   "articles": [
+    {
+     "title": "Escalating US threats against Cuba raise fears of surprise attack",
+     "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The US has deployed hundreds of troops for training alongside introducing new sanctions, sparking concerns regarding potential military action against Cuba. These escalations follow previous operations in the region.",
+   "why": "Heightened military posture and sanctions near Cuba create serious risks of direct conflict in the Caribbean.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797854400,
+   "articles": [
+    {
+     "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Attacks on the southeastern Ukrainian city of Zaporizhzhia have killed more than 10 people and injured over 70 over three days, according to the UN aid coordination office. The UN also noted ongoing concerns regarding drone strikes in Darfur and MERS deaths in China.",
+   "why": "Deadly attacks on major urban centers cause immediate civilian casualties and compound the degradation of critical regional infrastructure.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1797945590,
+   "articles": [
+    {
+     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+     "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "China has warned it will enact countermeasures if the United States implements congressional export controls on artificial intelligence. Analysts suggest tightened US controls could delay the release of new AI models by Chinese developers.",
+   "why": "Retaliatory measures and chip controls between the world's two largest economies directly disrupt the global tech supply chain and AI development.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1797969687,
+   "articles": [
+    {
+     "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+     "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Israel's new prime minister is traveling to Florida for an inaugural meeting with Donald Trump. The meeting is expected to focus heavily on Iran.",
+   "why": "The initial diplomatic engagement between the new Israeli leadership and the US administration sets strategic alignment on Middle East policy and Iran.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1797947201,
+   "articles": [
+    {
+     "title": "Yemen: ICRC calls for protection of medical facilities as hostilities put strain on hospitals",
+     "link": "https://reliefweb.int/report/yemen/yemen-icrc-calls-protection-medical-facilities-hostilities-put-strain-hospitals",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The International Committee of the Red Cross called for the protection of medical facilities, ambulances, and health-care workers in Yemen. This appeal follows weeks of hostilities that have strained hospitals in the country.",
+   "why": "Attacks on health infrastructure in conflict zones jeopardize critical emergency medical care for civilian populations.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797957318,
+   "articles": [
+    {
+     "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+     "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "A mystery drone attack resulted in the deaths of one Iraqi and three Iranians. The strike comes as Iraq attempts to assert its sovereignty amid regional friction involving Washington and Tehran.",
+   "why": "Lethal strikes targeting Iranian and Iraqi nationals within Iraq risk triggering broader military escalations across the region.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1797854400,
+   "articles": [
+    {
+     "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The UN Security Council adopted a resolution recommending Catherine Pollard as Caretaker Secretary-General to the General Assembly. The appointment comes as the formal selection process for António Guterres's successor continues.",
+   "why": "An interim leader at the helm of the United Nations impacts global diplomatic leadership and institutional continuity during transition periods.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797961090,
+   "articles": [
+    {
+     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+     "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Nigeria shut its border crossings following an influx of Arab migrants expelled from Niger. Authorities stated that Nigeria is in talks with Chad concerning the potential relocation of nearly 13,000 migrants.",
+   "why": "Border closures and cross-border migrant relocations impact regional stability and humanitarian logistics across West and Central Africa.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797927120,
+   "articles": [
+    {
+     "title": "Germany news: Merz rejects joint working group on AfD ban",
+     "link": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Chancellor Merz has ruled out federal participation in a working group considering a potential ban on the far-right AfD party. Separately, Berlin police arrested 27 people near a local squat.",
+   "why": "The German government's stance on exploring a constitutional party ban significantly influences the country's domestic political landscape.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797908157,
+   "articles": [
+    {
+     "title": "US passes bill to ban prediction market bets on death and war",
+     "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US has passed a bill prohibiting prediction market wagers on death and war. The measure comes as platforms experience mounting scrutiny over users profiting from controversial bets.",
+   "why": "This legislation places direct regulatory boundaries on rapidly growing financial prediction platforms regarding sensitive real-world outcomes.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1797944464,
+   "articles": [
+    {
+     "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "All members of Australia's federal parliament will receive registered mobile duress alarms following a sharp rise in abuse and death threats. The measures were introduced after independent MP Helen Haines lost both legs in an alleged attack.",
+   "why": "Physical attacks on lawmakers force sweeping changes to national parliamentary security protocols and political engagement.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1797967515,
+   "articles": [
+    {
+     "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+     "link": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Federal Communications Commission has appealed a court ruling concerning a Disney broadcast licence renewal dispute. The appeal represents a key development in ongoing legal conflicts involving press freedom in the United States.",
+   "why": "Regulatory challenges over broadcast licenses establish legal precedents that can directly affect national media operations and press protections.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797936900,
+   "articles": [
+    {
+     "title": "Germany: Two arrested over plot to attack weapons factory",
+     "link": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Two Latvian nationals were arrested in Germany on suspicion of planning an arson attack against an arms plant in the southern part of the country.",
+   "why": "Thwarted sabotage plots against defense infrastructure reflect escalating security risks to European defense production.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1797969109,
+   "articles": [
+    {
+     "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+     "link": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The US Red Cross has criticized a $25 million deal selling its historic headquarters near the White House to the Trump presidential library foundation. Critics claim the price is far below market value, while the administration maintains it complied with the law.",
+   "why": "The sale raises legal, ethical, and governance concerns regarding the transfer of prominent property to a former president's foundation at an alleged discount.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.28
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "USGS Quakes"
+   ],
+   "n_sources": 1,
+   "ts": 1797920007,
+   "articles": [
+    {
+     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+     "source": "USGS Quakes"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Local",
+   "summary": "A magnitude 5.8 earthquake struck 34 km east-southeast of Erciş, Turkey, at a depth of 10.00 km on 19 December 2026. The event registered a Yellow PAGER alert and an instrumental intensity of ShakeMap VIII.",
+   "why": "Shallow moderate-to-strong earthquakes with high shaking intensity can cause localized structural damage and casualties.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1797938358,
+   "articles": [
+    {
+     "title": "Rare, massive mosaic unearthed at Alexander the Great's school",
+     "link": "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+     "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "Archaeologists in Mieza, Greece, uncovered a large Classical-era mosaic at the Royal Gymnasium site. Researchers consider it one of the premier surviving examples of mosaic art from that period.",
+   "why": "The discovery provides valuable historical and cultural evidence regarding Classical Greek archaeology and the school where Aristotle taught.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.22
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797962719,
+   "articles": [
+    {
+     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+     "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Local",
+   "summary": "The mayor of Johannesburg cut municipal services to the Nigerian diplomatic mission due to an unpaid bill. This measure occurred as the city faced severe cash constraints, operating with under 14 days of cash reserves.",
+   "why": "Cutting services to a foreign diplomatic mission creates acute bilateral diplomatic friction while highlighting municipal insolvency.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  }
+ ]
 }
