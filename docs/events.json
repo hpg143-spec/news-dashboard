@@ -1,4 +1,578 @@
 {
- "updated": "2026-12-23T09:16:26.478063Z",
- "events": []
+ "updated": "2026-12-23T18:24:40.061154Z",
+ "events": [
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798046093,
+   "articles": [
+    {
+     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+     "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "China is reportedly weighing export restrictions, including an outright ban, on rare earth minerals in response to US curbs on AI chips. Beijing leverages its dominant control over critical mineral supply chains.",
+   "why": "A potential ban on rare earth exports could severely disrupt global electronics, defense, and green energy manufacturing sectors.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.66
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "NPR World",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1798006274,
+   "articles": [
+    {
+     "title": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+     "link": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+     "source": "NPR World"
+    },
+    {
+     "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+     "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "US President Donald Trump stated there is no immediate plan for military strikes against Iran following talks with Israeli Prime Minister Gadi Eisenkot. The leaders also addressed situations in Gaza and Syria.",
+   "why": "Shifts or pauses in US-Israel military posture regarding Iran directly affect regional stability and international security.",
+   "impact": 6.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1797974700,
+   "articles": [
+    {
+     "title": "SpaceX makes historic double catch of Starship rocket",
+     "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+     "link": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "SpaceX completed a dual recovery during Starship Flight 16, capturing the rocket's upper stage. This marks the first time both stages of an orbital rocket system have been successfully recovered.",
+   "why": "Achieving full orbital rocket reusability dramatically reduces the cost and technical barriers for space transit and exploration.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1797945590,
+   "articles": [
+    {
+     "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+     "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "China announced it may enact countermeasures if new US congressional export controls on AI technology take effect. Analysts note that stricter controls could slow the deployment of advanced Chinese AI models.",
+   "why": "Escalating trade and technology restrictions between the US and China threaten global technology supply chains and technological development.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798033475,
+   "articles": [
+    {
+     "title": "Massive Attacks Cut Heat, Power and Water Across Ukraine Before Christmas, Putting Children at Greater Risk",
+     "link": "https://reliefweb.int/report/ukraine/massive-attacks-cut-heat-power-and-water-across-ukraine-christmas-putting-children-greater-risk",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Large-scale missile and drone strikes across Ukraine disrupted heating, power, and water infrastructure shortly before Christmas. World Vision reported that the infrastructure damage places children at heightened risk during freezing temperatures.",
+   "why": "Winter infrastructure destruction directly endangers civilian survival by eliminating access to basic utilities at a nationwide scale.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798000953,
+   "articles": [
+    {
+     "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Multiple Australian government entities, including the corporate regulator ASIC, shut down online services following a cyber-attack. The incident also exposed blood donor medical records at a research institute.",
+   "why": "Disruptions to core regulatory services and the exposure of sensitive medical data represent critical critical infrastructure vulnerabilities.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797972060,
+   "articles": [
+    {
+     "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+     "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Implementation of Donald Trump's 20-point ceasefire proposal for Gaza has stalled due to governance and security hurdles. The diplomatic process remains deadlocked.",
+   "why": "The stalling of ceasefire negotiations prolongs severe humanitarian crises and ongoing regional instability.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1798028077,
+   "articles": [
+    {
+     "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+     "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "US and Israeli leadership indicated no imminent plans to launch strikes against Iran. Meanwhile, an incoming winter storm threatens to disrupt significant domestic holiday travel.",
+   "why": "The decision reduces immediate risks of direct escalation between the US, Israel, and Iran.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1798040760,
+   "articles": [
+    {
+     "title": "Myanmar military announces Christmas ceasefire",
+     "link": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Myanmar's military-backed leadership announced a Christmas ceasefire, noting it excludes actions of self-defense. Opposing armed factions have not yet declared their stance on the truce.",
+   "why": "A nationwide ceasefire announcement could alter dynamics in Myanmar's ongoing civil conflict, though compliance remains uncertain.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1798005720,
+   "articles": [
+    {
+     "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+     "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A proposed ceasefire between Russia and Ukraine would introduce three brief combat pauses across Christmas, New Year, and Orthodox Christmas. Experts examined the immediate strategic needs driving both parties toward the arrangement.",
+   "why": "Temporary pauses in fighting can provide humanitarian relief and potentially create pathways or precedents for broader diplomatic negotiations.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1797927120,
+   "articles": [
+    {
+     "title": "Germany news: Merz rejects joint working group on AfD ban",
+     "link": "https://www.dw.com/en/germany-news-merz-rejects-joint-working-group-on-afd-ban/live-80273512?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "German Chancellor Merz ruled out federal participation in a working group considering a ban on the far-right AfD party. Separately, Berlin police detained 27 individuals near a local squat.",
+   "why": "The federal government's refusal to pursue a party ban directly influences the legal status and political future of Germany's major opposition party.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798044876,
+   "articles": [
+    {
+     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+     "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Finland shot down an unidentified unmanned object that crossed its eastern border with Russia. Finnish officials indicated it was likely a missile or drone but did not confirm whether it was launched from Russia.",
+   "why": "Kinetic airspace violations on NATO's eastern frontier significantly heighten the danger of military escalation with Russia.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798043536,
+   "articles": [
+    {
+     "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
+     "link": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "A Greek court ordered the detention of Grigoris Dimitriadis, a former aide to the prime minister, after he refused to testify in a wiretapping trial citing national security. Dimitriadis had previously resigned over the surveillance scandal in 2022.",
+   "why": "The detention of a senior political figure marks a significant escalation in legal accountability regarding state surveillance powers.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797985468,
+   "articles": [
+    {
+     "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+     "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "A new law in Georgia criminalizes organizing surrogacy or recruiting surrogates, carrying penalties of up to six years in prison. The ban has left couples working quickly to retrieve and protect their stored embryos.",
+   "why": "The sudden criminalization disrupts cross-border reproductive healthcare and creates legal jeopardy for families with existing frozen embryos.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 3,
+   "ts": 1798044988,
+   "articles": [
+    {
+     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Lebanon: Hezbollah supporters block roads, light fires",
+     "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Hezbollah supporters blocked major roads and lit fires in Beirut, disrupting access to the international airport. The demonstrations were triggered by growing opposition to efforts to disarm Hezbollah.",
+   "why": "Disrupting strategic transport hubs like the airport elevates domestic political instability and threatens broader civil conflict.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.18
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798035771,
+   "articles": [
+    {
+     "title": "Haiti: Ayiti: patnè imanitè yo lanse yon plan ijans pou 60,1 milyon dola ameriken pou ede fanmi ki bloke ak fanmi ki deplase nan kafou",
+     "link": "https://reliefweb.int/report/haiti/ayiti-patne-imanite-yo-lanse-yon-plan-ijans-pou-601-milyon-dola-ameriken-pou-ede-fanmi-ki-bloke-ak-fanmi-ki-deplase-nan-kafou",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Humanitarian partners launched a 60.1 million dollar emergency plan to assist families trapped and displaced in Carrefour, Haiti. The update was published by UN OCHA.",
+   "why": "Escalating gang violence and displacement in Carrefour require rapid funding to prevent severe civilian deprivation.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798035487,
+   "articles": [
+    {
+     "title": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
+     "link": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "Haiti: Haïti : les partenaires humanitaires lancent un plan d’urgence de 60,1 millions de dollars pour aider les familles bloquées et déplacées à carrefour",
+     "link": "https://reliefweb.int/report/haiti/haiti-les-partenaires-humanitaires-lancent-un-plan-durgence-de-601-millions-de-dollars-pour-aider-les-familles-bloquees-et-deplacees-carrefour",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "Haiti: Haïti - Plan de réponse d'urgence - Carrefour (décembre 2026)",
+     "link": "https://reliefweb.int/report/haiti/haiti-plan-de-reponse-durgence-carrefour-decembre-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "UN OCHA and partners requested 60.1 million dollars for an emergency response plan in Carrefour, Haiti. The funds aim to support displaced and trapped families facing acute instability.",
+   "why": "Targeted emergency financing is vital to mitigate humanitarian fallout from worsening territorial gang conflicts.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "USGS Quakes"
+   ],
+   "n_sources": 1,
+   "ts": 1798049661,
+   "articles": [
+    {
+     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+     "source": "USGS Quakes"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Local",
+   "summary": "A magnitude 5.8 earthquake struck 34 kilometers east-southeast of Erciş, Turkey, at a depth of 10.0 kilometers. The event registered a yellow PAGER alert and intensity VIII shaking.",
+   "why": "Shallow moderate-to-strong earthquakes in populated regions can cause significant structural collapse and immediate casualties.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798038188,
+   "articles": [
+    {
+     "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Ukrainians took shelter in a Kyiv metro station during an air raid alert on Wednesday. The alert occurred ahead of a proposed Christmas ceasefire.",
+   "why": "It reflects ongoing civilian vulnerability and active conflict conditions preceding proposed pauses in fighting.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798038343,
+   "articles": [
+    {
+     "title": "DR Congo: Bulletin des incidents contre l'éducation au 31 octobre 2026",
+     "link": "https://reliefweb.int/report/democratic-republic-congo/bulletin-des-incidents-contre-leducation-au-31-octobre-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The Education Cluster, Save the Children, and UNICEF issued a bulletin tracking incidents affecting education in the Democratic Republic of the Congo. The report covers incident tracking up to late 2026.",
+   "why": "Systematic attacks on schools jeopardize long-term educational access and child protection in conflict zones.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798042989,
+   "articles": [
+    {
+     "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+     "link": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Lawyers for activist and donor James Chambers asked the Irish High Court to rule that a Dublin police raid requested by US authorities was illegal. Chambers is currently contesting extradition to the United States.",
+   "why": "The challenge tests legal parameters and procedural standards governing international law enforcement and extradition requests in Ireland.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798036375,
+   "articles": [
+    {
+     "title": "Tchad: BILAN DE LA RÉPONSE HUMANITAIRE janvier - septembre 2026",
+     "link": "https://reliefweb.int/report/chad/tchad-bilan-de-la-reponse-humanitaire-janvier-septembre-2026",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Nord-Kivu – rapport de situation #12, 30 novembre 2026",
+     "link": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-nord-kivu-rapport-de-situation-12-30-novembre-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Other",
+   "scale": "National",
+   "summary": "UN OCHA published a humanitarian response review for Chad covering January to September 2026.",
+   "why": "Tracking humanitarian response data is critical for addressing persistent displacement and food insecurity crises in Chad.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  }
+ ]
 }
