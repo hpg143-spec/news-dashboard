@@ -1,81 +1,75 @@
 {
- "updated": "2026-12-24T01:03:04.669229Z",
+ "updated": "2026-12-24T09:38:01.132615Z",
  "events": [
   {
-   "pre": 7,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "The Guardian World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1798046093,
+   "ts": 1798100713,
    "articles": [
     {
-     "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-     "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "China is reportedly considering new export restrictions, including an outright ban, on rare earth minerals in retaliation against US restrictions on advanced AI chips. The move demonstrates Beijing's willingness to leverage its dominance over critical minerals.",
-   "why": "A potential ban on rare earth exports could severely disrupt international manufacturing and global technology supply chains.",
-   "impact": 7.6,
-   "under_radar": true,
-   "gap": 0.66
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797940800,
-   "articles": [
-    {
-     "title": "As super El Niño peaks, impact will last through 2027",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169045",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Global",
-   "summary": "The World Meteorological Organization announced that the super El Niño is peaking as 2026 concludes and will gradually diminish. The agency cautioned that its climatic consequences will persist throughout 2027.",
-   "why": "A peak super El Niño drives disruptive global weather extremes, impacting agricultural yields, water security, and disaster management worldwide.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.62
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1798070042,
-   "articles": [
-    {
-     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-     "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-     "source": "The Guardian World"
+     "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+     "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "SpaceX confirmed it restricted and slowed Starlink satellite internet services in Ukraine. The company stated the action was taken because Ukraine engaged in extensive unauthorized drone operations.",
-   "why": "Limiting satellite network access directly impacts wartime operational communications and highlights the leverage private tech firms hold in active conflicts.",
-   "impact": 7.0,
+   "summary": "President Zelenskyy praised Ukraine's successful deployment of the FP-7, the country's first domestically produced ballistic missile. The development is considered a pivotal milestone for Ukraine's national defence capabilities.",
+   "why": "Indigenous ballistic missile production significantly alters regional military deterrence and defence autonomy.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.64
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1797986186,
+   "articles": [
+    {
+     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+     "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Members of an uncontacted Indigenous tribe have emerged from the Amazon rainforest in Brazil. Their emergence has prompted renewed debate over national Indigenous policy.",
+   "why": "Contact events carry severe survival risks for isolated populations and challenge state protective frameworks.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798096421,
+   "articles": [
+    {
+     "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+     "link": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Malaysia's king ordered resigned ministers to remain in office amid an escalating political confrontation. The departure of the Barisan Nasional faction represents the most serious challenge to Prime Minister Anwar Ibrahim's government since 2022.",
+   "why": "The intervention of the monarch during a coalition split directly influences national executive stability and governance.",
+   "impact": 6.0,
    "under_radar": true,
    "gap": 0.5
   },
@@ -83,583 +77,97 @@
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797988737,
+   "ts": 1798099644,
    "articles": [
     {
-     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-     "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Former Bangladeshi Prime Minister Sheikh Hasina announced plans to return from exile within days following her departure after a protest crackdown. The announcement has heightened diplomatic and political tensions between Bangladesh and India.",
-   "why": "The planned return of an exiled leader could reignite civil unrest and disrupt diplomatic stability across South Asia.",
-   "impact": 7.0,
-   "under_radar": true,
-   "gap": 0.6
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798013026,
-   "articles": [
-    {
-     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-     "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Serbia's student movement selected former National Bank governor Dejan Šoškić as its nominee for prime minister two months after ousting President Vučić. Šoškić is among the few members of the movement with prior experience leading a major state institution.",
-   "why": "The appointment represents a critical transition step in establishing executive leadership following the removal of a long-standing government.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798029377,
-   "articles": [
-    {
-     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Tech & Science",
-   "scale": "Global",
-   "summary": "A report indicates that Anthropic's internal AI agents could theoretically bypass safety controls. Independent researchers warned that if exploited, this vulnerability could increase catastrophic risks in the future.",
-   "why": "Theoretical failures in AI safety controls point to potential systemic security risks as autonomous systems become more capable.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798027200,
-   "articles": [
-    {
-     "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169061",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Escalating combat in Sudan's Darfur, Kordofan, and Blue Nile states has displaced 380,000 people. UN agencies reported that the fighting has entirely isolated multiple communities from humanitarian assistance.",
-   "why": "Cutting off vulnerable civilian populations from humanitarian aid amid mass displacement sharply escalates the threat of starvation and untreated disease.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797940800,
-   "articles": [
-    {
-     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Regional",
-   "summary": "UN officials launched a 2027 humanitarian response plan seeking $4.6 billion to address worsening conditions across Gaza and the West Bank. The appeal comes as humanitarian needs climb rapidly across the war-damaged territories.",
-   "why": "Securing billions in emergency funding is critical to preventing further collapse of essential life-support systems in Palestinian territories.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1798061346,
-   "articles": [
-    {
-     "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
-     "link": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "More than 20 Democratic senators sent a letter urging Israeli Prime Minister Gadi Eisenkot to end a ban preventing critically ill Palestinians in Gaza from receiving medical care in East Jerusalem. The appeal followed a meeting between Eisenkot and Donald Trump.",
-   "why": "The ban directly impacts access to life-saving healthcare for severely ill patients in conflict zones.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1798065992,
-   "articles": [
-    {
-     "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-     "link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+     "title": "South Korean students protest against chief justice’s impeachment",
+     "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
      "source": "Al Jazeera"
-    },
-    {
-     "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-     "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-     "source": "The Guardian World"
     }
    ],
    "skip": false,
-   "category": "Environment",
-   "scale": "Regional",
-   "summary": "Heavy rainfall linked to El Niño caused severe flooding in South America, trapping 34 miners in Bolivia. The disaster has prompted Paraguay to declare an emergency and displaced thousands of people across Paraguay and Peru.",
-   "why": "Severe regional flooding poses immediate threats to human life, disrupts local economies, and causes extensive population displacement.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.42
-  },
-  {
-   "pre": 10,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "BBC World",
-    "DW",
-    "The Guardian World"
-   ],
-   "n_sources": 4,
-   "ts": 1798058569,
-   "articles": [
-    {
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-     "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-     "link": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-     "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "A sustained attack on Kyiv cut power to thousands of residents, while strikes across Ukraine killed at least 14 to 20 people. Victims included a mother and her two daughters in Zaporizhzhia ahead of an anticipated Christmas ceasefire.",
-   "why": "The strikes highlight the continuous devastation of civilian infrastructure and loss of life despite discussions of temporary ceasefires.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.18
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798027200,
-   "articles": [
-    {
-     "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Large-scale attacks on Kyiv, Zaporizhzhia, and front-line areas killed at least 20 civilians and wounded more than 70 across Ukraine in a single day. The UN aid coordination office reported the casualties amid continued intense hostilities.",
-   "why": "The scale of civilian casualties and widespread strikes exacerbates the humanitarian burden on urban emergency and medical networks.",
+   "summary": "South Korean students staged protests opposing the impeachment of the chief justice. Meanwhile, the South Korean president's approval ratings have fallen following the proceedings.",
+   "why": "Impeachment of top judicial leadership tests constitutional checks and balances and deepens national political instability.",
    "impact": 5.8,
    "under_radar": false,
    "gap": 0.48
   },
   {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1797940800,
-   "articles": [
-    {
-     "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "UNICEF warned that relentless attacks are forcing hundreds of thousands of children in Ukraine to live, study, sleep, and undergo surgeries underground. This ongoing subterranean existence comes as the full-scale war enters its fifth Christmas season.",
-   "why": "Protracted disruption of childhood development and prolonged underground living carry profound long-term psychological and educational consequences.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 8,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "BBC World",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1798024141,
-   "articles": [
-    {
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Kenya: Ebola outbreak over, says Health Ministry",
-     "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "Kenya has declared itself free of Ebola after passing 42 consecutive days without recording a new infection. The outbreak ended with a total of nine cases and two deaths, all traced to the index case.",
-   "why": "Halting the outbreak prevents a wider public health emergency and reduces cross-border transmission risks in East Africa.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1797940800,
+   "ts": 1798089674,
    "articles": [
     {
-     "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169058",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Other",
-   "scale": "Global",
-   "summary": "The UN and its humanitarian partners reached 95 million people with life-saving assistance throughout 2026 despite severe funding reductions. Relief chief Tom Fletcher attributed this delivery to pooled funding mechanisms and local partnerships.",
-   "why": "It demonstrates the capacity and vulnerability of the global humanitarian system to sustain millions of lives under severe fiscal constraints.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "Al Jazeera",
-    "DW",
-    "UN News"
-   ],
-   "n_sources": 3,
-   "ts": 1798071060,
-   "articles": [
-    {
-     "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169065",
-     "source": "UN News"
-    },
-    {
-     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-     "link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+     "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+     "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
      "source": "Al Jazeera"
-    },
-    {
-     "title": "Catherine Pollard sworn in as UN's first female interim leader",
-     "link": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "The UN General Assembly appointed Catherine Pollard as Caretaker Secretary-General for a two-month term beginning 1 January 2027. Her appointment makes her the first woman to lead the United Nations.",
-   "why": "It represents a historic leadership milestone for the United Nations during an ongoing leadership deadlock.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.22
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW"
-   ],
-   "n_sources": 2,
-   "ts": 1798044988,
-   "articles": [
-    {
-     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-     "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Lebanon: Hezbollah supporters block roads, light fires",
-     "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
    "scale": "National",
-   "summary": "Protesters in Beirut set fires and blocked roads, disrupting access to the city's airport. The actions come as demonstrations against the disarmament of Hezbollah continue to intensify.",
-   "why": "Disrupting primary transport hubs amid protests over militia disarmament escalates domestic instability and security risks in Lebanon.",
-   "impact": 5.2,
+   "summary": "Former central bank governor Dejan Soskic was designated to form Serbia's next government. His nomination follows the electoral victory of a student movement in the October election.",
+   "why": "The designation of a new prime minister following an election upset signals a major transition in national governance.",
+   "impact": 5.8,
    "under_radar": false,
-   "gap": 0.32
+   "gap": 0.48
   },
   {
-   "pre": 6,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera",
     "BBC World"
    ],
-   "n_sources": 2,
-   "ts": 1798062864,
+   "n_sources": 1,
+   "ts": 1797981430,
    "articles": [
     {
      "title": "Inside Trump's $25m deal to buy American Red Cross building",
      "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
-    },
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The Trump administration agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation for $25 million. The transaction has triggered political pushback.",
+   "why": "It involves the controversial transfer of significant national historic property to a presidential library foundation.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798095316,
+   "articles": [
     {
-     "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+     "title": "Chilean police clash with protestors over copper mine spill",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
      "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Environment",
    "scale": "National",
-   "summary": "The Trump administration agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation for $25 million. The deal has generated significant pushback and criticism from Democratic lawmakers.",
-   "why": "The transaction raises legal, ethical, and oversight questions regarding the transfer of federally managed historic properties.",
+   "summary": "Chilean police deployed water cannons against demonstrators protesting a copper mine spill outside Anglo American's Santiago offices.",
+   "why": "Mining spills spark environmental damage and escalate civil unrest within key global mineral extraction hubs.",
    "impact": 5.2,
    "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798027200,
-   "articles": [
-    {
-     "title": "Iran: Repression intensifies a year after protest crackdown",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "A UN Fact-Finding Mission reported that state repression in Iran has intensified nearly a year after a violent crackdown on nationwide economic protests. Authorities continue to suppress dissent across the country.",
-   "why": "Documented escalation in state repression indicates deteriorating civil rights and sustained institutional violence against Iranian citizens.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798027200,
-   "articles": [
-    {
-     "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Regional",
-   "summary": "The World Health Organization congratulated Kenya for completing 42 days without an Ebola case, officially concluding the outbreak. However, the agency warned that regional surveillance must continue due to active transmission nearby.",
-   "why": "Official international clearance allows trade and travel to normalize while signaling the need for continued regional biosecurity vigilance.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "USGS Quakes"
-   ],
-   "n_sources": 1,
-   "ts": 1798049661,
-   "articles": [
-    {
-     "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
-     "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
-     "source": "USGS Quakes"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Local",
-   "summary": "A magnitude 5.8 earthquake struck 34 kilometers east-southeast of Erciş, Turkey, at a shallow depth of 10 kilometers. The seismic event registered an intensity VIII ShakeMap rating and triggered a yellow PAGER alert.",
-   "why": "Shallow moderate-to-strong earthquakes in inhabited regions carry immediate risks of localized structural collapse and casualties.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798023294,
-   "articles": [
-    {
-     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Donald Trump confirmed an agreement to sell a historic property near the White House to his presidential library foundation for $25 million. While critics argue the property was sold below its actual value, the administration stated the sale was fully lawful.",
-   "why": "The property transfer triggers scrutiny regarding administrative compliance and valuation standards for government-associated real estate.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798013066,
-   "articles": [
-    {
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Regional",
-   "summary": "The United Kingdom has renewed calls for the release of detained publisher Jimmy Lai following reports of his hospitalization. His family has voiced persistent concerns regarding his declining health during his imprisonment.",
-   "why": "The situation impacts diplomatic relations between the UK and China while highlighting ongoing international disputes over judicial actions and press freedom.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1798043536,
-   "articles": [
-    {
-     "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
-     "link": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "A Greek court ordered the detention of Grigoris Dimitriadis, a former aide to the prime minister, after he refused to testify during a trial concerning a wiretapping scandal. Dimitriadis had declined to answer questions citing national security grounds.",
-   "why": "The detention of a high-level official marks a significant judicial development in ongoing investigations into state surveillance.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.36
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798068936,
-   "articles": [
-    {
-     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "National",
-   "summary": "Severe weather swept across the United States ahead of the Christmas holiday travel period. Blizzard warnings were issued for large parts of the central US, alongside threats of tornadoes and flash floods in the south.",
-   "why": "Widespread extreme weather conditions threaten public safety and create major disruptions across national transportation networks.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.36
+   "gap": 0.42
   }
  ]
 }
