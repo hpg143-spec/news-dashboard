@@ -1,4 +1,101 @@
 {
- "updated": "2026-12-25T03:33:32.483887Z",
- "events": []
+ "updated": "2026-12-25T12:48:33.877088Z",
+ "events": [
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798197451,
+   "articles": [
+    {
+     "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+     "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Police reported that 51 Russian workers tied to Bangladesh's $13 billion Rooppur nuclear power project have died since 2017, including three this month. The deaths have prompted questions surrounding the conditions at the plant.",
+   "why": "Unexplained fatalities among foreign personnel on a critical $13bn nuclear infrastructure project raise severe safety, operational, and diplomatic concerns.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798115723,
+   "articles": [
+    {
+     "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+     "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A 40-year-old prominent Zimbabwean anti-sanctions activist was shot dead in South Africa. The activist had recently become more critical of Zimbabwe's president.",
+   "why": "Targeted political assassinations of cross-border activists heighten regional diplomatic tensions and signal worsening political repression.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798195721,
+   "articles": [
+    {
+     "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+     "link": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Bangladeshi authorities have reinforced border security with sandbags over the possible return of the ousted prime minister from India. Tensions continue to rise between the neighboring nations amid the diplomatic standoff.",
+   "why": "Border militarization and potential unrest surrounding an exiled leader could destabilize Bangladesh and strain regional relations with India.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798201219,
+   "articles": [
+    {
+     "title": "‘Somali refugees can seek other relief options against deportation,’ says U",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/somali-refugees-can-seek-other-relief-options-against-deportation-says-u?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "US immigration attorney Afia Yunus stated that Somali refugees retain options to pursue alternative legal relief against deportation.",
+   "why": "Legal avenues against deportation directly affect the safety and legal status of vulnerable refugee populations.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  }
+ ]
 }
