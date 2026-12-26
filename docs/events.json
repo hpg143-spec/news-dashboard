@@ -1,6 +1,252 @@
 {
- "updated": "2026-12-26T17:04:25.383046Z",
+ "updated": "2026-12-26T21:11:23.948780Z",
  "events": [
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798304129,
+   "articles": [
+    {
+     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Global",
+   "summary": "An oil tanker caught fire after striking a naval mine in the Strait of Hormuz, according to the Iranian navy.",
+   "why": "Disruptions and mine attacks in the Strait of Hormuz threaten a vital global maritime chokepoint and oil supply route.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.66
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1798307687,
+   "articles": [
+    {
+     "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+     "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Two women killed in Riyadh as Yemen fighting escalates",
+     "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Two women were killed in Riyadh by missile debris as renewed hostilities linked to the Yemen conflict escalated. This incident represents the first conflict-related fatalities recorded in the Saudi capital since October.",
+   "why": "Direct civilian deaths in the Saudi capital threaten a breakdown of regional ceasefires and risk triggering broader military retaliation across the Arabian Peninsula.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798310652,
+   "articles": [
+    {
+     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+     "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "International",
+   "summary": "Ukraine accused Russia of firing North Korean missiles at a Kyiv power plant. President Zelenskyy also warned that Moscow is stockpiling missiles for a massive strike before the end of the year.",
+   "why": "The deployment of North Korean munitions targeting critical Ukrainian civilian infrastructure marks an escalation in foreign military involvement.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.64
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1798284949,
+   "articles": [
+    {
+     "title": "Ebola death toll surpasses 7,000 in DR Congo",
+     "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+     "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "The Ebola outbreak death toll in the Democratic Republic of the Congo has surpassed 7,000, with a fatality ratio topping 50 percent. The World Health Organization warned that ongoing conflict in the eastern region is obstructing containment measures.",
+   "why": "A soaring death toll combined with active armed conflict severely impedes epidemic containment, risking uncontrolled disease transmission.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1798279800,
+   "articles": [
+    {
+     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Sudan's army and the Rapid Support Forces have clashed along the Ethiopian border, with both claiming victory. Sudan's military alleged the RSF attacked from Ethiopian territory as artillery strikes wounded dozens of civilians in Ethiopian towns.",
+   "why": "Cross-border artillery fire and allegations of cross-border operations risk drawing Ethiopia directly into the Sudanese civil war.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1798317916,
+   "articles": [
+    {
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+     "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "A crowd crush during a distribution of food and Christmas gifts in Nigeria resulted in at least 21 deaths. The disaster occurred just one day after a similar crush killed at least 19 people in the country's south.",
+   "why": "Back-to-back fatal crushes underscore severe structural vulnerabilities and the lethal desperation caused by widespread food insecurity in Nigeria.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798207280,
+   "articles": [
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "China warned that proposed US chip legislation could cause global economic chaos. Donald Trump acknowledged the bill would likely trigger a large-scale trade war or worse.",
+   "why": "A major escalation in US-China semiconductor controls risks triggering broader retaliatory trade measures and destabilizing international commerce.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "NPR World"
+   ],
+   "n_sources": 2,
+   "ts": 1798311840,
+   "articles": [
+    {
+     "title": "Can the US block China’s access to AI chips?",
+     "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+     "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "Donald Trump stated he will sign a bill tightening export controls to curb China's access to advanced U.S. computing chips. The legislation targets the supply of artificial intelligence hardware to Chinese entities.",
+   "why": "Restrictions on advanced semiconductor technology directly reshape the global technology supply chain and escalate geopolitical tensions between the US and China.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.46
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798292726,
+   "articles": [
+    {
+     "title": "Al Jazeera network banned from operating in Pakistan",
+     "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+     "link": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Pakistan has prohibited the Al Jazeera network from operating within the country following its reporting on a militant attack. The network condemned the ban as an action that undermines press freedom.",
+   "why": "The expulsion of a major international news organization marks an escalation in state censorship and reduces independent monitoring of regional conflicts.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
   {
    "pre": 5,
    "tier": "wire",
@@ -19,11 +265,131 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "National",
-   "summary": "Sheikh Hasina insists she will return to Bangladesh despite having been convicted of crimes against humanity and sentenced to death. The prospect of her arrival has raised widespread fears of renewed violence.",
-   "why": "The return of a condemned former leader threatens severe legal and political turbulence in Bangladesh.",
+   "summary": "Ousted Bangladeshi leader Sheikh Hasina has stated she will return to the country despite receiving a death sentence for crimes against humanity. Her claims have raised widespread domestic fears of renewed violence.",
+   "why": "The threatened return of a sentenced former leader threatens to reignite major political violence and unrest in Bangladesh.",
    "impact": 6.4,
    "under_radar": true,
    "gap": 0.54
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "NPR World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798295963,
+   "articles": [
+    {
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "source": "NPR World"
+    },
+    {
+     "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+     "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Russian missile strikes hit Kyiv shortly after the expiration of a Christmas ceasefire. The strikes damaged the city's infrastructure, cutting off the water supply across large areas.",
+   "why": "Direct hits disabling urban water supplies severely disrupt life for millions of civilians and deepen the infrastructure crisis amid ongoing hostilities.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798290057,
+   "articles": [
+    {
+     "title": "What to expect as Serbia heads to key presidential election?",
+     "link": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Serbia is heading toward a presidential election following an October vote where a student-led coalition won a parliamentary majority. This outcome ended the prolonged dominance of the governing party.",
+   "why": "A political transition in Serbia could significantly shift domestic governance and alter regional diplomatic alignments in the Balkans.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 10,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "NPR World",
+    "The Guardian World"
+   ],
+   "n_sources": 4,
+   "ts": 1798298398,
+   "articles": [
+    {
+     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Boko Haram attack kills dozens of Chadian soldiers",
+     "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "source": "NPR World"
+    },
+    {
+     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+     "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "A Boko Haram attack in the Lake Chad region near the Niger border has killed 56 Chadian soldiers. The assault occurs amid a broader resurgence of jihadist violence across several West African countries.",
+   "why": "A single attack causing massive military fatalities highlights deteriorating regional security and persistent vulnerability to insurgent forces in the Lake Chad basin.",
+   "impact": 6.0,
+   "under_radar": false,
+   "gap": 0.2
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798200000,
+   "articles": [
+    {
+     "title": "Yemen: Women forced into roadside births amid funding cuts",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169056",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "Funding cuts and escalating conflict in Yemen have left pregnant women delivering babies without medical care as displacement surges. In addition, restricted humanitarian access and budget shortages are threatening vital support services for survivors of gender-based violence.",
+   "why": "The breakdown of reproductive and maternal health services across a war-torn country causes preventable maternal and infant mortality.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
   },
   {
    "pre": 5,
@@ -43,41 +409,257 @@
    "skip": false,
    "category": "Environment",
    "scale": "National",
-   "summary": "Floods in Kinshasa have resulted in the deaths of at least 115 people. Officials reported victims died from drowning, electrocution, and structural collapses.",
-   "why": "The disaster represents a critical humanitarian crisis with high fatalities and structural devastation in a major urban center.",
-   "impact": 6.4,
+   "summary": "Floods in Kinshasa, DR Congo, have killed at least 115 people this week. Officials reported that victims died from drowning, electrocution, and building collapses.",
+   "why": "Catastrophic urban flooding resulting in mass casualties highlights severe infrastructure deficits and humanitarian vulnerability.",
+   "impact": 6.0,
    "under_radar": true,
-   "gap": 0.54
+   "gap": 0.5
   },
   {
-   "pre": 6,
+   "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798305046,
+   "articles": [
+    {
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Tensions between the US and Cuba have reached a new high driven by economic sanctions and escalating military threats from Donald Trump. The developments mark a sharp deterioration in diplomatic relations.",
+   "why": "Direct threats of military conflict and tightened sanctions substantially increase geopolitical volatility and economic strain in the region.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798303166,
+   "articles": [
+    {
+     "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+     "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "US lawmakers are warning President Trump against taking military action in Cuba amid escalating pressure on Havana. The tensions have raised fears of another US military intervention in Latin America.",
+   "why": "Congressional resistance highlights the geopolitical risks and domestic pushback regarding potential military intervention in the Caribbean.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798297529,
+   "articles": [
+    {
+     "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "A filmed recording shows an Israeli reservist telling trainees they must be prepared to shoot Palestinian children as young as four.",
+   "why": "Evidence of explicit directives to target young children carries serious human rights and international legal ramifications.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
     "DW"
    ],
    "n_sources": 2,
-   "ts": 1798280709,
+   "ts": 1798305000,
    "articles": [
     {
-     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-     "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     },
     {
-     "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
-     "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "National",
-   "summary": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh amid protests where approximately 15,000 supporters rallied. Some demonstrators have blocked highways and thrown Molotov cocktails.",
-   "why": "Her planned return threatens to intensify civil unrest and political instability in Bangladesh.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.4
+   "summary": "Ukrainian President Zelenskyy warned of potential large-scale Russian strikes ahead of an upcoming ceasefire. The warning follows strikes in Kyiv, Zaporizhzhia, and Odesa that killed one person and injured 13 others.",
+   "why": "Anticipation of expanded strikes indicates ongoing high-intensity warfare threatening critical national infrastructure and civilian populations in Ukraine.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798286422,
+   "articles": [
+    {
+     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+     "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Nigerian voters are expressing mounting frustration over power outages, worsening security, and the rising cost of living under President Bola Tinubu. The economic strain persists as Tinubu seeks re-election.",
+   "why": "Widespread economic distress in Africa's most populous nation poses substantial risks to social stability and democratic governance.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798298018,
+   "articles": [
+    {
+     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Cars were set on fire in Bangladesh as supporters of ousted prime minister Sheikh Hasina rallied ahead of her anticipated return from India.",
+   "why": "The return of an ousted leader threatens to reignite nationwide political violence and instability.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798316566,
+   "articles": [
+    {
+     "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Iraq has been placed on high alert following threats against the US embassy from Kataib Hezbollah.",
+   "why": "Direct militia threats to foreign diplomatic missions risk igniting broader regional military confrontation in Iraq.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798311839,
+   "articles": [
+    {
+     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+     "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A Palestinian official stated that Turkey placed Hamas chief Khalil al-Hayya under protection due to fears of an Israeli assassination. Turkey reportedly tracked secret communications indicating an Israeli plot targeting Hamas leaders within the country.",
+   "why": "Allegations of extraterritorial assassination plots and protection of militant leaders heighten diplomatic and security tensions between Turkey and Israel.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798301663,
+   "articles": [
+    {
+     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Awami League activists in a Bangladesh border town have erected barricades in anticipation of the former prime minister's planned return. In response, police have heightened security measures as local unrest intensifies.",
+   "why": "Political volatility surrounding the return of a deposed leader carries high potential for civil unrest and destabilization in Bangladesh.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798174843,
+   "articles": [
+    {
+     "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+     "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Thousands of Nepalese families remain displaced in temporary shelters more than three months after severe floods destroyed whole villages. Anger is rising as government assistance fails to cover basic cleanup and reconstruction costs.",
+   "why": "Persistent displacement and insufficient state rebuilding support threaten prolonged poverty and humanitarian vulnerability for thousands of disaster victims.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
   },
   {
    "pre": 6,
@@ -102,11 +684,35 @@
    ],
    "skip": false,
    "category": "Environment",
+   "scale": "National",
+   "summary": "Torrential rains triggered floods and landslides in Ecuador, killing at least 17 people. The disasters have destroyed homes, blocked roads, and buried victims.",
+   "why": "Deadly natural disasters cause permanent loss of life and disrupt regional infrastructure and communities.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798258329,
+   "articles": [
+    {
+     "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
    "scale": "Regional",
-   "summary": "Torrential rains caused floods and landslides in Ecuador, killing at least 17 people. The disasters have destroyed homes, blocked roads, and buried individuals, while mudslides in neighboring Peru have killed over 70.",
-   "why": "Severe weather events are causing significant loss of life and infrastructure destruction across northwestern South America.",
-   "impact": 6.0,
-   "under_radar": true,
+   "summary": "Millions of Australians are preparing for severe weather this weekend as Queensland braces for a cyclone. The warning follows record low Christmas temperatures in Sydney and 1,700 emergency callouts in New South Wales.",
+   "why": "Severe weather and impending cyclones threaten critical infrastructure, civilian safety, and emergency response capacity across eastern Australia.",
+   "impact": 5.0,
+   "under_radar": false,
    "gap": 0.4
   },
   {
@@ -127,11 +733,35 @@
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "Finland has launched an investigation into a suspected airspace violation by Russia. This incident comes days after Finland shot down a suspected missile.",
-   "why": "Direct territorial airspace violations between Russia and a NATO member heighten regional military friction and risk escalation.",
-   "impact": 5.6,
+   "summary": "Finland's defence minister announced an investigation into a suspected territorial airspace violation by Russia. This incident comes days after Finland shot down a suspected missile.",
+   "why": "Airspace incursions between NATO member states and Russia escalate the risk of direct geopolitical conflict.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.46
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798261800,
+   "articles": [
+    {
+     "title": "Japan's defence minister admits failures over soldier's death",
+     "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Japan's defence minister admitted failures regarding the death of a young soldier. The soldier was allegedly beaten to death during a military training session.",
+   "why": "High-level admissions of fatal abuse in the armed forces signal serious institutional oversight issues and can force military reform.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
   },
   {
    "pre": 5,
@@ -150,12 +780,48 @@
    ],
    "skip": false,
    "category": "Environment",
-   "scale": "State",
-   "summary": "Torrential rain in Ecuador's Esmeraldas province has triggered deadly landslides that killed at least 17 people. Rescue personnel continue searching for survivors.",
-   "why": "The disaster has caused localized loss of life and necessitates urgent emergency search and rescue responses.",
-   "impact": 5.6,
+   "scale": "National",
+   "summary": "Torrential rains triggered landslides in Ecuador's Esmeraldas province, leaving at least 17 people dead. Rescuers are actively searching through the affected areas for survivors.",
+   "why": "Deadly natural disasters cause immediate loss of life and destroy local community infrastructure.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.46
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1798287029,
+   "articles": [
+    {
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Fire at retirement home in Brazil leaves several dead",
+     "link": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "At least 14 die in retirement home fire in Brazil",
+     "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "A fire at a retirement home in Brazil's southern Santa Catarina state killed at least 14 elderly residents. Officials confirmed that several other occupants were successfully rescued from the building.",
+   "why": "A lethal structural fire resulting in mass casualties at a care facility highlights acute vulnerabilities in institutional safety and care.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.18
   },
   {
    "pre": 5,
@@ -164,67 +830,91 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1798261800,
+   "ts": 1798309667,
    "articles": [
     {
-     "title": "Japan's defence minister admits failures over soldier's death",
-     "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Japan's defence minister admitted failures regarding the death of a young soldier. The soldier was allegedly beaten to death during a training session.",
-   "why": "The acknowledgment points to severe systemic misconduct and accountability lapses within Japan's armed forces.",
-   "impact": 5.4,
+   "summary": "Hezbollah protests have resumed blocking airport roads in Beirut following a pause over Christmas. The disruptions mark the most severe confrontation between Hezbollah and the Lebanese government in years.",
+   "why": "Direct confrontation between Hezbollah and the state threatening critical national infrastructure indicates deepening instability in Lebanon.",
+   "impact": 4.8,
    "under_radar": false,
-   "gap": 0.44
+   "gap": 0.38
   },
   {
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "BBC World"
+    "Al Jazeera"
    ],
    "n_sources": 1,
-   "ts": 1798145683,
+   "ts": 1798299965,
    "articles": [
     {
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+     "source": "Al Jazeera"
     }
    ],
    "skip": false,
-   "category": "Tech & Science",
-   "scale": "Global",
-   "summary": "Two astronauts conducted a spacewalk to service a failing coolant pump on the International Space Station. The mission was disrupted when they were unable to disconnect one of four ammonia lines due to a finicky connector.",
-   "why": "Inability to repair station cooling systems could jeopardize ongoing operations and safety aboard the orbital facility.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798232464,
-   "articles": [
-    {
-     "title": "Bruce Willis' wife calls for US dementia registry",
-     "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "Emma Heming Willis has publicly called for the establishment of a national dementia registry in the United States. She stated the registry would help increase research into the neurodegenerative condition.",
-   "why": "Advocacy for a centralized health registry could influence public health tracking and research funding for dementia.",
+   "summary": "Al Jazeera issued a response following the closure of its Islamabad bureau by Pakistani authorities.",
+   "why": "Bureau closures by state authorities restrict press freedom and international coverage within the country.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798318048,
+   "articles": [
+    {
+     "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+     "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Mexico announced the seizure of 1.2 tonnes of cocaine off its Pacific coast. The operation comes amid stepped-up enforcement as the Trump administration pushes for a militarized counter-narcotics approach.",
+   "why": "Large-scale drug seizures reflect bilateral security pressures and cross-border illicit trade interdiction.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798299721,
+   "articles": [
+    {
+     "title": "Hezbollah supporters block Beirut airport road as protests resume",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Hezbollah supporters blocked access roads to Beirut's airport as protests resumed, forcing travelers to transport luggage on foot.",
+   "why": "Blocking access to a nation's primary international airport disrupts key transit networks and signals escalating civil unrest.",
    "impact": 4.0,
    "under_radar": false,
    "gap": 0.3
