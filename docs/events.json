@@ -1,4 +1,233 @@
 {
- "updated": "2026-12-26T09:17:08.789671Z",
- "events": []
+ "updated": "2026-12-26T17:04:25.383046Z",
+ "events": [
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798158148,
+   "articles": [
+    {
+     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+     "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Sheikh Hasina insists she will return to Bangladesh despite having been convicted of crimes against humanity and sentenced to death. The prospect of her arrival has raised widespread fears of renewed violence.",
+   "why": "The return of a condemned former leader threatens severe legal and political turbulence in Bangladesh.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798154066,
+   "articles": [
+    {
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Floods in Kinshasa have resulted in the deaths of at least 115 people. Officials reported victims died from drowning, electrocution, and structural collapses.",
+   "why": "The disaster represents a critical humanitarian crisis with high fatalities and structural devastation in a major urban center.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1798280709,
+   "articles": [
+    {
+     "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+     "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
+     "link": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh amid protests where approximately 15,000 supporters rallied. Some demonstrators have blocked highways and thrown Molotov cocktails.",
+   "why": "Her planned return threatens to intensify civil unrest and political instability in Bangladesh.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.4
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798270053,
+   "articles": [
+    {
+     "title": "Ecuador floods and landslides kill at least 17",
+     "link": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+     "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "Torrential rains caused floods and landslides in Ecuador, killing at least 17 people. The disasters have destroyed homes, blocked roads, and buried individuals, while mudslides in neighboring Peru have killed over 70.",
+   "why": "Severe weather events are causing significant loss of life and infrastructure destruction across northwestern South America.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798303688,
+   "articles": [
+    {
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Finland has launched an investigation into a suspected airspace violation by Russia. This incident comes days after Finland shot down a suspected missile.",
+   "why": "Direct territorial airspace violations between Russia and a NATO member heighten regional military friction and risk escalation.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798257018,
+   "articles": [
+    {
+     "title": "Rescuers search for survivors after deadly Ecuador landslides",
+     "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "Torrential rain in Ecuador's Esmeraldas province has triggered deadly landslides that killed at least 17 people. Rescue personnel continue searching for survivors.",
+   "why": "The disaster has caused localized loss of life and necessitates urgent emergency search and rescue responses.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798261800,
+   "articles": [
+    {
+     "title": "Japan's defence minister admits failures over soldier's death",
+     "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Japan's defence minister admitted failures regarding the death of a young soldier. The soldier was allegedly beaten to death during a training session.",
+   "why": "The acknowledgment points to severe systemic misconduct and accountability lapses within Japan's armed forces.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798145683,
+   "articles": [
+    {
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "Two astronauts conducted a spacewalk to service a failing coolant pump on the International Space Station. The mission was disrupted when they were unable to disconnect one of four ammonia lines due to a finicky connector.",
+   "why": "Inability to repair station cooling systems could jeopardize ongoing operations and safety aboard the orbital facility.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798232464,
+   "articles": [
+    {
+     "title": "Bruce Willis' wife calls for US dementia registry",
+     "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "Emma Heming Willis has publicly called for the establishment of a national dementia registry in the United States. She stated the registry would help increase research into the neurodegenerative condition.",
+   "why": "Advocacy for a centralized health registry could influence public health tracking and research funding for dementia.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  }
+ ]
 }
