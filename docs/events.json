@@ -1,4 +1,347 @@
 {
- "updated": "2026-12-27T17:36:28.677673Z",
- "events": []
+ "updated": "2026-12-27T21:42:57.704458Z",
+ "events": [
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798383962,
+   "articles": [
+    {
+     "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Sailors have been killed and oil spills are mounting as commercial and other vessels come under attack in the Strait of Hormuz amid conflict involving Iran.",
+   "why": "Disruptions and kinetic attacks in the Strait of Hormuz threaten global maritime trade, global energy markets, and international peace.",
+   "impact": 8.4,
+   "under_radar": true,
+   "gap": 0.74
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "NPR World"
+   ],
+   "n_sources": 2,
+   "ts": 1798398458,
+   "articles": [
+    {
+     "title": "Ebola cases soar to 14,000 in DR Congo",
+     "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "Confirmed Ebola cases in the Democratic Republic of the Congo have surpassed 14,000 following a sharp surge in the country's fastest-growing outbreak.",
+   "why": "A rapid escalation to 14,000 Ebola cases presents an unprecedented public health catastrophe with severe cross-border contagion risks.",
+   "impact": 7.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1798372872,
+   "articles": [
+    {
+     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "2 women killed in Riyadh as Yemen fighting escalates",
+     "link": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Falling debris from an intercepted Houthi missile killed two women in Riyadh, marking the first such fatalities in the Saudi capital since October.",
+   "why": "Fatal missile strikes inside Riyadh breach sovereign air defenses and threaten a major escalation in the Yemen conflict.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1798356689,
+   "articles": [
+    {
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Serbia is holding a presidential election following deadly factory explosions and the ousting of Aleksandar Vucic's government after 14 years of rule. The vote is seen as a key transition point as a student movement takes control of the country's administration.",
+   "why": "A successful regime transition after 14 years of rule fundamentally alters Serbia's domestic governance and regional diplomacy.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1798393870,
+   "articles": [
+    {
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A funeral was held for a Hezbollah commander killed in an Israeli strike. The strike was described as Israel's most significant attack on Hezbollah since Prime Minister Gadi Eisenkot took office.",
+   "why": "Targeted killings of high-ranking military leaders substantially increase the risk of wider regional conflict.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1798405930,
+   "articles": [
+    {
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "U.S. lawmakers have warned against attacking Cuba as the U.S. military conducts exercises nearby, while Cuban President Miguel Díaz-Canel stated his country will not surrender. Tensions have escalated following increased U.S. sanctions and energy restrictions limiting Cuban oil imports.",
+   "why": "Direct military conflict between the U.S. and Cuba would trigger acute instability and a humanitarian crisis across the Caribbean.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "n_sources": 2,
+   "ts": 1798384897,
+   "articles": [
+    {
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+     "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "A crowd crush claimed at least 21 lives among people gathered for food and Christmas gifts in Nigeria, occurring a day after 19 people died in similar incidents in the country's south.",
+   "why": "The fatalities highlight severe humanitarian desperation and inadequate crowd safety infrastructure during aid distributions.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798401134,
+   "articles": [
+    {
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+     "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "CARICOM leaders have offered to mediate talks between the United States and Cuba to de-escalate tensions as U.S. military action is contemplated.",
+   "why": "Regional diplomatic intervention seeks to avert a military escalation that could destabilize the entire Caribbean basin.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.3
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798352485,
+   "articles": [
+    {
+     "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "Queensland is bracing for the first cyclone of the season while parts of South Australia and Victoria face catastrophic bushfire danger as severe weather eases in the south-east.",
+   "why": "Simultaneous cyclone and bushfire threats strain emergency resources across multiple Australian states.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798370839,
+   "articles": [
+    {
+     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+     "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Nigerian President Bola Tinubu is seeking re-election amid widespread voter frustration over high living costs, power outages, and deteriorating security.",
+   "why": "Economic and security stability in Africa's most populous nation directly influences regional economic performance and stability.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798345599,
+   "articles": [
+    {
+     "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Hardware retailer Bunnings has warned all online shoppers that they may have been affected by a cyber-attack earlier this month. The notice follows an announcement by Electrolux regarding the potential theft of 18,000 credit card details.",
+   "why": "Large retail data breaches jeopardize consumers' personal and financial security on a widespread scale.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798384704,
+   "articles": [
+    {
+     "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+     "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Vodafone reported that fewer than 25,000 customers were affected by an unauthorized access incident on its customer record systems on December 22.",
+   "why": "It represents an ongoing wave of cyber operations targeting critical telecommunications and customer records.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798258329,
+   "articles": [
+    {
+     "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+     "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "Millions of Australians are preparing for additional severe weather as Sydney recorded its coldest Christmas Day in over 60 years and Queensland braces for a cyclone. The NSW State Emergency Service attended 1,700 emergency callouts amid wild conditions.",
+   "why": "Extreme weather systems disrupt infrastructure and pose immediate hazards to public safety across eastern Australia.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
+  }
+ ]
 }
