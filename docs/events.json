@@ -1,4 +1,498 @@
 {
- "updated": "2026-12-28T14:57:44.449929Z",
- "events": []
+ "updated": "2026-12-29T00:05:39.594471Z",
+ "events": [
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798459200,
+   "articles": [
+    {
+     "title": "US military attack on Cuba violates international law says UN chief",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "UN Secretary-General António Guterres condemned a US military attack on Cuba, describing it as a violation of international law. The strike occurred during the early hours of Monday.",
+   "why": "A direct US military strike on Cuba represents a massive escalation in regional security and challenges international legal norms.",
+   "impact": 8.2,
+   "under_radar": true,
+   "gap": 0.72
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "DW",
+    "NPR World"
+   ],
+   "n_sources": 4,
+   "ts": 1798497265,
+   "articles": [
+    {
+     "title": "Why has the US struck Cuba and what do we know so far?",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Why did Trump strike Cuba now?",
+     "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump says US military launched strike on Cuba",
+     "link": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+     "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+     "source": "NPR World"
+    },
+    {
+     "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "President Trump stated that the US military conducted a strike on a naval facility in Havana. The strike followed days of speculation regarding potential military action.",
+   "why": "Targeting infrastructure in Havana marks an unprecedented military escalation between the United States and Cuba.",
+   "impact": 8.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 9,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1798487409,
+   "articles": [
+    {
+     "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump threatens Cuba with 'crippling' attack if it retaliates",
+     "link": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+     "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+     "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "US President Donald Trump stated that Cuba's weapons program posed a direct threat to US homeland security to defend airstrikes against the country. Cuba has rejected these claims.",
+   "why": "Justification of airstrikes against Cuba signals potential further military confrontations and severe diplomatic fallout.",
+   "impact": 7.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798372800,
+   "articles": [
+    {
+     "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "El Niño-driven heavy rains in Ecuador have killed over 100 people and affected more than 373,000 residents. The extreme weather also triggered an oil spill, prompting UN agencies to mobilize emergency relief.",
+   "why": "The disaster combines significant loss of life with severe environmental damage, threatening public health and local ecosystems.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798372800,
+   "articles": [
+    {
+     "title": "Escalating violence forces thousands to flee in Sudan",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169076",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Escalating clashes between rival military factions in Sudan's Gedaref state have forced thousands of civilians to flee. A top UN official warned that the fighting presents a direct threat to the safety of the local population.",
+   "why": "Expanding warfare into new regions accelerates displacement and deepens the acute humanitarian crisis in Sudan.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 9,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1798427433,
+   "articles": [
+    {
+     "title": "Serbia's student-led movement declares victory in presidential election",
+     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Serbia's student movement declares victory in presidential election",
+     "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+     "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Student List candidate Radomir Saičić declared victory in Serbia's presidential election after securing 83.7% of the vote, based on preliminary pollster data. The result signals a significant political shift led by a student movement.",
+   "why": "A landslide win by an outsider student movement upends Serbia's established political landscape and foreign policy orientation.",
+   "impact": 6.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1798446563,
+   "articles": [
+    {
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "link": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "President Donald Trump announced he will allow a bill placing tight limits on AI chip exports to become law without his signature. He stated the legislation could harm US relations with China.",
+   "why": "Enacting AI chip export controls significantly influences the global technology supply chain and geopolitical competition with China.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798463190,
+   "articles": [
+    {
+     "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+     "link": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+     "link": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+     "source": "The Guardian World"
+    },
+    {
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina was turned back after arriving at the border in an attempt to re-enter the country. Authorities in Dhaka maintain that she will face arrest if she crosses into Bangladesh.",
+   "why": "The attempted return and threatened arrest of an ousted leader risks triggering substantial political volatility in Bangladesh.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798459200,
+   "articles": [
+    {
+     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "The UN aid coordination office warned that over 16 million people in Afghanistan will need humanitarian assistance in 2027. Of those, approximately 7.5 million face extreme and overlapping needs.",
+   "why": "Severe humanitarian shortfalls threaten the survival of millions amid ongoing economic and social collapse in Afghanistan.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798372800,
+   "articles": [
+    {
+     "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "Conflict, extreme weather, and reduced aid access are driving South Sudan toward widespread famine. Families face severe hunger as humanitarian organizations struggle to reach affected communities.",
+   "why": "Impending famine threatens widespread loss of life and structural disruption across South Sudan.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798468073,
+   "articles": [
+    {
+     "title": "MSF Sudan: Teams responds to Christmas Day drone strikes in Blue Nile State",
+     "link": "https://reliefweb.int/report/sudan/msf-sudan-teams-responds-christmas-day-drone-strikes-blue-nile-state",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Drone strikes hit a densely populated displacement camp in Blue Nile State on Christmas Day. The attack killed at least three people and injured more than 53.",
+   "why": "Direct military strikes on internally displaced civilians result in immediate casualties and exacerbate the regional humanitarian crisis.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "NPR World"
+   ],
+   "n_sources": 2,
+   "ts": 1798494877,
+   "articles": [
+    {
+     "title": "World reacts to US strikes on Cuba",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+     "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Protests have broken out globally following the US military strikes against Cuba. Many world leaders and demonstrators have reacted primarily with condemnation.",
+   "why": "Widespread international backlash threatens diplomatic alliances and strains international stability.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798463167,
+   "articles": [
+    {
+     "title": "World: Lives on the line as health funding falls short across the Eastern Mediterranean Region",
+     "link": "https://reliefweb.int/report/world/lives-line-health-funding-falls-short-across-eastern-mediterranean-region",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "The World Health Organization warned that health funding has fallen short across the Eastern Mediterranean Region as 2026 comes to a close.",
+   "why": "Systemic funding shortfalls in conflict-affected regions threaten the continuity of vital health services for millions.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798466846,
+   "articles": [
+    {
+     "title": "South Sudan: MSF halts all activities in Pieri, Jonglei state, due to insecurity and threat of clashes",
+     "link": "https://reliefweb.int/report/south-sudan/msf-halts-all-activities-pieri-jonglei-state-due-insecurity-and-threat-clashes",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Local",
+   "summary": "Médecins Sans Frontières suspended all operations at its primary healthcare facility in Pieri, Jonglei state. The suspension was triggered by rising insecurity and the threat of clashes.",
+   "why": "Halting medical services deprives an entire local population of primary healthcare amidst conflict.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798459200,
+   "articles": [
+    {
+     "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169080",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Global",
+   "summary": "The UN High Commissioner for Human Rights warned that growing persecution of LGBTIQ+ individuals poses a danger to broader society. The remarks emphasized that rising attacks undermine fundamental human rights universally.",
+   "why": "Targeted persecution signals a wider deterioration of human rights and institutional protections globally.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798495386,
+   "articles": [
+    {
+     "title": "Children face growing humanitarian needs as floods hit Ecuador",
+     "link": "https://reliefweb.int/report/ecuador/children-face-growing-humanitarian-needs-floods-hit-ecuador",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "National",
+   "summary": "Floods driven by El Niño in Ecuador are increasing the risk of disease and malnutrition among children. The conditions are also limiting access to safe water.",
+   "why": "Flooding directly jeopardizes public health and water access for vulnerable child populations in Ecuador.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798465205,
+   "articles": [
+    {
+     "title": "Haiti: Haïti : l'ONU débloque 7,5 millions de dollars pour les personnes qui fuient Carrefour, celles qui y restent et les communautés d'accueil du sud d'Haïti",
+     "link": "https://reliefweb.int/report/haiti/haiti-lonu-debloque-75-millions-de-dollars-pour-les-personnes-qui-fuient-carrefour-celles-qui-y-restent-et-les-communautes-daccueil-du-sud-dhaiti",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
+     "link": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The United Nations released $7.5 million to assist individuals fleeing or remaining in Carrefour, Haiti. The aid also supports host communities across southern Haiti.",
+   "why": "Emergency funding releases critical resources for populations displaced by instability in Haiti.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  }
+ ]
 }
