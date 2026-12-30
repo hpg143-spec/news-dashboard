@@ -1,4 +1,257 @@
 {
- "updated": "2026-12-30T13:23:46.542009Z",
- "events": []
+ "updated": "2026-12-30T21:01:58.390228Z",
+ "events": [
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798658514,
+   "articles": [
+    {
+     "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Regional",
+   "summary": "A proposed US remittance ban on Somalia threatens critical financial flows that totaled $3.13 billion in 2025.",
+   "why": "Cutting off foreign remittances would severely undermine Somalia's fragile economy and destabilize millions reliant on household financial aid.",
+   "impact": 7.2,
+   "under_radar": true,
+   "gap": 0.62
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798652788,
+   "articles": [
+    {
+     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Russia and Ukraine launched deadly strikes against each other ahead of a planned new year ceasefire. The strikes coincided with scheduled plans for a major prisoner exchange.",
+   "why": "Fatal escalations prior to agreed ceasefires and prisoner exchanges threaten fragile diplomatic openings and risk continued conflict expansion.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798655627,
+   "articles": [
+    {
+     "title": "Ukrainians hope for respite ahead of new year ceasefire",
+     "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Ukrainians anticipate a planned two-day new year ceasefire following deadly strikes traded between Russia and Ukraine.",
+   "why": "Temporary pauses in fighting offer temporary civilian relief but highlight the fragility of diplomatic pauses during active warfare.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 3,
+   "ts": 1798660200,
+   "articles": [
+    {
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+     "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Snap faces multimillion-dollar payout over youth addiction claims",
+     "link": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Snap agreed to pay up to $500 million in a US settlement regarding child safety and youth addiction claims. As part of the agreement, the company plans to introduce daily screen-time limits for teens in several states.",
+   "why": "The major settlement establishes legal and corporate precedents regarding social media liability for youth mental health and safety features.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.28
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798633231,
+   "articles": [
+    {
+     "title": "WHO Weekly Situation Update on Ongoing Health Emergency Events in South Sudan - Week #52, Date: 21 to 27 Dec 2026",
+     "link": "https://reliefweb.int/report/south-sudan/who-weekly-situation-update-ongoing-health-emergency-events-south-sudan-week-52-date-21-27-dec-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "The World Health Organization published a weekly situation report covering ongoing health emergency events in South Sudan and neighboring countries for late December 2026.",
+   "why": "Tracking regional health emergencies is essential for preventing cross-border disease outbreaks and managing healthcare crises in vulnerable nations.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798632185,
+   "articles": [
+    {
+     "title": "Nicaragua: Looming hurricane season raises displacement risk",
+     "link": "https://reliefweb.int/report/nicaragua/looming-hurricane-season-raises-displacement-risk",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "The UN Office for Disaster Risk Reduction reported on displacement risks in Central America tied to upcoming hurricane seasons following past impacts from Hurricanes Iota and Eta.",
+   "why": "Recurrent climate-driven disasters in Central America exacerbate displacement and put pressure on regional infrastructure and migration routes.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798629163,
+   "articles": [
+    {
+     "title": "WFP Haiti Country Brief, December 2026",
+     "link": "https://reliefweb.int/report/haiti/wfp-haiti-country-brief-december-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The World Food Programme published its December 2026 country brief for Haiti detailing aid operations conducted in November.",
+   "why": "WFP's operations are critical in Haiti amidst ongoing institutional collapse and widespread hunger.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798633987,
+   "articles": [
+    {
+     "title": "Sudan: Livelihoods, Labour and Market Integration Snapshot - North and South Kordofan States, December 2026",
+     "link": "https://reliefweb.int/report/sudan/sudan-livelihoods-labour-and-market-integration-snapshot-north-and-south-kordofan-states-december-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "REACH Initiative released a snapshot on livelihoods, labor, and market integration in North and South Kordofan States. The report notes that food insecurity persists in the region.",
+   "why": "Persistent food insecurity and disrupted market access in conflict-affected Sudanese states threaten regional stability and civilian survival.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798629264,
+   "articles": [
+    {
+     "title": "WFP Somalia Country Brief December 2026",
+     "link": "https://reliefweb.int/report/somalia/wfp-somalia-country-brief-december-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The World Food Programme released its Somalia Country Brief for December 2026 outlining ongoing food security issues and aid operations.",
+   "why": "Food insecurity remains a major humanitarian challenge in Somalia, necessitating ongoing international assistance.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798630514,
+   "articles": [
+    {
+     "title": "Cameroon Humanitarian Update - December 2026",
+     "link": "https://reliefweb.int/report/cameroon/cameroon-humanitarian-update-december-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Other",
+   "scale": "National",
+   "summary": "The UN Office for the Coordination of Humanitarian Affairs issued its Cameroon Humanitarian Update for December 2026.",
+   "why": "Regular humanitarian updates guide international aid delivery to conflict and disaster-affected populations in Cameroon.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  }
+ ]
 }
