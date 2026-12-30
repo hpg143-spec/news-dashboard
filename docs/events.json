@@ -1,331 +1,269 @@
 {
- "updated": "2026-12-29T21:42:17.514341Z",
+ "updated": "2026-12-30T03:56:01.162104Z",
  "events": [
   {
-   "pre": 13,
-   "tier": "primary",
-   "sources": [
-    "Al Jazeera",
-    "BBC World",
-    "NPR World",
-    "The Guardian World",
-    "UN News"
-   ],
-   "n_sources": 5,
-   "ts": 1798577578,
-   "articles": [
-    {
-     "title": "US military attack on Cuba violates international law says UN chief",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-     "source": "UN News"
-    },
-    {
-     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "UN Security Council members spar over US strike on Cuba, international law",
-     "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-     "source": "NPR World"
-    },
-    {
-     "title": "U.S. strike on Cuba draws global criticism",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "UN Secretary-General António Guterres condemned an early Monday US military attack on Cuba as a violation of international law. The strike prompted sharp criticism from China and Russia at an emergency UN Security Council meeting.",
-   "why": "A direct US military strike against Cuba marks a major escalation in geopolitical conflict with profound international legal and security ramifications.",
-   "impact": 8.0,
-   "under_radar": false,
-   "gap": 0.3
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "NPR World"
-   ],
-   "n_sources": 2,
-   "ts": 1798576966,
-   "articles": [
-    {
-     "title": "Why has Trump attacked Cuba now?",
-     "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-     "link": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
-     "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
-     "source": "NPR World"
-    },
-    {
-     "title": "Morning news brief",
-     "link": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "Western allies have stated that the US strike on Cuba violates international law.",
-   "why": "Allegations of international law violations by major powers strain multilateral alliances and heighten international security risks.",
-   "impact": 7.6,
-   "under_radar": true,
-   "gap": 0.56
-  },
-  {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798545600,
-   "articles": [
-    {
-     "title": "Security Council LIVE: US attack on Cuba",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "The UN Security Council convened an emergency debate concerning a US missile attack on Cuba. Secretary-General António Guterres emphasized to the council that the force of law must prevail over the law of force.",
-   "why": "Emergency Security Council debates signal acute international crisis and institutional friction over unilateral military strikes.",
-   "impact": 7.4,
-   "under_radar": true,
-   "gap": 0.64
-  },
-  {
-   "pre": 8,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1798570659,
-   "articles": [
-    {
-     "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-     "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-     "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Global",
-   "summary": "UK official Burnham stated that the UK cannot support US strikes on Cuba while questioning the evidence behind the attack. In contrast, China and Russia firmly allied with Havana as ministers called for de-escalation.",
-   "why": "Divergence among Western allies and firm pushback from rival superpowers heighten diplomatic fractures surrounding the military action in Cuba.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
    "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798545600,
-   "articles": [
-    {
-     "title": "Sudan: WFP reaches fewer people as funding falls short",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "Severe funding shortfalls compelled the UN World Food Programme to cut assistance to 900,000 people in war-torn Sudan last month. The aid reductions impacted populations living in zones facing famine risks.",
-   "why": "Halting emergency food rations to hundreds of thousands in an active war zone directly triggers catastrophic famine conditions.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.62
-  },
-  {
-   "pre": 5,
    "tier": "wire",
    "sources": [
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1798506107,
+   "ts": 1798508470,
    "articles": [
     {
-     "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-     "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
+     "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+     "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "Congressional Democrats are pushing a war powers measure following US strikes on Cuba ordered by President Trump. Lawmakers expressed dissatisfaction with the administration's rationale and threatened to restrict military funding.",
+   "why": "Direct military strikes against Cuba represent a major escalation in geopolitical conflict and a constitutional dispute over war powers.",
+   "impact": 7.6,
+   "under_radar": true,
+   "gap": 0.66
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798588800,
+   "articles": [
+    {
+     "title": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "President Trump stated that the US is 'not fighting very much, just hanging around' in the conflict with Iran. He claimed Iran is waiting for Democratic retribution threats following the party taking Congress on January 3.",
+   "why": "Active conflict involving the US and Iran directly shapes global security, energy markets, and domestic legislative authority.",
+   "impact": 7.4,
+   "under_radar": true,
+   "gap": 0.64
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798543355,
+   "articles": [
+    {
+     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
    "scale": "Regional",
-   "summary": "The US hit a Cuban military base in an early Monday morning strike. The action follows severed ties and prompts questions over subsequent diplomatic and military developments.",
-   "why": "Direct military strikes on foreign sovereign military installations dramatically elevate regional geopolitical instability.",
+   "summary": "The UN humanitarian chief raised alarm over casualties and thousands of people fleeing fighting in Sudan near the Ethiopian border. Officials warned of rising risks of a cross-border conflict.",
+   "why": "Spillover of the Sudanese civil war into neighboring Ethiopia risks regional destabilization across the Horn of Africa.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798590779,
+   "articles": [
+    {
+     "title": "South Sudan - Key Message Update: Famine projected in three areas of Jonglei; risk of Famine persists in neighboring areas, November 2026 - May 2027",
+     "link": "https://reliefweb.int/report/south-sudan/south-sudan-key-message-update-famine-projected-three-areas-jonglei-risk-famine-persists-neighboring-areas-november-2026-may-2027",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "The Famine Early Warning System Network projects famine in three areas of Jonglei, South Sudan, between November 2026 and May 2027. It notes that the risk of famine also persists in neighboring areas.",
+   "why": "Projected famine indicates imminent catastrophic loss of life and severe humanitarian failure across multiple administrative areas.",
    "impact": 6.6,
    "under_radar": true,
    "gap": 0.56
   },
   {
    "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798459200,
-   "articles": [
-    {
-     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "The UN aid coordination office warned that over 16 million people in Afghanistan are projected to need humanitarian assistance in 2027. Among them, 7.5 million individuals are expected to face extreme, overlapping needs.",
-   "why": "Massive aid dependence illustrates the enduring structural collapse affecting civilian livelihoods across Afghanistan.",
-   "impact": 6.4,
-   "under_radar": true,
-   "gap": 0.54
-  },
-  {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "ReliefWeb"
-   ],
-   "n_sources": 1,
-   "ts": 1798569385,
-   "articles": [
-    {
-     "title": "DR Congo: Ebola Outbreak, DRC and Region, Situation Report #16 (December 29, 2026)",
-     "link": "https://reliefweb.int/report/democratic-republic-congo/ebola-outbreak-drc-and-region-situation-report-16-december-29-2026",
-     "source": "ReliefWeb"
-    },
-    {
-     "title": "DR Congo: Les porteurs de messages au cœur de la riposte à Ebola",
-     "link": "https://reliefweb.int/report/democratic-republic-congo/les-porteurs-de-messages-au-coeur-de-la-riposte-ebola",
-     "source": "ReliefWeb"
-    },
-    {
-     "title": "DR Congo: Trusted messengers at the heart of the Ebola response",
-     "link": "https://reliefweb.int/report/democratic-republic-congo/trusted-messengers-heart-ebola-response",
-     "source": "ReliefWeb"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Regional",
-   "summary": "The International Medical Corps issued a situation report on an ongoing Ebola outbreak declared in the Democratic Republic of the Congo on May 15. The response highlights community messengers assisting in containment efforts across the country and region.",
-   "why": "Ebola outbreaks carry severe mortality risks and threaten regional healthcare systems if containment efforts fail.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798580072,
-   "articles": [
-    {
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A US strike on a Havana shipyard has caused uncertainty among Cubans regarding future developments.",
-   "why": "Direct military strikes on sovereign infrastructure disrupt civilian life and increase the risk of wider escalation.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798420422,
-   "articles": [
-    {
-     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-     "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A crowd crush at a Tiakola concert at the Ngoa-Ekelle military stadium in Cameroon resulted in 21 deaths. Organisers were detained after authorities noted attendance vastly exceeded the venue's capacity.",
-   "why": "Mass casualty events caused by overcrowding expose fatal lapses in venue regulation and event safety management.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 6,
    "tier": "wire",
    "sources": [
     "BBC World",
-    "DW"
+    "DW",
+    "NPR World"
    ],
-   "n_sources": 2,
-   "ts": 1798547040,
+   "n_sources": 3,
+   "ts": 1798596427,
    "articles": [
     {
-     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-     "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     },
     {
-     "title": "Hasina's failed return poses a dilemma for India",
-     "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-xml-mrss",
+     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "link": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-xml-mrss",
      "source": "DW"
+    },
+    {
+     "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "source": "NPR World"
     }
    ],
    "skip": false,
    "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Hasina's failed homecoming has exposed India's risky bet on the Awami League. The development is straining diplomatic ties between India and Dhaka.",
-   "why": "Diplomatic friction between India and Bangladesh threatens regional political stability and strategic alignments in South Asia.",
+   "summary": "An eleven-year-old boy recognized by the Dalai Lama in 2023 was enthroned as Mongolia's highest Buddhist leader. The enthronement drew criticism from the Chinese government.",
+   "why": "The succession of Tibetan and Mongolian Buddhist leaders is a major flashpoint for regional diplomacy and Chinese sovereignty disputes.",
+   "impact": 6.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798587105,
+   "articles": [
+    {
+     "title": "Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)",
+     "link": "https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The UN Secretary-General addressed a Security Council meeting focused on Cuba. The remarks provided an introduction to the convened council members in New York.",
+   "why": "A dedicated UN Security Council meeting on Cuba indicates severe escalation in international diplomatic tensions and potential conflict.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1798562673,
+   "articles": [
+    {
+     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+     "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+     "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Finnish President Alexander Stubb reported that Russian President Vladimir Putin issued a rare apology regarding a downed Russian missile incursion. Stubb emphasized the rarity of such an acknowledgment.",
+   "why": "A direct military incursion into a NATO member state and a subsequent apology from Moscow indicates high-stakes border tensions.",
    "impact": 5.8,
    "under_radar": false,
-   "gap": 0.38
+   "gap": 0.28
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798588868,
+   "articles": [
+    {
+     "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+     "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Mahamid Arabs fleeing Niger have increased security and social tensions along the border with Nigeria. Border communities are balancing security concerns with family connections and local commerce.",
+   "why": "Cross-border refugee flows along fragile borders can inflame ethnic tensions and overwhelm local security forces.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798582494,
+   "articles": [
+    {
+     "title": "World: Spain reinforces its commitment to ending female genital mutilation with multi-year funding",
+     "link": "https://reliefweb.int/report/world/spain-reinforces-its-commitment-ending-female-genital-mutilation-multi-year-funding",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Global",
+   "summary": "The Government of Spain reaffirmed its commitment to ending female genital mutilation through multi-year funding to the UNFPA.",
+   "why": "Multi-year funding commitments are critical for sustaining international programs fighting human rights abuses against women and girls.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798573986,
+   "articles": [
+    {
+     "title": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
+     "link": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Other",
+   "scale": "National",
+   "summary": "OCHA released an infographic detailing the humanitarian response in the Syrian Arab Republic spanning January to November 2026.",
+   "why": "It documents ongoing aid delivery and critical humanitarian shortfalls in a protracted conflict zone.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
   },
   {
    "pre": 7,
@@ -345,11 +283,11 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Organizations 3iS and Blumont published a forecast assessment on forced displacement trends in Colombia for 2026.",
-   "why": "Displacement projections are vital for planning civilian protection and allocating emergency aid in ongoing conflict areas.",
-   "impact": 5.6,
+   "summary": "Organizations 3iS and Blumont released an assessment forecasting forced displacement trends across Colombia for 2026.",
+   "why": "Forced displacement projections inform state planning and humanitarian preparations amid ongoing internal armed conflicts.",
+   "impact": 4.6,
    "under_radar": false,
-   "gap": 0.46
+   "gap": 0.36
   },
   {
    "pre": 7,
@@ -358,291 +296,22 @@
     "ReliefWeb"
    ],
    "n_sources": 1,
-   "ts": 1798553672,
+   "ts": 1798586091,
    "articles": [
     {
-     "title": "Mozambique – Escalating violence and new displacements Niassa: Flash Update, as of 28 December 2026",
-     "link": "https://reliefweb.int/report/mozambique/mozambique-escalating-violence-and-new-displacements-niassa-flash-update-28-december-2026",
+     "title": "Niger : Mécanisme de Réponse Rapide (RRM) - Aperçu novembre 2026",
+     "link": "https://reliefweb.int/report/niger/niger-mecanisme-de-reponse-rapide-rrm-apercu-novembre-2026",
      "source": "ReliefWeb"
     }
    ],
    "skip": false,
-   "category": "Security",
+   "category": "Other",
    "scale": "National",
-   "summary": "The UN Office for the Coordination of Humanitarian Affairs issued a flash update on escalating violence and new displacement in Niassa, Mozambique. The notice is based on reporting from INGD Niassa as of December 28, 2026.",
-   "why": "Spreading violence and fresh civilian displacements indicate worsening conflict dynamics in northern Mozambique.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798411074,
-   "articles": [
-    {
-     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-     "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Regional",
-   "summary": "Record Himalayan snow and rain linked to El Niño have left at least 12 people dead within 48 hours. The precipitation has heightened the threat of landslides and avalanches across the region.",
-   "why": "Extreme weather driven by regional climate patterns threatens lives and critical mountain transportation routes.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798442127,
-   "articles": [
-    {
-     "title": "Japan executes man who stabbed 19 people to death in a care home",
-     "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Japan executed two men, including an individual convicted of stabbing 19 people to death at a care home. The crime was among the deadliest mass killings in the nation's history.",
-   "why": "The carrying out of capital punishment represents an irreversible judicial action concluding a major national criminal case.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798551292,
-   "articles": [
-    {
-     "title": "US strike on Havana in maps and images",
-     "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Satellite imagery shows that at least one building was almost entirely destroyed during a US strike on Havana.",
-   "why": "Objective visual confirmation of destruction validates physical strike impacts and the scope of military operations.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "ReliefWeb"
-   ],
-   "n_sources": 1,
-   "ts": 1798573986,
-   "articles": [
-    {
-     "title": "Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]",
-     "link": "https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar",
-     "source": "ReliefWeb"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "The UN Office for the Coordination of Humanitarian Affairs published an infographic overview documenting the humanitarian response in Syria from January through November 2026.",
-   "why": "Official tracking data records aid delivery benchmarks and sustained vulnerability across conflict zones in Syria.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "ReliefWeb"
-   ],
-   "n_sources": 1,
-   "ts": 1798554262,
-   "articles": [
-    {
-     "title": "Ukraine: Humanitarian Response and Funding Snapshot (November 2026)",
-     "link": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-response-and-funding-snapshot-november-2026",
-     "source": "ReliefWeb"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "The UN Office for the Coordination of Humanitarian Affairs released a funding snapshot and humanitarian response update for Ukraine covering November 2026.",
-   "why": "Aid and funding reports measure the financial viability of sustaining relief operations for millions affected by war in Ukraine.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798545600,
-   "articles": [
-    {
-     "title": "Haitians want ‘future with hope’: UN deputy chief",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "The UN Deputy Secretary-General reaffirmed solidarity with Haiti and appealed for stability following an official visit. The Caribbean nation continues to experience an ongoing security, political, and humanitarian crisis.",
-   "why": "Sustained international attention highlights the governance collapse and humanitarian distress persisting in Haiti.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798459200,
-   "articles": [
-    {
-     "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169080",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "Global",
-   "summary": "The UN High Commissioner for Human Rights warned that mounting persecution of LGBTIQ+ people poses a danger to society as a whole. The statement called attention to rising attacks targeting sexual and gender minorities.",
-   "why": "Systemic attacks on marginalized populations signal deteriorating human rights protections and rule-of-law standards globally.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "ReliefWeb"
-   ],
-   "n_sources": 1,
-   "ts": 1798562390,
-   "articles": [
-    {
-     "title": "Venezuela 5W - Presencia Operativa Humanitaria 2026 - ¿Quién hace qué, dónde, cuándo y para quién? (Al 30 de noviembre de 2026)",
-     "link": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-5w-presencia-operativa-humanitaria-2026-quien-hace-que-donde-cuando-y-para-quien-al-30-de-noviembre-de-2026",
-     "source": "ReliefWeb"
-    },
-    {
-     "title": "Venezuela: Humanitarian Response - Who does what, where, when and for whom? (As of 30 November 2026)",
-     "link": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-humanitarian-response-who-does-what-where-when-and-whom-30-november-2026",
-     "source": "ReliefWeb"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "The UN Office for the Coordination of Humanitarian Affairs released an operational presence report detailing organizational response activities in Venezuela as of November 30, 2026.",
-   "why": "Operational presence registries track institutional coverage and identify critical aid gaps in complex emergency settings.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798552350,
-   "articles": [
-    {
-     "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-     "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "Four people, including a Ukrainian pilot, died in a plane crash near an airport in Nigeria. Authorities confirmed that one survivor was recovered.",
-   "why": "Fatal aviation incidents require regulatory review to ensure air transport safety standards are maintained.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798554461,
-   "articles": [
-    {
-     "title": "One dead and five injured after California Sikh temple shooting",
-     "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "One person was killed and five others were injured in an isolated shooting at a California Sikh temple. Police stated there is no evidence indicating the Sikh community was intentionally targeted.",
-   "why": "Fatal violence at places of worship raises urgent public safety concerns and demands prompt investigation to prevent community panic.",
+   "summary": "Multiple humanitarian organizations and the Government of Niger released the November 2026 overview for the Rapid Response Mechanism in Niger.",
+   "why": "Monitoring rapid response data tracks displacement and emergency humanitarian delivery in conflict-affected regions.",
    "impact": 4.2,
    "under_radar": false,
    "gap": 0.32
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798569235,
-   "articles": [
-    {
-     "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-     "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Regional",
-   "summary": "Severe storms have killed three people and left parts of the eastern US coping with power outages and flooded roads. Meanwhile, the West Coast is preparing for additional severe weather.",
-   "why": "Successive severe weather systems disrupt critical utility infrastructure and create life safety hazards across multiple states.",
-   "impact": 4.0,
-   "under_radar": false,
-   "gap": 0.3
   }
  ]
 }
