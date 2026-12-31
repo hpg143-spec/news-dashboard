@@ -1,4 +1,848 @@
 {
- "updated": "2026-12-31T01:27:58.383277Z",
- "events": []
+ "updated": "2026-12-31T09:57:45.838461Z",
+ "events": [
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798545600,
+   "articles": [
+    {
+     "title": "Security Council LIVE: US attack on Cuba",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "The UN Security Council convened an emergency debate following a US missile attack on Cuba. Secretary-General António Guterres stated that the force of law must prevail over the law of force.",
+   "why": "Direct US military strikes against Cuba represent an extraordinary escalation with potential global diplomatic and security ramifications.",
+   "impact": 8.4,
+   "under_radar": true,
+   "gap": 0.74
+  },
+  {
+   "pre": 9,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1798705320,
+   "articles": [
+    {
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "US: Trump signs bill banning Chinese cars until 2042",
+     "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+     "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Global",
+   "summary": "President Trump signed legislation prohibiting the sale of Chinese cars in the United States until at least 2042. The ban represents a major regulatory shift driven by concerns over national security and domestic employment.",
+   "why": "A multi-decade prohibition fundamentally reshapes the global automotive supply chain, trade relations, and market access.",
+   "impact": 7.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798545600,
+   "articles": [
+    {
+     "title": "Sudan: WFP reaches fewer people as funding falls short",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "Funding constraints compelled the World Food Programme to cut food aid to 900,000 individuals across war-torn Sudan last month. Reductions affected populations living in zones facing the risk of famine.",
+   "why": "Cutting critical food rations to hundreds of thousands directly heightens the risk of mass starvation in conflict zones.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798660743,
+   "articles": [
+    {
+     "title": "Watch: On the ground in Cuba after US strikes",
+     "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The United States conducted strikes on a warehouse at the Port of Havana, asserting it was an attack drone facility.",
+   "why": "Direct US military strikes inside Cuban territory represent a severe escalation in regional geopolitical tensions.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798631024,
+   "articles": [
+    {
+     "title": "What reasons are US leaders giving for Cuba strikes?",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "President Trump announced that the United States struck a naval facility in Havana following days of military anticipation.",
+   "why": "Direct military strikes against a sovereign naval base mark a profound shift in US-Cuba relations and international law.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798632000,
+   "articles": [
+    {
+     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "An Ebola outbreak in the Democratic Republic of the Congo has surpassed 14,000 confirmed cases and 7,184 deaths across eight provinces. The figures were confirmed by Congolese health authorities.",
+   "why": "A massive death toll and wide provincial spread mark an exceptionally severe public health crisis.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798659184,
+   "articles": [
+    {
+     "title": "World: ACNUR insta a actuar: aunque las llegadas por mar disminuyen, las muertes aumentan en algunos lugares",
+     "link": "https://reliefweb.int/report/world/acnur-insta-actuar-aunque-las-llegadas-por-mar-disminuyen-las-muertes-aumentan-en-algunos-lugares",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Global",
+   "summary": "UNHCR issued an urgent call to action, reporting that while sea arrivals are falling, migrant deaths are rising in several regions.",
+   "why": "Rising sea fatalities despite lower crossing volumes highlight increasingly perilous migration routes and urgent search-and-rescue gaps.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798672696,
+   "articles": [
+    {
+     "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+     "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Russia launched a major missile and drone strike against Ukraine just before the scheduled start of a holiday ceasefire. The assault took place despite diplomatic statements suggesting Russian interest in ending the conflict.",
+   "why": "Large-scale strikes immediately prior to a planned ceasefire undermine diplomatic negotiations and cause substantial physical devastation.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798678635,
+   "articles": [
+    {
+     "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+     "link": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "State",
+   "summary": "A federal judge rejected an injunction request by Google, Meta, and TikTok challenging a California statute targeting youth social media use. The decision allows state prohibitions on psychologically exploitative features to take effect on January 1.",
+   "why": "The ruling establishes an enforceable regulatory precedent that compels major social media platforms to redesign features for minor users.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798627655,
+   "articles": [
+    {
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Tech & Science",
+   "scale": "Global",
+   "summary": "Google reported that cutting-edge AI code was stolen during a Christmas cyber-attack. The incident is part of a broader wave of breaches associated with advanced AI systems.",
+   "why": "The theft of proprietary frontier AI code poses major intellectual property and cybersecurity risks across the tech sector.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798632000,
+   "articles": [
+    {
+     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A senior UN official reaffirmed the organization's continued support for Lebanon ahead of the withdrawal of its long-standing peacekeeping force. The mission had operated in the country for decades.",
+   "why": "The departure of a long-standing UN peacekeeping mission alters the security architecture in an already volatile region.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798699782,
+   "articles": [
+    {
+     "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A temporary New Year ceasefire between Russia and Ukraine appears to be holding following deadly strikes by both sides. The truce is scheduled to remain in place until the evening of 1 January.",
+   "why": "Even brief ceasefires between major warring nations test operational restraint and offer temporary relief from active hostilities.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798653726,
+   "articles": [
+    {
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The owner of Snapchat agreed to a settlement of up to $500 million regarding child safety allegations in the United States. Under the agreement, the company will introduce features such as daily screen-time limits for teenagers in certain states.",
+   "why": "A substantial financial penalty coupled with mandatory product modifications drives industry-wide compliance in youth digital safety.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798679769,
+   "articles": [
+    {
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "A local bishop reported that more than 30 Christians were beheaded during recent attacks in Mozambique. The violent assaults have prompted widespread diplomatic condemnation internationally.",
+   "why": "Mass atrocities against religious communities represent severe human rights violations and indicate escalating regional insurgent violence.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798706133,
+   "articles": [
+    {
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Residents in Havana expressed apprehension about the future following United States airstrikes in Cuba. While citizens desire improved conditions, many question whether foreign military strikes will provide relief.",
+   "why": "Direct military strikes against a sovereign state heighten regional security risks and compound humanitarian strain for the local population.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798682719,
+   "articles": [
+    {
+     "title": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan",
+     "link": "https://reliefweb.int/report/sudan/msf-sudan-teams-adapt-medical-activities-insecurity-intensifies-eastern-sudan",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "Médecins Sans Frontières is adapting its medical operations as frontlines shift and insecurity intensifies across eastern Sudan.",
+   "why": "Shifting frontlines jeopardize humanitarian access and cut off critical medical care for civilian populations during war.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798681959,
+   "articles": [
+    {
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Australian supermarket operator Woolworths stated that a cyber-attack cost the company $647 million. The incident previously forced the retailer to take its website offline after hackers breached its systems.",
+   "why": "Massive financial losses from retail cyber intrusions highlight escalating commercial and systemic risks to critical supply chain infrastructure.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798701250,
+   "articles": [
+    {
+     "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+     "link": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "The ongoing war in Sudan continues into 2027, diminishing hopes for national unity. Displaced families remain unable to return home, reopen their businesses, or send their children to school.",
+   "why": "Protracted conflict continues to destabilize the nation, destroying livelihoods and delaying basic societal recovery.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798647132,
+   "articles": [
+    {
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Cuban President Miguel Díaz-Canel declared that Cuba will not yield following a United States military strike on a Havana shipyard. The remarks were delivered two days after the attack took place.",
+   "why": "Formal defiance by state leadership after foreign military action signals potential escalation in bilateral confrontation.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798545600,
+   "articles": [
+    {
+     "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "More than 450,000 people have been displaced across Yemen since early August, including over 53,000 in a recent three-week span. The data was reported by the UN migration agency.",
+   "why": "Rapid mass displacement severely deepens an ongoing acute humanitarian emergency.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798682281,
+   "articles": [
+    {
+     "title": "Urgent evacuation of patients as airstrikes damage Mokha General Hospital in Yemen",
+     "link": "https://reliefweb.int/report/yemen/urgent-evacuation-patients-airstrikes-damage-mokha-general-hospital-yemen",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Patients were urgently evacuated after airstrikes caused damage to Mokha General Hospital in Yemen. Médecins Sans Frontières expressed deep concern following the attack.",
+   "why": "Attacks on operational hospitals destroy scarce medical infrastructure and violate international humanitarian protections for healthcare facilities.",
+   "impact": 5.4,
+   "under_radar": false,
+   "gap": 0.44
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798698761,
+   "articles": [
+    {
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone attack targeting a hotel in Gedaref, Sudan. The strike occurred alongside reports of several other explosions across the city.",
+   "why": "Targeted strikes in urban centers highlight expanding zones of combat and the perilous environment for journalists documenting the war.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798699732,
+   "articles": [
+    {
+     "title": "Former Liberia vice-president ordered back to prison over drug charges",
+     "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "A former vice-president of Liberia has been ordered to return to prison in connection with drug charges. The action comes amid an expanded national enforcement effort against cocaine trafficking following major 2026 seizures.",
+   "why": "The imprisonment of a former top executive demonstrates an intensified domestic enforcement campaign against high-level narcotics networks.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798684019,
+   "articles": [
+    {
+     "title": "Somalia Nutrition Response Highlights 2026 (January - November 2026)",
+     "link": "https://reliefweb.int/report/somalia/somalia-nutrition-response-highlights-2026-january-november-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "UNICEF and the Nutrition Cluster documented the nutrition response highlights in Somalia from January through November 2026.",
+   "why": "Tracking malnutrition interventions is essential to preventing child mortality and addressing chronic food insecurity in Somalia.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798619119,
+   "articles": [
+    {
+     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+     "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "South Korea is set to complete a year with zero foreign adoptions for the first time in 70 years. Since the 1950s, the country has sent approximately 170,000 children and infants abroad for adoption.",
+   "why": "It marks a historic shift in national child welfare policy and demographics after seven decades of international adoptions.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
+  },
+  {
+   "pre": 9,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "DW",
+    "The Guardian World",
+    "The Hindu National"
+   ],
+   "n_sources": 5,
+   "ts": 1798709880,
+   "articles": [
+    {
+     "title": "Dozens feared dead after avalanche buries Kashmir village",
+     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+     "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+     "link": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+     "link": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "About 60 feared dead in Kashmir avalanche amid heaviest snowfall in decades",
+     "link": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Local",
+   "summary": "An avalanche has buried a village in India-administered Kashmir, leaving dozens feared dead. Rescue teams are working to reach the site, though official casualty figures remain unconfirmed.",
+   "why": "The disaster threatens significant loss of life in the affected local community.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": -0.02
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798685359,
+   "articles": [
+    {
+     "title": "Peru: Lluvias intensas e inundaciones asociadas al Fenómeno El Niño en Perú - Reporte de situación N.º 2 (30 de diciembre de 2026)",
+     "link": "https://reliefweb.int/report/peru/lluvias-intensas-e-inundaciones-asociadas-al-fenomeno-el-nino-en-peru-reporte-de-situacion-no-2-30-de-diciembre-de-2026",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "Heavy Rains and Floods Associated with the El Niño Phenomenon in Peru - Situation Report No. 2 December 30th, 2026)",
+     "link": "https://reliefweb.int/report/peru/heavy-rains-and-floods-associated-el-nino-phenomenon-peru-situation-report-no-2-december-30th-2026",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "Paraguay: Fuertes lluvias e inundaciones asociadas a El Niño en Paraguay - Informe de situación N.º5 (29 de diciembre de 2026)",
+     "link": "https://reliefweb.int/report/paraguay/paraguay-fuertes-lluvias-e-inundaciones-asociadas-el-nino-en-paraguay-informe-de-situacion-no5-29-de-diciembre-de-2026",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "Paraguay: Heavy Rainfall and Flooding Linked to El Niño in Paraguay - Situation Report No. 5 (December 29th, 2026)",
+     "link": "https://reliefweb.int/report/paraguay/paraguay-heavy-rainfall-and-flooding-linked-el-nino-paraguay-situation-report-no-5-december-29th-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "Regional",
+   "summary": "Heavy rains and flooding associated with the El Niño phenomenon have impacted Peru, including the rising of the Piura River.",
+   "why": "El Niño-driven flooding regularly causes infrastructure destruction, agricultural losses, and population displacement in South America.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1798710480,
+   "articles": [
+    {
+     "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
+     "link": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "The Czech government is considering restrictions on nighttime alcohol sales to reduce thousands of annual alcohol-related deaths. The proposal faces internal disagreement within the government.",
+   "why": "A national restriction on alcohol sales would alter public health outcomes and commercial practices in a country with high consumption rates.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798705639,
+   "articles": [
+    {
+     "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+     "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "Nigerian musician Seyi Vibez apologized after failing to appear at a concert, which triggered a deadly rampage. The incident is one of several fatal crowd events that have occurred in Nigeria during the festive season.",
+   "why": "Fatal civil unrest at public venues underscores recurrent deficiencies in event safety management and public order enforcement.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798687712,
+   "articles": [
+    {
+     "title": "Data for Afghanistan: Latest Poverty Lines by Afghanistan Provinces, November 2026",
+     "link": "https://reliefweb.int/report/afghanistan/data-afghanistan-latest-poverty-lines-afghanistan-provinces-november-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Data for Afghanistan has released estimated provincial poverty lines for November 2026.",
+   "why": "Provincial poverty metrics are vital for tracking severe humanitarian needs and targeting international aid distribution.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798687289,
+   "articles": [
+    {
+     "title": "Data for Afghanistan: Afghanistan Consumer Price Index (CPI) Report — November 2026",
+     "link": "https://reliefweb.int/report/afghanistan/data-afghanistan-afghanistan-consumer-price-index-cpi-report-november-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "According to the Data for Afghanistan report for November 2026, overall prices declined.",
+   "why": "Inflation and deflation dynamics directly reflect household purchasing power and economic stability in Afghanistan.",
+   "impact": 4.4,
+   "under_radar": false,
+   "gap": 0.34
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798688927,
+   "articles": [
+    {
+     "title": "Myanmar Health Cluster Bulletin November-December 2026",
+     "link": "https://reliefweb.int/report/myanmar/myanmar-health-cluster-bulletin-november-december-2026",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "National",
+   "summary": "The World Health Organization and the Health Cluster released the health bulletin for Myanmar covering November to December 2026.",
+   "why": "It monitors ongoing health vulnerabilities and humanitarian medical responses in conflict-affected Myanmar.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798630230,
+   "articles": [
+    {
+     "title": "Resident investigated after eight killed in German building collapse",
+     "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Local",
+   "summary": "A German building collapse resulted in the deaths of eight people, including a seven-year-old girl. Police are investigating a resident and reviewing footage showing a glow in the structure prior to the collapse.",
+   "why": "The incident resulted in multiple fatalities and a potential criminal investigation into the destruction of a residential building.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  }
+ ]
 }
