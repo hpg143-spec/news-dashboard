@@ -1,26 +1,20 @@
 {
- "updated": "2027-01-01T10:24:59.759100Z",
+ "updated": "2027-01-01T19:10:17.806193Z",
  "events": [
   {
-   "pre": 9,
+   "pre": 8,
    "tier": "wire",
    "sources": [
     "BBC World",
-    "DW",
     "The Guardian World"
    ],
-   "n_sources": 3,
+   "n_sources": 2,
    "ts": 1798712825,
    "articles": [
     {
      "title": "Trump signs legislation to ban Chinese cars from US market",
      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
-    },
-    {
-     "title": "US: Trump signs bill banning Chinese cars until 2042",
-     "link": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
     },
     {
      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
@@ -31,11 +25,11 @@
    "skip": false,
    "category": "Economy",
    "scale": "Global",
-   "summary": "President Trump signed legislation prohibiting Chinese car sales in the US market until at least 2042. The measure follows national security and employment concerns and marks a major intervention in the motor industry.",
-   "why": "A multi-decade prohibition of Chinese vehicles fundamentally reshapes global automotive supply lines, electric vehicle adoption, and US-China trade.",
+   "summary": "President Trump signed legislation prohibiting Chinese car sales in the United States until at least 2042. The decision was driven by stated concerns regarding national security and domestic jobs.",
+   "why": "A multi-decade prohibition fundamentally reshapes the global automotive industry and sharpens US-China trade friction.",
    "impact": 7.4,
-   "under_radar": false,
-   "gap": 0.44
+   "under_radar": true,
+   "gap": 0.54
   },
   {
    "pre": 8,
@@ -61,51 +55,33 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Global",
-   "summary": "Iran warned it is prepared for conflict following reports that the US president discussed resuming major combat operations. Global oil prices rose over 6% in response to the reports of potential US strikes.",
-   "why": "Potential military escalation between the US and Iran risks widespread regional warfare and triggers immediate instability in global energy markets.",
+   "summary": "Iran announced it is prepared for conflict after reports that US President Trump discussed resuming major combat operations. The development prompted crude oil prices to surge by more than 6%.",
+   "why": "Direct military escalation between the US and Iran threatens global energy markets and broad regional stability.",
    "impact": 7.2,
    "under_radar": true,
    "gap": 0.52
   },
   {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798632000,
-   "articles": [
-    {
-     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "National",
-   "summary": "Congolese health authorities reported that an Ebola outbreak across eight provinces has exceeded 14,000 confirmed cases and 7,184 deaths.",
-   "why": "A major surge in Ebola casualties threatens regional healthcare infrastructure and carries high risks of mortality and potential cross-border transmission.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 9,
+   "pre": 10,
    "tier": "wire",
    "sources": [
+    "Al Jazeera",
     "BBC World",
     "DW",
     "The Guardian World"
    ],
-   "n_sources": 3,
-   "ts": 1798792620,
+   "n_sources": 4,
+   "ts": 1798813007,
    "articles": [
     {
      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
+    },
+    {
+     "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+     "source": "Al Jazeera"
     },
     {
      "title": "US raises tariffs on Canadian vehicles, auto parts",
@@ -121,35 +97,35 @@
    "skip": false,
    "category": "Economy",
    "scale": "Regional",
-   "summary": "The United States has escalated trade tensions by raising tariffs on Canadian vehicles and auto parts to 35%. Experts warn the measure could disrupt North America's automotive sector, the second-largest globally.",
-   "why": "Significant tariffs on North American automotive supply chains threaten cross-border manufacturing, vehicle prices, and trade stability.",
-   "impact": 6.6,
+   "summary": "The US has increased tariffs on Canadian vehicles and automotive components. Experts state the tariffs could disrupt the North American automotive sector, the world's second-largest.",
+   "why": "Significant disruptions to integrated North American supply chains could impact millions of jobs and cross-border trade dynamics.",
+   "impact": 6.8,
    "under_radar": false,
-   "gap": 0.36
+   "gap": 0.28
   },
   {
-   "pre": 7,
-   "tier": "primary",
+   "pre": 5,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1798718400,
+   "ts": 1798823558,
    "articles": [
     {
-     "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
-     "source": "UN News"
+     "title": "Inside Havana shipyard targeted by US strikes",
+     "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "The UN humanitarian coordination office reported that escalating violence in Gedaref state in eastern Sudan is causing civilian casualties and driving further displacement.",
-   "why": "The spread of violence into eastern Sudan worsens an already catastrophic national displacement and humanitarian crisis.",
-   "impact": 6.2,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A Cuban military facility and naval shipyard in Havana were destroyed following a recent US strike.",
+   "why": "Direct US military action against Cuban state infrastructure represents a major escalation in bilateral tensions.",
+   "impact": 6.8,
    "under_radar": true,
-   "gap": 0.52
+   "gap": 0.58
   },
   {
    "pre": 7,
@@ -169,11 +145,89 @@
    "skip": false,
    "category": "Health",
    "scale": "Global",
-   "summary": "UNHCR reported that at least 4,400 refugees and migrants died or went missing across six major maritime routes this year, averaging nearly 90 per week. The agency noted these fatalities occurred despite a decrease in total maritime crossings.",
-   "why": "Rising fatality rates despite fewer sea crossings highlight increasing hazards and failing protection mechanisms along global migration corridors.",
-   "impact": 6.2,
+   "summary": "UNHCR reported that at least 4,400 refugees and migrants went missing or died across six maritime routes this year. The agency highlighted an increase in sea fatalities despite an overall drop in attempted crossings.",
+   "why": "Higher fatality rates despite reduced migration flows indicate increasingly dangerous routes and inadequate maritime rescue operations.",
+   "impact": 6.6,
    "under_radar": true,
-   "gap": 0.52
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798722186,
+   "articles": [
+    {
+     "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+     "link": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "The International Atomic Energy Agency reported that Ukraine's Zaporizhzhya Nuclear Power Plant lost off-site power twice in one week.",
+   "why": "Loss of external power to a major nuclear facility elevates the risk of severe nuclear accidents affecting widespread populations.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798821382,
+   "articles": [
+    {
+     "title": "Trump revives anti-communist Cold War law",
+     "link": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+     "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "President Trump revived a rarely invoked Cold War-era anti-communist statute, framing it as a national security measure. Critics have raised alarms that the move could be utilized to suppress domestic political dissent and free speech.",
+   "why": "Applying Cold War legal authorities to modern domestic politics risks civil liberty rollbacks and legal challenges.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.44
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798718586,
+   "articles": [
+    {
+     "title": "Middle East respiratory syndrome (MERS) - China",
+     "link": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Global",
+   "summary": "The World Health Organization published updated disease outbreak information regarding Middle East respiratory syndrome (MERS) in China.",
+   "why": "The emergence or detection of high-consequence respiratory pathogens like MERS outside endemic areas represents a potential global public health threat.",
+   "impact": 6.4,
+   "under_radar": true,
+   "gap": 0.54
   },
   {
    "pre": 7,
@@ -182,52 +236,220 @@
     "UN News"
    ],
    "n_sources": 1,
-   "ts": 1798632000,
+   "ts": 1798718400,
    "articles": [
     {
-     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+     "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
      "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "Regional",
-   "summary": "A senior UN official reaffirmed the organization's continued support for Lebanon as its longstanding peacekeeping mission prepares to withdraw.",
-   "why": "The departure of a decades-old UN peacekeeping mission creates significant security and stabilization challenges along Lebanon's borders.",
+   "scale": "National",
+   "summary": "The UN humanitarian office reported escalating violence in Sudan's eastern Gedaref state, driving displacement and civilian casualties. The brief also noted killings in Mozambique and the withdrawal of UN peacekeepers from Lebanon.",
+   "why": "Spread of conflict to previously stable regions of Sudan deepens an already catastrophic humanitarian emergency.",
    "impact": 6.2,
    "under_radar": true,
    "gap": 0.52
   },
   {
-   "pre": 8,
-   "tier": "wire",
+   "pre": 7,
+   "tier": "primary",
    "sources": [
-    "Al Jazeera",
-    "The Guardian World"
+    "ReliefWeb"
    ],
-   "n_sources": 2,
-   "ts": 1798769905,
+   "n_sources": 1,
+   "ts": 1798720582,
    "articles": [
     {
-     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-     "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
+     "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
+     "link": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "The UN Spokesperson issued a statement marking the conclusion of the United Nations Interim Force in Lebanon (UNIFIL) mandate under Security Council Resolution 1701.",
+   "why": "The conclusion of a UN peacekeeping mandate in a volatile border zone carries major implications for regional stability and conflict deterrence.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798827482,
+   "articles": [
     {
-     "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-     "source": "The Guardian World"
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "A Cuban military official stated the facility targeted by US strikes held up to 30 aerial and 50 naval drones. The official maintained these drones were intended solely for defensive purposes.",
+   "why": "Clarifies the military targets involved in rare US strikes on Cuba and their strategic implications.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798820565,
+   "articles": [
+    {
+     "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+     "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Israeli attacks killed 18 Palestinians in Gaza amid near-daily military operations. Prime Minister Gadi Eisenkot reiterated vows to end Hamas rule.",
+   "why": "Demonstrates continuing fatal military operations and stated strategic objectives in the Gaza conflict.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798784023,
+   "articles": [
+    {
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "President Trump stated there is nothing imminent planned against Iran while accusing Tehran of misbehaving. Tehran previously claimed it was locked and loaded to confront any aggression.",
+   "why": "Direct statements on military intent between nuclear and regional powers directly affect global security and stability.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.5
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "DW"
+   ],
+   "n_sources": 1,
+   "ts": 1798733880,
+   "articles": [
+    {
+     "title": "US: Trump signs aviation safety bill after deadly midair collision",
+     "link": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
     }
    ],
    "skip": false,
    "category": "Law & Policy",
    "scale": "National",
-   "summary": "A presidential memo directs the US attorney general to determine how to apply the 1954 Communist Control Act to target ties to Cuba.",
-   "why": "Reviving Cold War-era legislation creates novel legal mechanisms to restrict financial, political, and civic ties involving Cuba.",
-   "impact": 5.6,
+   "summary": "Donald Trump signed an aviation safety bill into law in response to a 2025 midair collision over the Potomac River. The previous disaster had killed 67 people aboard two aircraft.",
+   "why": "Institutes new binding federal safety regulations for national aviation following a mass-casualty disaster.",
+   "impact": 5.8,
    "under_radar": false,
-   "gap": 0.36
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798818589,
+   "articles": [
+    {
+     "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+     "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "The Democratic Republic of the Congo government and rebel groups agreed to a one-month ceasefire in the country's east. The truce aims to facilitate containment of a deadly Ebola outbreak previously hindered by conflict.",
+   "why": "Enables critical public health interventions to halt the spread of a deadly epidemic in an active conflict zone.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798809996,
+   "articles": [
+    {
+     "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+     "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Ukraine reported that Russia violated the New Year ceasefire with frontline attacks that killed six people. President Zelenskyy commended national resolve while noting betrayal by some.",
+   "why": "Marks the breakdown of a temporary truce, resulting in immediate fatalities and continued active warfare.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "DW",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798818995,
+   "articles": [
+    {
+     "title": "Family killed as Israeli strikes on Gaza continue",
+     "link": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+     "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Israeli strikes killed at least 14 people in Gaza, including seven members of one family and a child. Tens of thousands gathered in Istanbul for a protest in support of Gaza.",
+   "why": "Reflects ongoing lethal conflict and civilian casualties driving wider regional geopolitical friction.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.38
   },
   {
    "pre": 7,
@@ -247,11 +469,107 @@
    "skip": false,
    "category": "Security",
    "scale": "Regional",
-   "summary": "The UN human rights office condemned persistent killings, forced displacement, and rights violations across the Gaza Strip and the West Bank.",
-   "why": "Ongoing civilian displacement and casualties underscore the severe humanitarian and legal conditions affecting the occupied territories.",
+   "summary": "The UN human rights office condemned ongoing fatalities, forced displacement, and human rights violations across Gaza and the West Bank.",
+   "why": "Ongoing violations undermine humanitarian recovery and long-term security across the Palestinian territories.",
    "impact": 5.6,
    "under_radar": false,
    "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798765347,
+   "articles": [
+    {
+     "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "National",
+   "summary": "Donald Trump directed his administration to target supporters of the Cuban government using the 1950s Communist Control Act. Critics argue applying the rarely used statute to pro-Cuba individuals or groups is unconstitutional.",
+   "why": "Reactivates a dormant Cold War-era federal law, posing significant civil liberties and legal challenges.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798714357,
+   "articles": [
+    {
+     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "An Al Jazeera cameraman was killed in a drone strike targeting a hotel in Gedaref, Sudan. Multiple explosions were reported across the city.",
+   "why": "Highlights the expanding geography of fatal violence and drone warfare in the Sudanese conflict.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798681959,
+   "articles": [
+    {
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "Australian supermarket operator Woolworths reported a cyber-attack cost the company $647 million. The incident forced the retailer to take its website offline after unauthorized system access.",
+   "why": "A cyber incident inflicting major financial losses on a country's primary food distributor highlights severe supply chain and infrastructure vulnerabilities.",
+   "impact": 5.2,
+   "under_radar": false,
+   "gap": 0.42
+  },
+  {
+   "pre": 9,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798718400,
+   "articles": [
+    {
+     "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169093",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Law & Policy",
+   "scale": "Global",
+   "summary": "The UN General Assembly adopted a trimmed $3.39 billion budget for 2027 following late-night negotiations. The agreement reflects ongoing reform efforts and financial constraints across the organisation.",
+   "why": "Budget adjustments directly constrain operational capabilities for UN humanitarian, peacekeeping, and diplomatic missions worldwide.",
+   "impact": 5.0,
+   "under_radar": false,
+   "gap": 0.4
   },
   {
    "pre": 8,
@@ -275,13 +593,13 @@
     }
    ],
    "skip": false,
-   "category": "Security",
+   "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Russia and Ukraine conducted a prisoner swap involving 350 POWs from each side during a 48-hour truce. Although Ukraine reported three deaths on the first day, the temporary ceasefire has largely held despite claims of violations.",
-   "why": "Large-scale prisoner exchanges provide tangible humanitarian relief to hundreds of detainees and signal narrow windows of functional bilateral communication.",
-   "impact": 5.4,
+   "summary": "Russia and Ukraine exchanged 350 prisoners of war each during a 48-hour new year ceasefire. The truce was largely maintained despite reports of violations, including three deaths in Ukraine on the first day.",
+   "why": "Prisoner exchanges and short-term truces test the viability of broader diplomatic engagements in ongoing conflicts.",
+   "impact": 5.0,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.3
   },
   {
    "pre": 7,
@@ -299,61 +617,157 @@
     }
    ],
    "skip": false,
-   "category": "Environment",
+   "category": "Economy",
    "scale": "Local",
-   "summary": "Farmers in Gaza are slowly resuming production on small tracts of damaged cropland. Efforts continue despite significant damage to agricultural infrastructure and ongoing land access restrictions.",
-   "why": "The rehabilitation of local agriculture is essential for re-establishing food production and basic livelihoods amidst severe supply shortages.",
+   "summary": "Farmers in the Gaza Strip have begun returning small parcels of damaged land to agricultural production. Recovery continues despite extensive structural destruction from the war and ongoing access restrictions.",
+   "why": "Restoring domestic agriculture is vital for mitigating acute famine and reducing dependency on aid in Gaza.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "n_sources": 1,
+   "ts": 1798811204,
+   "articles": [
+    {
+     "title": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
+     "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+     "source": "Al Jazeera"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "National",
+   "summary": "The UK's Labour government is proceeding with sweeping employment law reforms. However, it has stalled on its flagship reform regarding zero-hours contracts.",
+   "why": "Affects national labor regulations, working conditions, and employer obligations across the United Kingdom.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "The Guardian World"
+   ],
+   "n_sources": 1,
+   "ts": 1798757118,
+   "articles": [
+    {
+     "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+     "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "National",
+   "summary": "Ukrainians entered the New Year facing widespread power outages and anticipated Russian attacks as a 48-hour holiday ceasefire ended. The ongoing conflict approaches its fifth anniversary.",
+   "why": "Highlights the continuing severe degradation of national civilian infrastructure and ongoing war impacts.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.38
+  },
+  {
+   "pre": 7,
+   "tier": "wire",
+   "sources": [
+    "NPR World"
+   ],
+   "n_sources": 1,
+   "ts": 1798711012,
+   "articles": [
+    {
+     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "source": "NPR World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Russia and Ukraine entered a two-day New Year ceasefire with plans to exchange prisoners. Another truce is planned for Orthodox Christmas from January 6 to January 8.",
+   "why": "Provides temporary cessation of hostilities and enables prisoner swaps between two warring nations.",
    "impact": 4.6,
    "under_radar": false,
    "gap": 0.36
   },
   {
-   "pre": 9,
-   "tier": "primary",
+   "pre": 5,
+   "tier": "wire",
    "sources": [
-    "UN News"
+    "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1798718400,
+   "ts": 1798715315,
    "articles": [
     {
-     "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169093",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "The UN General Assembly has adopted a trimmed $3.39 billion budget for 2027 following consensus in its budget committee. The decision comes amid ongoing reform efforts and financial constraints.",
-   "why": "Funding levels for the United Nations determine operational capacity across international aid, diplomacy, and global peacekeeping efforts.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798632000,
-   "articles": [
-    {
-     "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
-     "source": "UN News"
+     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
     }
    ],
    "skip": false,
    "category": "Security",
+   "scale": "National",
+   "summary": "A tour bus heading to Georgia plunged down a 50-meter slope in Turkey. The crash killed 23 individuals and injured 25 others.",
+   "why": "Mass-casualty transit accident resulting in significant loss of life.",
+   "impact": 4.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798825070,
+   "articles": [
+    {
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
    "scale": "Local",
-   "summary": "Two UN agencies are assisting approximately 240 people rescued from islands off southern Thailand amid concerns that some were victims of human trafficking.",
-   "why": "Immediate humanitarian and legal intervention protects highly vulnerable individuals exposed to transnational trafficking networks.",
+   "summary": "Villagers in Kashmir searched for avalanche survivors independently after roads were blocked and mobile networks went down.",
+   "why": "Highlights severe local impacts and communication cutoffs following a deadly natural disaster.",
    "impact": 4.2,
    "under_radar": false,
    "gap": 0.32
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798821450,
+   "articles": [
+    {
+     "title": "Powerful storm threatens second tornado near Los Angeles",
+     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Environment",
+   "scale": "State",
+   "summary": "Southern California is experiencing severe rainfall, high winds, and potential flooding from a storm. The system threatens to produce a second tornado near Los Angeles.",
+   "why": "Severe weather threatens public safety, infrastructure, and property in a major metropolitan region.",
+   "impact": 4.0,
+   "under_radar": false,
+   "gap": 0.3
   }
  ]
 }
