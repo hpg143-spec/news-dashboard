@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-31T19:13:10.494380Z",
+ "updated": "2027-01-01T01:49:34.710814Z",
  "events": [
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798718178,
+   "articles": [
+    {
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Cuban President Díaz-Canel expressed defiance two days after the US military attacked a shipyard in Havana. He stated that the nation will not kneel before the empire.",
+   "why": "A direct US military strike on Havana represents an unprecedented military escalation with sweeping geopolitical consequences.",
+   "impact": 7.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
   {
    "pre": 10,
    "tier": "wire",
@@ -37,35 +67,35 @@
    "skip": false,
    "category": "Economy",
    "scale": "Global",
-   "summary": "Donald Trump has signed legislation banning Chinese cars and vehicle technology from the US market until 2042. The law represents one of the largest US motor industry interventions in decades, driven by concerns over national security and employment.",
-   "why": "It significantly alters global automotive supply chains and marks a major long-term escalation in US-China economic decoupling.",
+   "summary": "Donald Trump has signed legislation banning Chinese vehicles and targeting automotive technology in the US market until 2042. The action represents one of the largest US motor industry interventions in decades, prompted by national security and employment concerns.",
+   "why": "It significantly alters global automotive trade and supply chains while establishing a long-term economic barrier against Chinese vehicle manufacturing.",
    "impact": 7.6,
    "under_radar": false,
    "gap": 0.36
   },
   {
-   "pre": 5,
-   "tier": "wire",
+   "pre": 9,
+   "tier": "primary",
    "sources": [
-    "BBC World"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1798627655,
+   "ts": 1798632000,
    "articles": [
     {
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+     "source": "UN News"
     }
    ],
    "skip": false,
-   "category": "Tech & Science",
-   "scale": "Global",
-   "summary": "Google reported that cutting-edge AI code was stolen during a Christmas cyber-attack. The incident is part of a broader series of attacks targeting advanced artificial intelligence systems.",
-   "why": "Represents a critical security breach of proprietary frontier AI technology with significant competitive and geopolitical implications.",
-   "impact": 7.6,
+   "category": "Health",
+   "scale": "Regional",
+   "summary": "An Ebola outbreak in the Democratic Republic of the Congo has surpassed 14,000 confirmed cases and 7,184 deaths. The outbreak has spread across eight provinces according to Congolese health authorities.",
+   "why": "The high fatality rate and regional spread represent a severe public health crisis with significant mortality.",
+   "impact": 7.2,
    "under_radar": true,
-   "gap": 0.66
+   "gap": 0.62
   },
   {
    "pre": 8,
@@ -91,179 +121,11 @@
    "skip": false,
    "category": "Geopolitics",
    "scale": "Global",
-   "summary": "Iran warned it is prepared for confrontation following reports that Donald Trump discussed resuming major US combat operations. Oil prices rose more than 6% in response to the reported military deliberations.",
-   "why": "Potential US military strikes against Iran risk triggering wide-scale Middle Eastern conflict and substantial global energy market shocks.",
-   "impact": 7.2,
-   "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 9,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798632000,
-   "articles": [
-    {
-     "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Health",
-   "scale": "Regional",
-   "summary": "An Ebola outbreak in the Democratic Republic of the Congo has surpassed 14,000 confirmed cases and 7,184 deaths. The outbreak has spread across eight provinces according to Congolese health authorities.",
-   "why": "The severe mortality rate and multi-province spread threaten regional health security and strain local containment systems.",
+   "summary": "Iran warned it is 'locked and loaded' following reports that Donald Trump discussed launching major military strikes against the country. Global oil prices surged more than 6% following the reports.",
+   "why": "Direct military escalation between the US and Iran risks widespread regional warfare and major global energy market disruption.",
    "impact": 7.0,
    "under_radar": true,
-   "gap": 0.6
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1798740832,
-   "articles": [
-    {
-     "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-     "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "The Lebanese Armed Forces face growing domestic, US, and Israeli pressure to confront Hezbollah and preserve civil peace.",
-   "why": "Pressure on Lebanon's military risks triggering internal civil conflict or wider regional confrontation.",
-   "impact": 7.0,
-   "under_radar": true,
-   "gap": 0.6
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798718400,
-   "articles": [
-    {
-     "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169092",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Global",
-   "summary": "UNHCR reported that at least 4,400 refugees and migrants died or went missing along six maritime routes this year, averaging nearly 90 per week. The agency noted that fatalities increased even as total crossings declined.",
-   "why": "The increasing lethality of migration routes points to worsening maritime risks and border enforcement challenges affecting vulnerable populations.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798660743,
-   "articles": [
-    {
-     "title": "Watch: On the ground in Cuba after US strikes",
-     "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "The US launched an attack on a warehouse in the Port of Havana, claiming it was an attack drone facility. BBC reporting confirms the aftermath on the ground in Cuba.",
-   "why": "Direct military strikes by the US on Cuban soil represent an unprecedented escalation in US-Cuba tensions.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798730196,
-   "articles": [
-    {
-     "title": "Why has the US banned Chinese cars?",
-     "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Global",
-   "summary": "The United States has instituted a ban on Chinese cars amid debates over technology and state subsidies.",
-   "why": "A US ban on Chinese automobiles reshapes international trade, supply chains, and EV industry competition.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798631024,
-   "articles": [
-    {
-     "title": "What reasons are US leaders giving for Cuba strikes?",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Donald Trump stated that the US struck a naval facility in Havana following days of military speculation.",
-   "why": "Official confirmation of US military strikes against Cuban infrastructure marks a severe escalation in regional conflict.",
-   "impact": 6.8,
-   "under_radar": true,
-   "gap": 0.58
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798632000,
-   "articles": [
-    {
-     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "A senior UN official reaffirmed commitment to Lebanon as its decades-long peacekeeping mission prepares to withdraw. The world body stated it will continue to provide support after the force departs.",
-   "why": "The end of a long-standing peacekeeping presence leaves a potential security vacuum along a volatile international frontier.",
-   "impact": 6.6,
-   "under_radar": true,
-   "gap": 0.56
+   "gap": 0.5
   },
   {
    "pre": 5,
@@ -283,8 +145,140 @@
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "A bishop reported that more than 30 Christians were beheaded in Mozambique. The attacks have drawn widespread condemnation from countries globally.",
-   "why": "A mass atrocity reflecting acute, lethal security threats and sectarian violence in the region.",
+   "summary": "A bishop reported that more than 30 Christians were beheaded in Mozambique. The violent attacks have prompted widespread condemnation from multiple countries.",
+   "why": "The mass sectarian slaughter underscores an extreme humanitarian crisis and deteriorating security situation driven by violent extremism in Mozambique.",
+   "impact": 7.0,
+   "under_radar": true,
+   "gap": 0.6
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798722186,
+   "articles": [
+    {
+     "title": "Update 382 – IAEA Director General Statement on Situation in Ukraine",
+     "link": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "The Zaporizhzhya Nuclear Power Plant lost off-site power twice in one week according to an IAEA statement. The plant relies on off-site power to maintain critical cooling and safety functions.",
+   "why": "Loss of external power at a major nuclear facility poses severe nuclear safety and contamination risks.",
+   "impact": 6.8,
+   "under_radar": true,
+   "gap": 0.58
+  },
+  {
+   "pre": 9,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "The Guardian World"
+   ],
+   "n_sources": 3,
+   "ts": 1798762635,
+   "articles": [
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Regional",
+   "summary": "The United States has raised tariffs on Canadian automobiles and auto parts from 25 percent to 35 percent. Experts warn the move could disrupt the North American automotive sector, the second-largest globally.",
+   "why": "A steep tariff hike directly threatens integrated cross-border automotive manufacturing and bilateral trade in North America.",
+   "impact": 6.6,
+   "under_radar": false,
+   "gap": 0.36
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798718400,
+   "articles": [
+    {
+     "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Global",
+   "summary": "UNHCR reported that at least 4,400 refugees and migrants died or went missing across six major maritime routes this year, averaging nearly 90 per week. These casualties rose even as overall crossing attempts decreased.",
+   "why": "The sharp mortality rate underscores the rising lethal risk and humanitarian failure along international migration pathways.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798632000,
+   "articles": [
+    {
+     "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "The United Nations confirmed it is preparing to withdraw its long-standing peacekeeping mission from Lebanon while pledging ongoing institutional support.",
+   "why": "The departure of UN peacekeepers leaves a significant security vacuum along Lebanon's borders amid high regional instability.",
+   "impact": 6.6,
+   "under_radar": true,
+   "gap": 0.56
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798718586,
+   "articles": [
+    {
+     "title": "Middle East respiratory syndrome (MERS) - China",
+     "link": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
+     "source": "ReliefWeb"
+    }
+   ],
+   "skip": false,
+   "category": "Health",
+   "scale": "Global",
+   "summary": "The World Health Organization reported on Middle East respiratory syndrome (MERS) developments in China following an earlier outbreak news release. Chinese health authorities are monitoring cases of the high-fatality pathogen.",
+   "why": "MERS-CoV detection in new regions triggers international biosafety protocols due to high fatality rates and epidemic potential.",
    "impact": 6.6,
    "under_radar": true,
    "gap": 0.56
@@ -296,46 +290,46 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1798619119,
+   "ts": 1798751342,
    "articles": [
     {
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-     "link": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+     "title": "'The toughest year for Cubans' - BBC reports from Havana",
+     "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "South Korea is set to record zero foreign adoptions this year for the first time in 70 years. The country had sent roughly 170,000 children abroad for adoption since the 1950s.",
-   "why": "Marks a historic turning point and structural end to a seven-decade international adoption system.",
+   "category": "Geopolitics",
+   "scale": "Regional",
+   "summary": "Tensions remain elevated in Havana following US strikes on Cuba. On-the-ground reporting describes the situation as marking the toughest year for Cubans.",
+   "why": "The direct aftermath of military strikes threatens regional stability and deepens severe economic and security strain for the Cuban population.",
    "impact": 6.6,
    "under_radar": true,
    "gap": 0.56
   },
   {
    "pre": 7,
-   "tier": "wire",
+   "tier": "primary",
    "sources": [
-    "The Guardian World"
+    "ReliefWeb"
    ],
    "n_sources": 1,
-   "ts": 1798732550,
+   "ts": 1798720582,
    "articles": [
     {
-     "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
-     "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-     "source": "The Guardian World"
+     "title": "Lebanon: Statement attributable to the Spokesperson for the Secretary-General – on the conclusion of UNIFIL’s mandate",
+     "link": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
+     "source": "ReliefWeb"
     }
    ],
    "skip": false,
-   "category": "Security",
+   "category": "Geopolitics",
    "scale": "Regional",
-   "summary": "Ukrainians entered the new year facing widespread power outages and the prospect of resumed Russian attacks following the expiration of a 48-hour ceasefire. The ongoing conflict is approaching its fifth anniversary with little indication of imminent resolution.",
-   "why": "Systemic energy grid disruptions during winter severely threaten public health, infrastructure resilience, and civilian survival across Ukraine.",
-   "impact": 6.2,
+   "summary": "The Spokesperson for the Secretary-General issued a statement regarding the conclusion of UNIFIL's mandate under Security Council Resolution 1701. The mission's mandate in Lebanon concluded on 31 December 2026.",
+   "why": "The end of a major UN peacekeeping mission along the Lebanon border alters regional security dynamics and stabilization oversight.",
+   "impact": 6.4,
    "under_radar": true,
-   "gap": 0.52
+   "gap": 0.54
   },
   {
    "pre": 5,
@@ -353,37 +347,13 @@
     }
    ],
    "skip": false,
-   "category": "Law & Policy",
+   "category": "Tech & Science",
    "scale": "National",
-   "summary": "Snapchat's owner agreed to a US child safety settlement worth up to $500 million. The company will implement features including daily screen-time limits for teens in certain US states.",
-   "why": "A major financial and operational settlement setting legal and feature precedents for minor safety across tech platforms.",
-   "impact": 6.2,
+   "summary": "Snapchat's parent company agreed to pay up to $500 million to settle a US child safety dispute. As part of the agreement, the platform will implement teen daily screen-time limits in certain states.",
+   "why": "A major financial penalty and court-mandated safety features establish legal and operational standards for youth data protection on social networks.",
+   "impact": 6.4,
    "under_radar": true,
-   "gap": 0.52
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1798740995,
-   "articles": [
-    {
-     "title": "Cuba deploys military vehicle in Havana after US strike",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Cuban soldiers and an armoured vehicle were deployed to Havana's Revolution Square following a US strike on a naval shipyard.",
-   "why": "Demonstrates internal military mobilization and heightened alert in Cuba following US attacks.",
-   "impact": 6.2,
-   "under_radar": true,
-   "gap": 0.52
+   "gap": 0.54
   },
   {
    "pre": 7,
@@ -395,307 +365,43 @@
    "ts": 1798718400,
    "articles": [
     {
-     "title": "Gaza and West Bank: Palestinians still facing death and violence",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+     "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169098",
      "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "Regional",
-   "summary": "The UN human rights office denounced ongoing killings, forced displacement, and rights violations across Gaza and the West Bank. The statement highlights persistent hazards facing Palestinians in the Occupied Palestinian Territory.",
-   "why": "It officially documents ongoing severe human rights abuses and civilian displacement within an active conflict zone.",
-   "impact": 6.0,
+   "scale": "National",
+   "summary": "Escalating violence in Sudan's eastern Gedaref state is driving civilian displacement and severe casualties, according to UN OCHA.",
+   "why": "The expansion of conflict into eastern Sudan worsens an already catastrophic national humanitarian and displacement emergency.",
+   "impact": 6.2,
    "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798728956,
-   "articles": [
-    {
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Russia and Ukraine exchanged hundreds of prisoners during an agreed 48-hour new year ceasefire. However, a Russian drone strike killed a teenager in Kharkiv on the truce's first day.",
-   "why": "It demonstrates continued prisoner repatriation channels alongside the immediate fragility of temporary ceasefires.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
+   "gap": 0.52
   },
   {
    "pre": 5,
    "tier": "wire",
    "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1798736332,
-   "articles": [
-    {
-     "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-     "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "Former Panamanian president Ricardo Martinelli was sentenced to 10 years in prison for money laundering involving bribes from Odebrecht.",
-   "why": "A significant anti-corruption ruling that holds a former head of state accountable for major transnational bribery.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1798733131,
-   "articles": [
-    {
-     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-     "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Russia and Ukraine exchanged 700 prisoners while trading accusations of truce violations along the front line. Russia reported reduced fighting, but broader peace negotiations remain stalled.",
-   "why": "Marks a significant exchange of personnel amidst fragile and contested truce conditions.",
-   "impact": 6.0,
-   "under_radar": true,
-   "gap": 0.5
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1798733880,
-   "articles": [
-    {
-     "title": "US: Trump signs aviation safety bill after deadly midair collision",
-     "link": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "President Trump signed an aviation safety bill drafted in response to a 2025 midair collision over the Potomac River that killed 67 people. The legislation establishes new aviation safety measures following the fatal disaster.",
-   "why": "Federal aviation safety reforms directly impact nationwide air travel regulations, operational protocols, and passenger safety.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.48
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
     "BBC World"
    ],
-   "n_sources": 2,
-   "ts": 1798733535,
+   "n_sources": 1,
+   "ts": 1798714357,
    "articles": [
     {
      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
-    },
-    {
-     "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-     "source": "Al Jazeera"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "National",
-   "summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone attack on a hotel in Gedaref, Sudan. The strike occurred amid reports of multiple explosions across the city.",
-   "why": "Fatalities among journalists highlight the worsening security situation for media workers and civilians as fighting spreads across Sudan.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera",
-    "NPR World"
-   ],
-   "n_sources": 2,
-   "ts": 1798723718,
-   "articles": [
-    {
-     "title": "Dozens killed after avalanche buries village in Kashmir",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-     "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Local",
-   "summary": "An Indian minister reported that at least 65 people have died after an avalanche buried a remote village in Kashmir's Gurez Valley. The incident caused extensive casualties in the isolated region.",
-   "why": "A catastrophic death toll from an avalanche represents a severe localized disaster and highlights vulnerability to alpine hazards.",
-   "impact": 5.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Hindu National"
-   ],
-   "n_sources": 2,
-   "ts": 1798739620,
-   "articles": [
-    {
-     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
-     "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/massive-avalanche-strikes-gurez-area-of-bandipora-district-in-jammu-and-kashmir/article71875809.ece",
-     "source": "The Hindu National"
-    }
-   ],
-   "skip": false,
-   "category": "Environment",
-   "scale": "Local",
-   "summary": "A massive avalanche buried Gund Gul Sheikh village in Kashmir's Bandipora district, leaving at least 31 people dead and dozens missing. Search and rescue operations remain underway in the remote valley.",
-   "why": "Severe natural disasters cause significant loss of life and strain emergency response capabilities in isolated mountain communities.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.36
-  },
-  {
-   "pre": 6,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "The Guardian World"
-   ],
-   "n_sources": 2,
-   "ts": 1798718178,
-   "articles": [
-    {
-     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-     "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-     "link": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Cuban President Miguel Díaz-Canel stated that Cuba 'will not kneel before the empire' in response to a US military strike on a Havana shipyard. The defiant remarks were delivered two days after the attack took place.",
-   "why": "Direct US military strikes against Cuban infrastructure escalate bilateral hostilities and elevate regional geopolitical risk in the Caribbean.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.36
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798711904,
-   "articles": [
-    {
-     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-     "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "State",
-   "summary": "A New Mexico legislative commission investigation alleges a UK woman was trafficked to Jeffrey Epstein's ranch. The inquiry is the first state-level legislative probe of its kind and criticized past law enforcement failures.",
-   "why": "It marks the first state-level legislative inquiry investigating institutional failures and trafficking tied to Epstein's estate.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1798733004,
-   "articles": [
-    {
-     "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Regional",
-   "summary": "Russia and Ukraine concluded a two-day prisoner-of-war exchange freeing 700 servicemen in total.",
-   "why": "Concludes a major humanitarian prisoner exchange between two warring nations.",
-   "impact": 5.6,
-   "under_radar": false,
-   "gap": 0.46
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "NPR World"
-   ],
-   "n_sources": 1,
-   "ts": 1798711012,
-   "articles": [
-    {
-     "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-     "source": "NPR World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "Regional",
-   "summary": "Russia and Ukraine entered a two-day New Year ceasefire at midnight Moscow time, accompanied by plans for further prisoner swaps. A subsequent holiday truce is scheduled from January 6 to January 8 for Orthodox Christmas.",
-   "why": "Temporary truces provide humanitarian relief and prisoner exchanges, though their short duration limits broader diplomatic resolution.",
-   "impact": 5.4,
-   "under_radar": false,
-   "gap": 0.44
+   "summary": "Al Jazeera cameraman Al-Tayeb Hassan was killed in a drone attack on a hotel in Gedaref, Sudan. The fatal strike occurred amid multiple explosions reported throughout the city.",
+   "why": "The incident highlights the perilous operating conditions for press and the dangerous expansion of drone warfare in Sudan's conflict.",
+   "impact": 6.2,
+   "under_radar": true,
+   "gap": 0.52
   },
   {
    "pre": 6,
@@ -720,9 +426,87 @@
    ],
    "skip": false,
    "category": "Environment",
-   "scale": "Local",
-   "summary": "More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez Valley. Heavy snowfall has stranded residents and severely disrupted ongoing rescue efforts across the Himalayan region.",
-   "why": "Adverse weather hampering rescue operations increases the likelihood of fatal outcomes for stranded populations in remote mountain zones.",
+   "scale": "Regional",
+   "summary": "Over 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has hindered rescue efforts and stranded individuals across the Himalayan region.",
+   "why": "The disaster resulted in significant loss of life and severed critical access to isolated Himalayan communities.",
+   "impact": 6.0,
+   "under_radar": true,
+   "gap": 0.4
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "UN News"
+   ],
+   "n_sources": 1,
+   "ts": 1798718400,
+   "articles": [
+    {
+     "title": "Gaza and West Bank: Palestinians still facing death and violence",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169096",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "The UN human rights office reported ongoing killings, forced displacement, and human rights violations across Gaza and the West Bank.",
+   "why": "It documents continued high-level civilian suffering and potential legal violations across Palestinian territories.",
+   "impact": 5.8,
+   "under_radar": false,
+   "gap": 0.48
+  },
+  {
+   "pre": 5,
+   "tier": "wire",
+   "sources": [
+    "BBC World"
+   ],
+   "n_sources": 1,
+   "ts": 1798712762,
+   "articles": [
+    {
+     "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+     "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "National",
+   "summary": "A Nigerian singer turned himself in to police after failing to appear at a concert, which triggered a deadly rampage. The incident follows multiple deadly crowd-related occurrences in Nigeria during the holiday period.",
+   "why": "Recurring deadly crowd-control failures during public events demonstrate significant ongoing public safety and policing challenges.",
+   "impact": 5.6,
+   "under_radar": false,
+   "gap": 0.46
+  },
+  {
+   "pre": 8,
+   "tier": "wire",
+   "sources": [
+    "BBC World",
+    "DW"
+   ],
+   "n_sources": 2,
+   "ts": 1798748131,
+   "articles": [
+    {
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC World"
+    },
+    {
+     "title": "Russia, Ukraine exchange 350 POWs each in latest swap",
+     "link": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-xml-mrss",
+     "source": "DW"
+    }
+   ],
+   "skip": false,
+   "category": "Security",
+   "scale": "Regional",
+   "summary": "Russia and Ukraine exchanged 350 prisoners of war each under a 48-hour new year ceasefire. The truce has largely held despite claims of violations, including three reported deaths on its first day in Ukraine.",
+   "why": "It facilitates the release of hundreds of captives and tests temporary diplomatic pauses in the ongoing war.",
    "impact": 5.4,
    "under_radar": false,
    "gap": 0.34
@@ -743,37 +527,13 @@
     }
    ],
    "skip": false,
-   "category": "Security",
+   "category": "Law & Policy",
    "scale": "National",
-   "summary": "A former vice-president of Liberia has been ordered back to prison on drug charges. This comes amid an intensified crackdown on cocaine trafficking following major seizures in the country.",
-   "why": "The imprisonment of a former top executive reflects an escalating national anti-trafficking crackdown targeting high-level political figures.",
+   "summary": "A former vice-president of Liberia has been ordered to return to prison on drug charges. The order coincides with an intensified national crackdown on cocaine trafficking following major 2026 seizures.",
+   "why": "Jailing a former top executive branch official reflects significant anti-narcotics enforcement and accountability measures within Liberia.",
    "impact": 5.4,
    "under_radar": false,
    "gap": 0.44
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798681959,
-   "articles": [
-    {
-     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "National",
-   "summary": "Australian supermarket operator Woolworths disclosed that a recent cyberattack cost the company $647 million. The breach had previously forced the retailer to shut down its website after unauthorized system access.",
-   "why": "The massive financial loss highlights the immense direct economic vulnerability of critical retail and supply infrastructure to cyber warfare.",
-   "impact": 5.2,
-   "under_radar": false,
-   "gap": 0.42
   },
   {
    "pre": 5,
@@ -782,22 +542,52 @@
     "BBC World"
    ],
    "n_sources": 1,
-   "ts": 1798630230,
+   "ts": 1798711904,
    "articles": [
     {
-     "title": "Resident investigated after eight killed in German building collapse",
-     "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+     "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
      "source": "BBC World"
     }
    ],
    "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "Eight people, including a seven-year-old girl, were killed in a building collapse in Germany. Police are investigating a resident and reviewing footage showing a glow in the building prior to the incident.",
-   "why": "A fatal disaster resulting in criminal investigation into public building safety and potential arson or explosion.",
+   "category": "Law & Policy",
+   "scale": "State",
+   "summary": "A New Mexico state-level legislative commission alleged that a British woman was trafficked to Jeffrey Epstein's ranch. The inquiry is the first of its kind and sharply criticized past law enforcement failures.",
+   "why": "The first state legislative inquiry into Epstein-related trafficking creates official accountability for historical law enforcement oversights.",
    "impact": 5.2,
    "under_radar": false,
    "gap": 0.42
+  },
+  {
+   "pre": 6,
+   "tier": "wire",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian World"
+   ],
+   "n_sources": 2,
+   "ts": 1798757290,
+   "articles": [
+    {
+     "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+     "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+     "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+     "source": "The Guardian World"
+    }
+   ],
+   "skip": false,
+   "category": "Geopolitics",
+   "scale": "Global",
+   "summary": "President Trump named EPA chief Lee Zeldin as the acting US ambassador to the United Nations. This appointment follows Mike Waltz's transition from the UN role to a White House position.",
+   "why": "Leadership shifts at the US mission to the United Nations influence international diplomacy and multilateral relations.",
+   "impact": 4.8,
+   "under_radar": false,
+   "gap": 0.28
   },
   {
    "pre": 9,
@@ -817,212 +607,8 @@
    "skip": false,
    "category": "Law & Policy",
    "scale": "Global",
-   "summary": "The UN General Assembly adopted a trimmed $3.39 billion budget for 2027 following consensus in its budget committee. The decision comes amid ongoing institutional reform efforts and financial constraints.",
-   "why": "It dictates the operating capacity and resource allocation for international diplomacy and humanitarian operations worldwide.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "n_sources": 1,
-   "ts": 1798721981,
-   "articles": [
-    {
-     "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-     "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-     "source": "Al Jazeera"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A Houthi attack on residential areas in besieged Taiz, Yemen, killed two people and wounded at least 47. A Yemeni political bloc is demanding United Nations action in response to the strike.",
-   "why": "Civilian casualties from continued strikes threaten international diplomacy and exacerbate the protracted humanitarian crisis in Yemen.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798712762,
-   "articles": [
-    {
-     "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-     "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "A Nigerian singer surrendered to police following a concert no-show that triggered a deadly rampage. The incident follows several deadly crowd-related events in Nigeria during the festive period.",
-   "why": "Highlights dangerous recurrent issues with crowd control, public safety, and accountability in mass events.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798631423,
-   "articles": [
-    {
-     "title": "Corsican crime figure shot dead in French Riviera",
-     "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "Local",
-   "summary": "Corsican crime figure Joseph Menconi was fatally shot in an ambush near the Promenade de la Croisette in Cannes. The incident occurred while he was inside his car.",
-   "why": "A high-profile organized crime assassination carried out in a prominent public venue.",
-   "impact": 5.0,
-   "under_radar": false,
-   "gap": 0.4
-  },
-  {
-   "pre": 5,
-   "tier": "wire",
-   "sources": [
-    "BBC World"
-   ],
-   "n_sources": 1,
-   "ts": 1798706133,
-   "articles": [
-    {
-     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-     "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Following US airstrikes on Cuba, residents in Havana expressed apprehension about future repercussions. While desiring improved living conditions, civilians questioned the efficacy and benefits of foreign military strikes.",
-   "why": "Civilian sentiment reflects growing domestic anxiety and uncertainty following external military strikes against state targets.",
-   "impact": 4.8,
-   "under_radar": false,
-   "gap": 0.38
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "BBC World",
-    "DW",
-    "The Guardian World"
-   ],
-   "n_sources": 3,
-   "ts": 1798715315,
-   "articles": [
-    {
-     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-     "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
-    },
-    {
-     "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
-     "link": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-     "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Other",
-   "scale": "Local",
-   "summary": "A tour bus traveling to Georgia for new year celebrations crashed down a 50-meter slope in eastern Turkey. The incident resulted in 23 deaths and injured 25 other passengers.",
-   "why": "It represents a severe mass-casualty transportation accident affecting dozens of holiday travelers.",
-   "impact": 4.6,
-   "under_radar": false,
-   "gap": 0.16
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798718400,
-   "articles": [
-    {
-     "title": "Gaza farmers slowly return to damaged fields",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169094",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Economy",
-   "scale": "Local",
-   "summary": "Farmers in the Gaza Strip are gradually returning small areas of damaged cropland to production. This recovery proceeds despite severe destruction of agricultural infrastructure and ongoing land access restrictions.",
-   "why": "Reclaiming damaged farmland is essential for restoring localized food production in a territory facing severe humanitarian strain.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 7,
-   "tier": "primary",
-   "sources": [
-    "UN News"
-   ],
-   "n_sources": 1,
-   "ts": 1798632000,
-   "articles": [
-    {
-     "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-     "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
-     "source": "UN News"
-    }
-   ],
-   "skip": false,
-   "category": "Security",
-   "scale": "National",
-   "summary": "Two UN agencies are assisting approximately 240 individuals rescued from islands off southern Thailand. Authorities suspect some of the individuals may be victims of human trafficking.",
-   "why": "The incident highlights active human trafficking networks in Southeast Asia requiring direct international intervention.",
-   "impact": 4.4,
-   "under_radar": false,
-   "gap": 0.34
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "DW"
-   ],
-   "n_sources": 1,
-   "ts": 1798710480,
-   "articles": [
-    {
-     "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
-     "link": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-all-1573-xml-mrss",
-     "source": "DW"
-    }
-   ],
-   "skip": false,
-   "category": "Law & Policy",
-   "scale": "National",
-   "summary": "The Czech government is considering restrictions on nighttime alcohol sales to reduce thousands of annual alcohol-related deaths. The proposed ban on sales has created internal disagreements within the government.",
-   "why": "National restrictions on alcohol sales impact public health outcomes and commercial activity in a major consumer market.",
+   "summary": "The UN General Assembly approved a trimmed $3.39 billion annual budget for 2027 following consensus in its budget committee. The decision followed rigorous negotiations amid financial constraints and reform efforts.",
+   "why": "It dictates the operating funding and capacity of the United Nations system worldwide for the year 2027.",
    "impact": 4.4,
    "under_radar": false,
    "gap": 0.34
@@ -1051,83 +637,88 @@
    "skip": false,
    "category": "Environment",
    "scale": "State",
-   "summary": "A relentless storm in California caused the historic postponement of the Rose Parade. The severe weather left over 35,000 customers without electricity and delayed dozens of flights.",
-   "why": "Severe weather disrupts critical regional infrastructure, power distribution, and transit systems across California.",
+   "summary": "California's Rose Parade was postponed for the first time in history due to a severe storm. The weather left over 35,000 customers without electricity and delayed dozens of flights.",
+   "why": "The storm caused extensive infrastructure disruptions and led to an unprecedented cancellation of a historic civic event.",
    "impact": 4.4,
    "under_radar": false,
    "gap": 0.24
   },
   {
-   "pre": 5,
-   "tier": "wire",
+   "pre": 7,
+   "tier": "primary",
    "sources": [
-    "BBC World"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1798626518,
+   "ts": 1798718400,
    "articles": [
     {
-     "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-     "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC World"
+     "title": "Gaza farmers slowly return to damaged fields",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+     "source": "UN News"
+    }
+   ],
+   "skip": false,
+   "category": "Economy",
+   "scale": "Local",
+   "summary": "Farmers in Gaza are gradually rehabilitating small areas of damaged cropland despite significant infrastructure destruction and ongoing access constraints.",
+   "why": "Local agricultural rehabilitation is critical to mitigating severe food insecurity and restoring basic economic activity in Gaza.",
+   "impact": 4.2,
+   "under_radar": false,
+   "gap": 0.32
+  },
+  {
+   "pre": 7,
+   "tier": "primary",
+   "sources": [
+    "ReliefWeb"
+   ],
+   "n_sources": 1,
+   "ts": 1798739054,
+   "articles": [
+    {
+     "title": "Haiti: Violence and displacement in Carrefour and Port-au-Prince communes - Situation report No. 2 (as of 30 December 2026)",
+     "link": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026",
+     "source": "ReliefWeb"
+    },
+    {
+     "title": "Haiti: Haïti : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 2 (au 30 décembre 2026)",
+     "link": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
+     "source": "ReliefWeb"
     }
    ],
    "skip": false,
    "category": "Security",
    "scale": "Local",
-   "summary": "The surviving co-pilot of a Nigerian plane crash has died in the hospital, bringing the total crew fatalities to five. Investigators are continuing to examine the cause of the crash.",
-   "why": "Confirms total loss of life in an aviation accident under active investigation.",
-   "impact": 4.4,
+   "summary": "OCHA released a situation report regarding ongoing violence and displacement in the Carrefour and Port-au-Prince communes of Haiti. Over 39 people or thousands were affected per displacement monitoring.",
+   "why": "Violent conflict in Port-au-Prince communes continues to drive localized population displacement and humanitarian strain.",
+   "impact": 4.2,
    "under_radar": false,
-   "gap": 0.34
+   "gap": 0.32
   },
   {
    "pre": 7,
-   "tier": "wire",
+   "tier": "primary",
    "sources": [
-    "Al Jazeera"
+    "UN News"
    ],
    "n_sources": 1,
-   "ts": 1798734789,
+   "ts": 1798632000,
    "articles": [
     {
-     "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-     "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-     "source": "Al Jazeera"
+     "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+     "link": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+     "source": "UN News"
     }
    ],
    "skip": false,
    "category": "Security",
-   "scale": "Regional",
-   "summary": "Experts report that critics of Nicaragua's government face attacks even after seeking asylum in Costa Rica. Exiled dissidents express fear over the cross-border reach of state repression.",
-   "why": "Cross-border persecution of political dissidents threatens refugee safety and international legal protections in neighboring host nations.",
-   "impact": 4.2,
+   "scale": "Local",
+   "summary": "UN agencies are providing assistance to approximately 240 individuals rescued from islands off southern Thailand amid concerns over human trafficking.",
+   "why": "The event highlights immediate humanitarian rescue and ongoing vulnerability to human trafficking in Southeast Asian waters.",
+   "impact": 4.0,
    "under_radar": false,
-   "gap": 0.32
-  },
-  {
-   "pre": 7,
-   "tier": "wire",
-   "sources": [
-    "The Guardian World"
-   ],
-   "n_sources": 1,
-   "ts": 1798741478,
-   "articles": [
-    {
-     "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-     "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-     "source": "The Guardian World"
-    }
-   ],
-   "skip": false,
-   "category": "Geopolitics",
-   "scale": "National",
-   "summary": "Cuban authorities released prominent political activist Manuel Cuesta Morúa and placed him under house arrest. His initial detention followed a US attack on a Havana shipyard and raised fears of a wider crackdown.",
-   "why": "The treatment of high-profile dissidents highlights domestic civil liberties risks during periods of heightened military tension.",
-   "impact": 4.2,
-   "under_radar": false,
-   "gap": 0.32
+   "gap": 0.3
   }
  ]
 }
